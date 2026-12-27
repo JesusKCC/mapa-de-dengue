@@ -1,0 +1,131 @@
+/* Estilo común de todos los mapas. Las páginas de sectores/ lo cargan con ../estilo.css */
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#0e1b21);--ink:light-dark(#10232b,#e9f1f3);--mut:light-dark(#4d626b,#a3b7bf);--line:light-dark(#d3dee2,#2c424b);
+--band:light-dark(#f0f5f6,#13242b);--sea:light-dark(#e3ecef,#14252c);--acc:light-dark(#0b5d7c,#7cc6e2);--bar:#0c3442;
+/* Casos: un solo tono, de menos a más. En oscuro, más claro es más */
+--c0:light-dark(#f9d2a4,#613713);--c1:light-dark(#f0ac62,#87501c);--c2:light-dark(#dc8430,#b06a26);--c3:light-dark(#b85f16,#d68a3d);--c4:light-dark(#873f0e,#f2b36d);--c5:light-dark(#50220a,#ffe2b9);
+--na:light-dark(#c9d3d7,#3a4b53);
+/* Ritmo a la baja */
+--d0:light-dark(#1d6796,#63b0dc);--d1:light-dark(#86b7d6,#356a8a);--d2:light-dark(#fafaf8,#5d666a);
+/* Índice por sector: bajo, medio, alto y muy alto, con el color de su texto */
+--n0:light-dark(#f6c48d,#663a15);--n1:light-dark(#e2913f,#9c5a1f);--n2:light-dark(#a34d10,#eda557);--n3:light-dark(#50220a,#ffe2b9);
+--t0:light-dark(#10232b,#fff);--t1:light-dark(#10232b,#fff);--t2:light-dark(#fff,#0e1b21);--t3:light-dark(#fff,#0e1b21);
+--borde:light-dark(#fff,#0e1b21);--barra:light-dark(#b85f16,#d68a3d);--proy:light-dark(#f3cda0,#613713);
+--lado:max(24px,(100vw - 1480px)/2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+::selection{background:var(--acc);color:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Hanken Grotesk",Arial,sans-serif;overflow-x:clip;accent-color:var(--acc)}
+section,header,footer{padding:40px var(--lado)}
+h1{font-size:28px;line-height:1.15;margin:0;font-weight:700;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:22px;line-height:1.2;margin:0 0 16px;letter-spacing:-.01em}
+h3{font-size:17px;line-height:1.3;margin:0 0 4px}
+p{margin:0 0 12px;max-width:72ch;text-wrap:pretty}
+small,.m{color:var(--mut);font-size:14px}
+a{color:var(--acc);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+
+/* Encabezado: titular a la izquierda, contexto a la derecha */
+header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 40px;align-items:start;padding-block:20px 16px}
+header p{margin:0 0 4px;font-size:15px;line-height:1.45}
+.nav{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center}
+
+/* Controles */
+button,select,input{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:6px 14px}
+button,select{cursor:pointer;transition:background-color .15s,border-color .15s}
+button:hover,select:hover:enabled{border-color:var(--mut)}
+select:disabled{cursor:default;color:var(--mut);background:var(--band)}
+input{width:min(100%,280px)}input::placeholder{color:var(--mut);opacity:1}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+button[aria-pressed=true]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+#mets{display:flex;margin:0;width:fit-content;max-width:100%;border:1px solid var(--line);border-radius:8px;padding:3px;background:var(--band)}
+#mets button{border:0;border-radius:5px;min-height:38px;padding:4px 14px;background:none;font-size:15px;line-height:1.15}
+#mets button:hover{background:var(--line)}#mets button[aria-pressed=true]{background:var(--acc);color:var(--bg);font-weight:600}
+.barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;min-height:46px;margin-bottom:10px}
+
+/* Mapa y ficha */
+.map{display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:32px;align-items:start;padding-top:0}
+.lienzo{position:sticky;top:12px}
+#fig{position:relative;background:var(--sea);border-radius:8px;overflow:hidden;height:clamp(460px,100dvh - 236px,980px)}
+@media(min-width:1000px){.sec #fig{height:clamp(460px,100dvh - 290px,980px)}}
+#svg{display:block;width:100%;height:100%}
+#note{display:block;margin-top:8px;max-width:90ch;line-height:1.4}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:14px;line-height:1.35;padding:8px 10px;border-radius:6px;max-width:240px;display:none;z-index:2}
+#zoom,.zm{position:absolute;right:12px;top:12px;display:grid;gap:6px}#zoom button,.zm button{width:44px;padding:0;font-size:20px}
+.key{font-size:14px;line-height:1.3}
+.key i{flex:none;width:24px;height:16px}
+.key span{display:flex;align-items:center;gap:8px}
+#fig .key{position:absolute;left:16px;bottom:16px;display:grid;pointer-events:none}
+#fig .key span{height:20px}#fig .key i{height:20px}
+#fig .key span:has(.ra){margin-top:6px}
+.key:not(#fig *){display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px}
+.key .r,.key .ra{background:repeating-linear-gradient(135deg,var(--ink) 0 1px,transparent 1px 5px);border:1px solid var(--mut)}
+#svg text{font-weight:600;text-anchor:middle;pointer-events:none}
+
+/* Ficha del lugar elegido */
+.ficha #nm{font-size:26px;margin:0}
+.ficha label.m,.lab{display:block;font-size:14px;color:var(--mut)}
+.ficha select{display:block;width:100%;margin:4px 0 12px;color:var(--ink);font-size:16px;padding-inline:10px}
+.pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;margin-bottom:8px}
+.pick:has(#ls[hidden])>:first-child{grid-column:1/-1}
+dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;margin:12px 0 20px;border-bottom:1px solid var(--line)}
+dl div{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px;padding:4px 0;border-top:1px solid var(--line)}
+dt{font-size:14px;color:var(--mut);line-height:1.2}dd{margin:0;font-size:20px;font-weight:650;line-height:1.15;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* Casos por semana */
+#bars{display:flex;align-items:flex-end;gap:2px;height:180px;border-bottom:1px solid var(--mut);margin-top:8px}
+#bars div{position:relative;flex:1;height:100%;display:flex;align-items:flex-end}
+#bars i{position:relative;z-index:1;display:block;width:100%;background:var(--barra);border-radius:2px 2px 0 0;min-height:1px}
+#bars .par i{background:repeating-linear-gradient(135deg,var(--barra) 0 2px,transparent 2px 5px)}
+#bars s{position:absolute;inset:auto 0 0;background:var(--proy);border-radius:2px 2px 0 0}
+#bars b{z-index:2;position:absolute;left:calc(50% - 1px);width:2px;background:var(--ink)}
+#bars div:hover{background:var(--line)}
+.ley{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0;font-size:14px}.ley i{display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px;border-radius:2px}
+.ley .n{background:var(--barra)}.ley .c{background:repeating-linear-gradient(135deg,var(--barra) 0 2px,transparent 2px 5px)}.ley .p{background:var(--proy)}.ley .g{width:2px;background:var(--ink);border-radius:0}
+.ax{display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}
+#read{min-height:22px;margin:6px 0}
+#sem #eje{position:relative;height:22px;font-size:13px;color:var(--mut)}#sem #eje span{position:absolute;white-space:nowrap}
+
+/* Secciones de lectura */
+.band{background:var(--band)}
+.two{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px}.two p{margin:0;font-size:15px}
+.zon{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}.zon b{display:block;font-size:24px;line-height:1.2}.zon p{font-size:15px;margin:8px 0 0}
+.bar{height:8px;background:var(--line);margin:10px 0}.bar i{display:block;height:100%;background:var(--barra)}
+ul{padding-left:20px;margin:0}li{margin-bottom:8px;max-width:75ch}
+footer{border-top:1px solid var(--line)}footer p{max-width:100ch}
+
+/* Tablas */
+.scroll{overflow:auto;max-height:620px;border-block:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:15px}
+th,td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}th{font-size:14px}td small{display:block}
+thead th{position:sticky;top:0;background:var(--bg);z-index:1}thead th:has(button){padding:0}
+th button{border:0;border-radius:0;width:100%;text-align:inherit;font-weight:600;font-size:14px;padding:6px 10px}
+tbody tr:hover{background:var(--band)}tbody tr[data-i],tbody tr[data-n]{cursor:pointer}
+.sec th:nth-child(2),.sec td:nth-child(2){text-align:left}#mas{margin-top:12px}
+
+/* Mapas por sectores */
+.sec h3{margin-top:18px}.sec #lec{min-height:72px}.sec dl{grid-template-columns:minmax(0,1fr)}.sec dl div{min-height:38px}
+.rk,.axr{display:grid;grid-template-columns:minmax(110px,150px) minmax(0,1fr) 42px;gap:0 12px;padding:2px 6px}
+.rk{align-items:center;width:100%;text-align:left;border:0;border-radius:4px;min-height:32px;background:none;font-size:15px;line-height:1.2}
+.rk:hover,.rk.on{background:var(--band)}.rk.on b{text-decoration:underline}.rk b{font-weight:500}
+.rk span:last-child{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.tr{position:relative;height:18px}.tr u{position:absolute;top:8px;height:2px;background:var(--mut)}.tr i{position:absolute;top:3px;width:12px;height:12px;margin-left:-6px;border-radius:50%;border:1.5px solid var(--ink)}
+.tr em{position:absolute;top:-7px;bottom:-7px;width:1px;background:var(--mut);opacity:.6}
+.axr{padding-block:0;font-size:13px;color:var(--mut)}.axr div{position:relative;height:20px}.axr div span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+
+.en .jun{display:none}
+@media(max-width:999px){
+ header{grid-template-columns:minmax(0,1fr)}.map{grid-template-columns:minmax(0,1fr);gap:24px}.lienzo{position:static}
+ #fig{height:clamp(380px,68dvh,820px)}.two,.zon{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+ :root{--lado:16px}section,footer{padding-block:28px}header{padding-block:16px 14px}h1{font-size:23px}h2{font-size:20px}
+ #mets{width:100%}#mets button{flex:1 1 auto;padding:4px 6px;font-size:14px;min-height:44px}
+ #fig .key{left:10px;bottom:10px;font-size:13px}#fig .key i{width:16px}#fig .key span{height:18px;gap:6px}#fig .key i{height:18px}
+ .two{grid-template-columns:minmax(0,1fr)}.zon{gap:24px 20px}
+ dl{gap:0 16px}dd{font-size:18px}table{font-size:14px}th,td{padding:8px 6px}
+ .rk,.axr{grid-template-columns:112px minmax(0,1fr) 38px;gap:0 8px}.rk{font-size:14px;min-height:44px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

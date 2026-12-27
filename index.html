@@ -1,22 +1,25 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dengue en el Perú y Lima</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#170f11);--ink:light-dark(#24110f,#f7ebe8);--mut:light-dark(#6b5450,#c0a8a3);--line:light-dark(#e6d9d6,#43302f);--acc:light-dark(#b32a2c,#ff9a85)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1b21);--line:light-dark(#d3dee2,#2c424b);--barra:#0c3442}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;height:100vh;height:100dvh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:16px/1.4 Archivo,Arial,sans-serif}
-header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:10px 16px;border-bottom:1px solid var(--line)}
-h1{font-size:18px;margin:0;font-weight:700}
-nav{display:flex;flex-wrap:wrap;gap:6px}
-button{font:inherit;font-size:15px;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:6px 14px;cursor:pointer}
-button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+body{margin:0;height:100vh;height:100dvh;display:flex;flex-direction:column;background:var(--bg);font:16px/1.3 "Hanken Grotesk",Arial,sans-serif}
+header{display:flex;align-items:stretch;gap:32px;padding:0 max(24px,(100vw - 1480px)/2);background:var(--barra);color:#fff}
+h1{align-self:center;font-size:18px;margin:0;font-weight:700;white-space:nowrap}
+nav{display:flex;gap:4px}
+button{position:relative;font:inherit;font-weight:500;color:#c5dbe3;background:none;border:0;min-height:56px;padding:6px 14px;cursor:pointer;transition:color .15s,background-color .15s}
+button:hover{color:#fff;background:#ffffff14}
+button[aria-pressed=true]{color:#fff;font-weight:650}button[aria-pressed=true]::after{content:"";position:absolute;inset:auto 14px 0;height:4px;background:#f2a550}
+:focus-visible{outline:3px solid #7cc6e2;outline-offset:-3px}
 main{position:relative;flex:1;min-height:0;display:flex}
 iframe{flex:1;border:0;height:100%;background:var(--bg)}iframe[hidden]{display:block;position:absolute;inset:0;width:100%;visibility:hidden}
 main.dos iframe+iframe{border-left:1px solid var(--line)}
 @media(max-width:999px){[data-v=ambos]{display:none}}
-@media(max-width:600px){header{padding:8px 10px}h1{display:none}nav{width:100%;flex-wrap:nowrap}button{flex:1;padding:4px 6px;font-size:14px;line-height:1.15}}
+@media(max-width:700px){header{padding:0 8px}h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}nav{width:100%}button{flex:1;min-height:52px;padding:4px 6px;font-size:15px;line-height:1.15}}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
 </style></head><body>
 <header><h1>Dengue en el Perú y Lima</h1><nav aria-label="Mapas"><button data-v="peru">Perú</button><button data-v="lima">Lima por distritos</button><button data-v="sectores">Lima por sectores</button><button data-v="ambos">Perú y Lima a la vez</button></nav></header>
 <main id="m"><iframe id="peru" title="Mapa del Perú" hidden></iframe><iframe id="lima" title="Mapa de Lima" hidden></iframe><iframe id="sectores" title="Mapa de los sectores de Lima" hidden></iframe></main>

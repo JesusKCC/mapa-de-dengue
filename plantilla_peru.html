@@ -2,70 +2,29 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mapa de dengue en el Perú</title>
 <meta name="claude:search" content="Mapa interactivo de casos de dengue en todo el Perú, por departamento y distrito, con corte al {{corte}}. Permite cambiar entre casos acumulados, casos por 100 mil habitantes, última semana y ritmo, acercarse a un departamento, ver la curva semanal de cada distrito y ordenar una tabla.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&display=swap">
+<link rel="stylesheet" href="estilo.css">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#170f11);--ink:light-dark(#24110f,#f7ebe8);--mut:light-dark(#6b5450,#c0a8a3);--line:light-dark(#e6d9d6,#43302f);--band:light-dark(#fbeeea,#22171a);--acc:light-dark(#b32a2c,#ff9a85);--sea:light-dark(#f5f1ef,#211719);
---c0:light-dark(#fbe6df,#452422);--c1:light-dark(#f6c3b4,#6b302c);--c2:light-dark(#ec917c,#8e3a34);--c3:light-dark(#d65a4a,#c0503f);--c4:light-dark(#ad2a2c,#ea8068);--c5:light-dark(#74101e,#ffc3b0);--na:light-dark(#e4e2e0,#48474c);--d0:light-dark(#2f6f9f,#6fb1de);--d1:light-dark(#9cc3de,#2f5a78);--d2:light-dark(#e9e4d8,#57524c)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
-section,header,footer{padding:clamp(24px,3.5vw,48px) max(4vw,16px)}
-section>*,header>*,footer>*{max-width:1240px;margin-inline:auto}
-h1{font-size:clamp(30px,4.4vw,48px);line-height:1.06;margin:0 auto 12px;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
-h2{font-size:clamp(23px,2.6vw,30px);line-height:1.15;margin:0 auto 16px;letter-spacing:-.01em}
-h3{font-size:18px;margin:0 0 4px}p{margin:0 0 12px;max-width:68ch}header p,section>p{margin-inline:auto;max-width:1240px}
-small,.m{color:var(--mut);font-size:14px}a{color:var(--acc)}
-.map{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:start;padding-top:0}
-.ctl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
-button,select{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:6px 14px;cursor:pointer}
-button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-#fig{position:relative;background:var(--sea);border-radius:10px;overflow:hidden}
-#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:14px;line-height:1.35;padding:8px 10px;border-radius:7px;max-width:220px;display:none;z-index:2}
-.key{display:flex;flex-wrap:wrap;gap:6px 14px;margin:10px 0;font-size:14px}.key i{display:inline-block;width:18px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px}
-dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 18px;margin:14px 0 20px}dt{font-size:14px;color:var(--mut);line-height:1.3}dd{margin:0;font-size:clamp(23px,2.8vw,32px);font-weight:600;line-height:1.15}
-#bars{display:flex;align-items:flex-end;gap:2px;height:220px;border-bottom:1px solid var(--mut);margin-top:8px}
-#bars div{flex:1;height:100%;display:flex;align-items:flex-end}#bars i{display:block;width:100%;background:var(--c3);border-radius:3px 3px 0 0;min-height:1px}#bars div:hover i{background:var(--acc)}#bars .par i{background:repeating-linear-gradient(135deg,var(--c3) 0 2px,transparent 2px 5px)}
-#bars div{position:relative}#bars .pr s{position:absolute;inset:auto 0 0;background:var(--c1);border-radius:3px 3px 0 0}#bars .pr i{position:relative;z-index:1}#bars .pr b{z-index:2;position:absolute;left:calc(50% - 1px);width:2px;background:var(--ink)}#bars .pr:hover s{background:var(--c2)}
-.ley{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0;font-size:14px}.ley i{display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px;border-radius:2px 2px 0 0}
-.ax{display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}
-#read{min-height:24px;font-size:14px;margin:6px 0 0}
-.band{background:var(--band)}
-.bar{height:10px;background:var(--line);border-radius:4px;margin:10px 0}.bar i{display:block;height:100%;background:var(--c4);border-radius:4px}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px}
-.scroll{overflow:auto;max-height:620px;border-block:1px solid var(--line)}
-table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
-th:first-child,td:first-child{text-align:left;white-space:normal}thead th{position:sticky;top:0;background:var(--bg);padding:0;z-index:1}th button{border:0;width:100%;text-align:inherit;font-weight:600;font-size:14px;padding:6px 10px}
-tbody tr{cursor:pointer}tbody tr:hover{background:var(--band)}
-ul{padding-left:20px;margin:0}li{margin-bottom:8px;max-width:75ch}
-@media(max-width:860px){.map{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){table{font-size:14px}th,td{padding:8px 6px}dl{gap:12px}}
-#svg{display:block;width:100%;aspect-ratio:.704;max-height:min(820px,92vh);touch-action:pan-y}#svg.z{cursor:grab;touch-action:none}
-#svg path{vector-effect:non-scaling-stroke}
-#svg .fo{fill:var(--na);fill-opacity:.35;stroke:var(--bg);stroke-width:1}#svg .su{fill:var(--na)}#svg .o{stroke:var(--bg);stroke-width:1;cursor:pointer}#svg .o:hover{stroke:var(--ink);stroke-width:2}
-#svg .few{fill:url(#ray);pointer-events:none}#svg .b{fill:none;stroke:var(--mut);stroke-width:1.2;pointer-events:none}#svg .q{fill:none;stroke:var(--ink);stroke-width:2.5;pointer-events:none}
-.key .ra{background:repeating-linear-gradient(135deg,var(--ink) 0 1px,transparent 1px 5px);border:1px solid var(--mut)}
-#paso{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;min-height:44px;margin-bottom:10px}#volver{font-weight:600;border-color:var(--ink)}#volver[hidden]{display:none}
-#migas{display:flex;flex-wrap:wrap;align-items:center;gap:2px 6px}#migas button{border:0;padding:4px 2px;min-height:32px;background:none;color:var(--acc);text-decoration:underline}#migas [aria-current]{font-weight:600}
-#svg text{font-weight:600;text-anchor:middle;pointer-events:none;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-linejoin:round}
-#zoom{position:absolute;right:10px;top:10px;display:grid;gap:6px}#zoom button{width:44px;padding:0;font-size:20px}
-.pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:18px}.pick select{width:100%;margin-top:4px}
-input{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:6px 14px;width:min(100%,280px)}
-td small{display:block}
-.en .jun{display:none}
+#svg{touch-action:pan-y}#svg.z{cursor:grab;touch-action:none}#svg path{vector-effect:non-scaling-stroke}
+#svg .fo{fill:var(--na);fill-opacity:.4;stroke:var(--bg);stroke-width:1}#svg .su{fill:var(--na)}#svg .o{stroke:var(--borde);stroke-width:1;cursor:pointer;transition:fill .2s}#svg .o:hover{stroke:var(--ink);stroke-width:2}
+#svg .few{fill:url(#ray);pointer-events:none}#svg .b{fill:none;stroke:var(--mut);stroke-width:1.2;pointer-events:none}#svg .q{fill:none;stroke:var(--ink);stroke-width:3;pointer-events:none}
+#svg text{fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-linejoin:round}
+#paso{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}#volver{font-weight:600;border-color:var(--acc);color:var(--acc)}
+#migas{display:flex;flex-wrap:wrap;align-items:center;gap:2px 6px}#migas button{border:0;padding:4px 2px;min-height:32px;background:none;color:var(--acc);text-decoration:underline;text-underline-offset:3px}#migas [aria-current]{font-weight:600}
 </style></head><body>
 <header><h1>{{titular}}</h1>
-<p>{{bajada}}</p>{{contexto}}<p class="jun"><a href="index.html">Ir al inicio</a> · <a href="lima.html">Ver los 43 distritos de Lima</a> · <a href="lima_sectores.html">Ver todos los sectores de Lima</a></p></header>
-<section class="map"><div>
-<div class="ctl" id="mets" role="group" aria-label="Indicador del mapa"></div>
-<div id="paso"><button id="volver" hidden></button><nav id="migas" aria-label="Nivel del mapa"></nav></div>
+<div>
+<p>{{bajada}}</p>{{contexto}}<p class="jun"><a href="index.html">Ir al inicio</a> · <a href="lima.html">Ver los 43 distritos de Lima</a> · <a href="lima_sectores.html">Ver todos los sectores de Lima</a></p></div></header>
+<section class="map"><div class="lienzo">
+<div class="barra"><div id="paso"><button id="volver" hidden></button><nav id="migas" aria-label="Nivel del mapa"></nav></div><div id="mets" role="group" aria-label="Indicador del mapa"></div></div>
 <div id="fig"><svg id="svg" role="img" aria-label="Mapa del Perú. Los mismos datos están en los selectores y en la tabla."></svg>
-<div id="zoom"><button data-z=".6" aria-label="Acercar">+</button><button data-z="1.667" aria-label="Alejar">−</button></div><div id="tip"></div></div>
-<div class="key" id="key"></div><small id="note"></small></div>
-<div><div class="pick"><label class="m">Departamento<select id="se"></select></label><label class="m">Provincia<select id="sp"></select></label><label class="m">Distrito<select id="sd"></select></label><label class="m" id="ls">Sector<select id="ss"></select></label></div>
-<h2 id="nm" style="margin-bottom:0"></h2><span class="m" id="sub"></span><dl id="kp"></dl><p id="nsec" class="m"></p>
+<div id="zoom"><button data-z=".6" aria-label="Acercar">+</button><button data-z="1.667" aria-label="Alejar">−</button></div><div class="key" id="key"></div><div id="tip"></div></div>
+<small id="note"></small></div>
+<div class="ficha"><div class="pick"><label class="m">Departamento<select id="se"></select></label><label class="m">Provincia<select id="sp"></select></label><label class="m">Distrito<select id="sd"></select></label><label class="m" id="ls">Sector<select id="ss"></select></label></div>
+<h2 id="nm"></h2><span class="m" id="sub"></span><dl id="kp"></dl><p id="nsec" class="m"></p>
 <h3 id="ct">Casos por semana</h3><div id="bars"></div><div class="ax" id="eje">{{eje}}</div>
-<div class="ley"><span><i style="background:var(--c3)"></i>notificados</span><span><i style="background:repeating-linear-gradient(135deg,var(--c3) 0 2px,transparent 2px 5px)"></i>semana en curso, incompleta</span><span class="lp"><i style="background:var(--c1)"></i>proyección</span><span class="lp"><i style="width:2px;background:var(--ink);border-radius:0"></i>rango probable</span></div>
+<div class="ley"><span><i class="n"></i>notificados</span><span><i class="c"></i>semana en curso, incompleta</span><span class="lp"><i class="p"></i>proyección</span><span class="lp"><i class="g"></i>rango probable</span></div>
 <p id="read" class="m"></p><p id="proy"></p><p class="m">Las últimas semanas suelen subir por notificación tardía. La proyección ya descuenta ese retraso, por eso arranca más alta que la última barra.</p></div></section>
 <section class="band"><h2>Qué muestran los datos</h2><div class="two">
 {{hallazgos}}</div></section>
@@ -122,7 +81,7 @@ const poner=v=>{V=v;svg.setAttribute('viewBox',v.join(' '))};
 const marco=b=>{const g=Math.max((b[2]-b[0])*.05,(b[3]-b[1])*.03,.5);return[b[0]-g,b[1]-g,b[2]-b[0]+2*g,b[3]-b[1]+2*g]};
 const esc=v=>Math.max(v[2]/svg.clientWidth,v[3]/svg.clientHeight),uni=()=>esc(V),cerca=()=>uni()<esc(marco(vista.b))*.97;
 const tr=o=>o.k=='s'?`matrix(${SC.m[0]} 0 0 ${SC.m[1]} ${SC.m[2]} ${SC.m[3]})`:'';
-const rotular=()=>{const u=uni(),px=innerWidth<600?12:13,puestos=[],xs=[...vista.hijos].sort((a,b)=>(b.pob||b.t)-(a.pob||a.t)),W=svg.clientWidth*u,H=svg.clientHeight*u,x0=V[0]+V[2]/2-W/2,y0=V[1]+V[3]/2-H/2;$('ray').setAttribute('patternTransform',`scale(${u}) rotate(45)`);
+const rotular=()=>{const u=uni(),px=innerWidth<600?12:13.5,puestos=[],xs=[...vista.hijos].sort((a,b)=>(b.pob||b.t)-(a.pob||a.t)),W=svg.clientWidth*u,H=svg.clientHeight*u,x0=V[0]+V[2]/2-W/2,y0=V[1]+V[3]/2-H/2;$('ray').setAttribute('patternTransform',`scale(${u}) rotate(45)`);
  $('tx').innerHTML=xs.map(o=>{const w=o.n.length*px*.6*u,h=px*1.3*u,x=o.c[0],y=o.c[1];
   if(x-w/2<x0||x+w/2>x0+W||y-h<y0||y+h>y0+H||puestos.length>=30||(o.k!='e'&&w>(o.b[2]-o.b[0])*1.7)||puestos.some(p=>Math.abs(p[0]-x)<(p[2]+w)/2&&Math.abs(p[1]-y)<h))return'';
   puestos.push([x,y,w]);return`<text x="${x}" y="${y+px*.35*u}" font-size="${px*u}" stroke-width="${3*u}">${o.n}</text>`}).join('');svg.classList.toggle('z',cerca())};

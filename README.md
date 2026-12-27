@@ -50,7 +50,7 @@ También se puede actualizar una parte:
 
 Los dos últimos usan cifras que escribe `actualizar.py`, así que conviene ejecutarlo antes.
 
-Para cambiar el diseño o los textos, edite los archivos `plantilla*.html`. Las demás páginas, salvo `index.html`, se generan a partir de ellos y se sobrescriben en cada actualización.
+Para cambiar los textos, edite los archivos `plantilla*.html`; para cambiar el diseño, `estilo.css`, que comparten todos los mapas. Las demás páginas, salvo `index.html`, se generan a partir de ellos y se sobrescriben en cada actualización.
 
 ## Datos para descargar
 

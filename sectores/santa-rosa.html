@@ -1,72 +1,28 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dengue en Santa Rosa por sector</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&display=swap">
+<link rel="stylesheet" href="../estilo.css">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#170f11);--ink:light-dark(#24110f,#f7ebe8);--mut:light-dark(#6b5450,#c0a8a3);--line:light-dark(#e6d9d6,#43302f);--band:light-dark(#fbeeea,#22171a);--acc:light-dark(#b32a2c,#ff9a85);--sea:light-dark(#f5f1ef,#211719);
---n0:light-dark(#eba693,#79423b);--n1:light-dark(#d96f5f,#b0574a);--n2:light-dark(#b5302f,#e58a76);--n3:light-dark(#650c19,#ffd0c0);
---t0:light-dark(#24110f,#fff);--t1:light-dark(#24110f,#fff);--t2:light-dark(#fff,#170f11);--t3:light-dark(#fff,#170f11)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
-section,header,footer{padding:clamp(24px,3.5vw,48px) max(4vw,16px)}
-section>*,header>*,footer>*{max-width:1240px;margin-inline:auto}
-h1{font-size:clamp(28px,4vw,44px);line-height:1.08;margin:0 auto 12px;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
-h2{font-size:clamp(22px,2.5vw,29px);line-height:1.15;margin:0 auto 14px;letter-spacing:-.01em}
-h3{font-size:17px;margin:18px 0 4px}p{margin:0 0 12px}header p,section>p,footer p{margin-inline:auto}
-.m,small{color:var(--mut);font-size:14px}a{color:var(--acc)}
-.nav{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}#svg .z{fill:var(--line);opacity:.55}.map{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start;padding-top:0}
-.ctl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
-button,select{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:6px 14px;cursor:pointer}
-button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-#fig{position:relative;background:var(--sea);border-radius:10px;overflow:hidden}
-#svg{display:block;width:100%;height:auto;max-height:860px}
-#svg .s{stroke:var(--bg);stroke-width:2;stroke-linejoin:round;cursor:pointer}
-#svg .few{fill:url(#ray);pointer-events:none}
-#svg .s:hover{stroke:var(--ink);stroke-width:3}#svg .s:focus{outline:none}
-#svg #sel_{fill:none;stroke:var(--ink);stroke-width:5;stroke-linejoin:round;pointer-events:none}
-#svg .b{fill:none;stroke:var(--mut);stroke-width:2.5;pointer-events:none}
-#svg .v{fill:none;stroke:var(--ink);stroke-width:1.6;opacity:.45;stroke-dasharray:7 4;pointer-events:none}
-#svg text{font-weight:700;font-size:19px;text-anchor:middle;pointer-events:none}
-#svg text.vn{font-size:14px;font-weight:500;fill:var(--ink);paint-order:stroke;stroke:var(--sea);stroke-width:4px;stroke-linejoin:round}
-#svg text.o{font-size:15px;font-weight:500;fill:var(--mut)}
-#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:14px;line-height:1.35;padding:8px 10px;border-radius:7px;max-width:240px;display:none;z-index:2}
-.key{display:flex;flex-wrap:wrap;gap:6px 16px;margin:10px 0 6px;font-size:14px}.key i{display:inline-block;width:18px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px}
-.key .r{background:repeating-linear-gradient(135deg,var(--ink) 0 1px,transparent 1px 5px);border:1px solid var(--mut)}
-dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 18px;margin:14px 0}dt{font-size:14px;color:var(--mut);line-height:1.3}dd{margin:0;font-size:clamp(21px,2.4vw,28px);font-weight:600;line-height:1.2}
-#lec{min-height:72px}
-.band{background:var(--band)}
-.rk{display:grid;grid-template-columns:minmax(120px,190px) minmax(0,1fr) 42px;gap:0 12px;align-items:center;width:100%;text-align:left;border:0;border-radius:4px;padding:2px 6px;min-height:28px;background:none;font-size:15px;line-height:1.2}
-.rk:hover,.rk.on{background:var(--band)}.rk.on b{text-decoration:underline}
-.rk b{font-weight:500}.rk span:last-child{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
-.tr{position:relative;height:18px}.tr u{position:absolute;top:8px;height:2px;background:var(--mut)}.tr i{position:absolute;top:3px;width:12px;height:12px;margin-left:-6px;border-radius:50%;border:1.5px solid var(--ink)}
-.tr em{position:absolute;top:-7px;bottom:-7px;width:1px;background:var(--mut);opacity:.6}
-.axr{display:grid;grid-template-columns:minmax(120px,190px) minmax(0,1fr) 42px;gap:0 12px;padding:0 6px;font-size:13px;color:var(--mut)}.axr div{position:relative;height:20px}.axr div span{position:absolute;transform:translateX(-50%);white-space:nowrap}
-.scroll{overflow-x:auto;border-block:1px solid var(--line)}
-table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:15px}th,td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
-th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}th{font-size:14px}
-#bars{display:flex;align-items:flex-end;gap:2px;height:220px;border-bottom:1px solid var(--mut);margin-top:8px}
-#bars div{position:relative;flex:1;height:100%;display:flex;align-items:flex-end}#bars i{position:relative;z-index:1;display:block;width:100%;background:var(--n2);border-radius:3px 3px 0 0;min-height:1px}#bars div:hover i{background:var(--acc)}#bars .par i{background:repeating-linear-gradient(135deg,var(--n2) 0 2px,transparent 2px 5px)}
-#bars s{position:absolute;inset:auto 0 0;background:var(--n0);border-radius:3px 3px 0 0}#bars b{z-index:2;position:absolute;left:calc(50% - 1px);width:2px;background:var(--ink)}#bars div:hover s{background:var(--n1)}
-.ley{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0;font-size:14px}.ley i{display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px;border-radius:2px 2px 0 0}
-#eje{position:relative;height:22px;font-size:13px;color:var(--mut)}#eje span{position:absolute;white-space:nowrap}#read{min-height:24px}
-ul{padding-left:20px;margin:0 auto}li{margin-bottom:9px;max-width:82ch}
-@media(max-width:900px){.map{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){#svg text{font-size:23px}#svg text.vn,#svg text.o{font-size:19px}.rk,.axr{grid-template-columns:128px minmax(0,1fr) 40px;gap:0 8px}.rk{font-size:14px;min-height:36px}dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.en .jun{display:none}
-</style></head><body>
-<header><h1 id="tit"></h1><p id="baj"></p><p class="nav"><a href="../lima.html">Ver el mapa de los 43 distritos de Lima</a><a class="jun" href="../index.html">Ir al inicio</a><a href="../lima_sectores.html">Ver todos los sectores de Lima</a><select id="ir" aria-label="Ir a otro distrito"><option value="" selected>Ir a otro distrito…</option><option value="ancon.html">Ancón</option><option value="ate.html">Ate</option><option value="barranco.html">Barranco</option><option value="brena.html">Breña</option><option value="carabayllo.html">Carabayllo</option><option value="chaclacayo.html">Chaclacayo</option><option value="chorrillos.html">Chorrillos</option><option value="cieneguilla.html">Cieneguilla</option><option value="comas.html">Comas</option><option value="el-agustino.html">El Agustino</option><option value="independencia.html">Independencia</option><option value="jesus-maria.html">Jesús María</option><option value="la-molina.html">La Molina</option><option value="la-victoria.html">La Victoria</option><option value="lima.html">Lima</option><option value="lince.html">Lince</option><option value="los-olivos.html">Los Olivos</option><option value="lurigancho.html">Lurigancho</option><option value="lurin.html">Lurín</option><option value="magdalena-del-mar.html">Magdalena del Mar</option><option value="miraflores.html">Miraflores</option><option value="pachacamac.html">Pachacámac</option><option value="pucusana.html">Pucusana</option><option value="pueblo-libre.html">Pueblo Libre</option><option value="puente-piedra.html">Puente Piedra</option><option value="punta-hermosa.html">Punta Hermosa</option><option value="punta-negra.html">Punta Negra</option><option value="rimac.html">Rímac</option><option value="san-bartolo.html">San Bartolo</option><option value="san-borja.html">San Borja</option><option value="san-isidro.html">San Isidro</option><option value="san-juan-de-lurigancho.html">San Juan de Lurigancho</option><option value="../sjm.html">San Juan de Miraflores</option><option value="san-luis.html">San Luis</option><option value="san-martin-de-porres.html">San Martín de Porres</option><option value="san-miguel.html">San Miguel</option><option value="santa-anita.html">Santa Anita</option><option value="santa-maria-del-mar.html">Santa María del Mar</option><option value="santiago-de-surco.html">Santiago de Surco</option><option value="surquillo.html">Surquillo</option><option value="villa-el-salvador.html">Villa El Salvador</option><option value="villa-maria-del-triunfo.html">Villa María del Triunfo</option></select></p></header>
-<section class="map"><div>
-<div class="ctl" id="mets" role="group" aria-label="Casos que usa el índice"></div>
+#svg path{vector-effect:non-scaling-stroke}#svg .z{fill:var(--na);opacity:.55}#svg .s{stroke:var(--bg);stroke-width:1.5;stroke-linejoin:round;cursor:pointer;transition:fill .2s}#svg .few{fill:url(#ray);pointer-events:none}
+#svg .s:hover{stroke:var(--ink);stroke-width:2}#svg .s:focus{outline:none}#svg #sel_{fill:none;stroke:var(--ink);stroke-width:4;stroke-linejoin:round;pointer-events:none}
+#svg .b{fill:none;stroke:var(--mut);stroke-width:2;pointer-events:none}#svg .v{fill:none;stroke:var(--ink);stroke-width:1.4;opacity:.45;stroke-dasharray:7 4;pointer-events:none}
+#svg text{font-size:calc(15px*var(--u,1.2))}#svg text.vn{font-size:calc(12.5px*var(--u,1.2));font-weight:500;fill:var(--ink);paint-order:stroke;stroke:var(--sea);stroke-width:calc(3px*var(--u,1.2));stroke-linejoin:round}
+#svg text.o{font-size:calc(13px*var(--u,1.2));font-weight:500;fill:var(--mut)}
+</style></head><body class="sec">
+<header><h1 id="tit"></h1>
+<div><p id="baj"></p><p class="nav"><a href="../lima.html">Ver el mapa de los 43 distritos de Lima</a><a class="jun" href="../index.html">Ir al inicio</a><a href="../lima_sectores.html">Ver todos los sectores de Lima</a></p></div></header>
+<section class="map"><div class="lienzo">
+<div class="barra"><div id="mets" role="group" aria-label="Casos que usa el índice"></div><select id="ir" aria-label="Ir a otro distrito"><option value="" selected>Ir a otro distrito…</option><option value="ancon.html">Ancón</option><option value="ate.html">Ate</option><option value="barranco.html">Barranco</option><option value="brena.html">Breña</option><option value="carabayllo.html">Carabayllo</option><option value="chaclacayo.html">Chaclacayo</option><option value="chorrillos.html">Chorrillos</option><option value="cieneguilla.html">Cieneguilla</option><option value="comas.html">Comas</option><option value="el-agustino.html">El Agustino</option><option value="independencia.html">Independencia</option><option value="jesus-maria.html">Jesús María</option><option value="la-molina.html">La Molina</option><option value="la-victoria.html">La Victoria</option><option value="lima.html">Lima</option><option value="lince.html">Lince</option><option value="los-olivos.html">Los Olivos</option><option value="lurigancho.html">Lurigancho</option><option value="lurin.html">Lurín</option><option value="magdalena-del-mar.html">Magdalena del Mar</option><option value="miraflores.html">Miraflores</option><option value="pachacamac.html">Pachacámac</option><option value="pucusana.html">Pucusana</option><option value="pueblo-libre.html">Pueblo Libre</option><option value="puente-piedra.html">Puente Piedra</option><option value="punta-hermosa.html">Punta Hermosa</option><option value="punta-negra.html">Punta Negra</option><option value="rimac.html">Rímac</option><option value="san-bartolo.html">San Bartolo</option><option value="san-borja.html">San Borja</option><option value="san-isidro.html">San Isidro</option><option value="san-juan-de-lurigancho.html">San Juan de Lurigancho</option><option value="../sjm.html">San Juan de Miraflores</option><option value="san-luis.html">San Luis</option><option value="san-martin-de-porres.html">San Martín de Porres</option><option value="san-miguel.html">San Miguel</option><option value="santa-anita.html">Santa Anita</option><option value="santa-maria-del-mar.html">Santa María del Mar</option><option value="santiago-de-surco.html">Santiago de Surco</option><option value="surquillo.html">Surquillo</option><option value="villa-el-salvador.html">Villa El Salvador</option><option value="villa-maria-del-triunfo.html">Villa María del Triunfo</option></select></div>
 <div id="fig"><svg id="svg" role="group" aria-label="Mapa de sectores sanitarios de Santa Rosa"></svg><div id="tip"></div></div>
 <div class="key" id="key"></div><small id="note"></small></div>
-<div><label for="sel" class="m">Sector</label><br><select id="sel" style="width:100%;margin:4px 0 16px"></select>
-<h2 id="nm" style="margin-bottom:0"></h2><span class="m" id="sub"></span><dl id="kp"></dl><p id="lec" class="m"></p>
+<div class="ficha"><label for="sel" class="m">Sector</label><select id="sel"></select>
+<h2 id="nm"></h2><span class="m" id="sub"></span><dl id="kp"></dl><p id="lec" class="m"></p>
 <div id="rkb"><h3>Del índice más alto al más bajo</h3><p class="m">El punto es el índice, calculado con los casos con dirección, y la línea, su margen de error de 95 %. Si la línea cruza el 1, no se puede afirmar que el sector esté por encima o por debajo del promedio.</p><div id="rank"></div></div></div></section>
 <section id="sem"><h2>Casos por semana en todo el distrito</h2>
 <div id="bars" role="img"></div><div id="eje" aria-hidden="true"></div>
-<div class="ley"><span><i style="background:var(--n2)"></i>notificados</span><span><i style="background:repeating-linear-gradient(135deg,var(--n2) 0 2px,transparent 2px 5px)"></i>semana en curso, incompleta</span><span class="lp"><i style="background:var(--n0)"></i>proyección</span><span class="lp"><i style="width:2px;background:var(--ink);border-radius:0"></i>rango probable</span></div>
+<div class="ley"><span><i class="n"></i>notificados</span><span><i class="c"></i>semana en curso, incompleta</span><span class="lp"><i class="p"></i>proyección</span><span class="lp"><i class="g"></i>rango probable</span></div>
 <p id="read" class="m"></p><p id="proy"></p><p class="m">Cuenta todos los casos notificados del distrito, también los que no se pueden ubicar en el mapa. <span id="nps">No hay proyección por sector: solo se puede ubicar una parte de los casos, y se publican con más retraso que el total.</span><span class="lp"> La proyección ya descuenta el retraso de notificación, por eso arranca más alta que la última barra.</span></p></section>
 <section class="band"><h2>Qué es el índice</h2>
 <p id="que"></p></section>
@@ -98,6 +54,8 @@ $('svg').innerHTML='<defs><pattern id="ray" width="7" height="7" patternUnits="u
 +`<path class="b" d="${X.borde.map(b=>pa(b,1)).join('')}"/>`+X.vias.map(v=>`<path class="v" d="${v.l.map(l=>pa(l)).join('')}"/>`).join('')+'<path id="sel_"/>'
 +S.map((s,i)=>s.lab>=13?`<text data-t="${i}" x="${s.c[0]}" y="${s.c[1]+7}"></text>`:'').join('')+X.vias.map(v=>v.t?`<text class="vn" x="${v.t[0]}" y="${v.t[1]}">${v.n}</text>`:'').join('')
 +X.otros.map(o=>`<text class="o" x="${o[1]}" y="${o[2]}">${o[0]}</text>`).join('');
+// --u: unidades del mapa por píxel, para que los rótulos midan lo mismo a cualquier tamaño
+new ResizeObserver(()=>{const g=$('svg'),v=g.viewBox.baseVal;if(g.clientWidth)g.style.setProperty('--u',Math.max(v.width/g.clientWidth,v.height/g.clientHeight))}).observe($('svg'));
 const P=[...$('svg').querySelectorAll('[data-i]')],TX=[...$('svg').querySelectorAll('[data-t]')];
 const paint=()=>{P.forEach((p,i)=>{const s=S[i];p.style.fill=`var(--n${lv(s[m])})`;p.setAttribute('aria-label',`${s.n}: índice ${d2(s[m])}, ${NV[lv(s[m])]}${s.poco?', pocos casos':''}`);p.setAttribute('aria-pressed',s==cur)});
  TX.forEach(t=>{const s=S[t.dataset.t];t.textContent=d1(s[m]);t.style.fill=`var(--t${lv(s[m])})`});
