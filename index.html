@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dengue en el Perú y Lima</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#170f11);--ink:light-dark(#24110f,#f7ebe8);--mut:light-dark(#6b5450,#c0a8a3);--line:light-dark(#e6d9d6,#43302f);--acc:light-dark(#b32a2c,#ff9a85)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;height:100vh;height:100dvh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:16px/1.4 Archivo,Arial,sans-serif}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:10px 16px;border-bottom:1px solid var(--line)}
+h1{font-size:18px;margin:0;font-weight:700}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+button{font:inherit;font-size:15px;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:6px 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+main{position:relative;flex:1;min-height:0;display:flex}
+iframe{flex:1;border:0;height:100%;background:var(--bg)}iframe[hidden]{display:block;position:absolute;inset:0;width:100%;visibility:hidden}
+main.dos iframe+iframe{border-left:1px solid var(--line)}
+@media(max-width:999px){[data-v=ambos]{display:none}}
+@media(max-width:600px){header{padding:8px 10px}h1{display:none}nav{width:100%;flex-wrap:nowrap}button{flex:1;padding:4px 6px;font-size:14px;line-height:1.15}}
+</style></head><body>
+<header><h1>Dengue en el Perú y Lima</h1><nav aria-label="Mapas"><button data-v="peru">Perú</button><button data-v="lima">Lima por distritos</button><button data-v="sectores">Lima por sectores</button><button data-v="ambos">Perú y Lima a la vez</button></nav></header>
+<main id="m"><iframe id="peru" title="Mapa del Perú" hidden></iframe><iframe id="lima" title="Mapa de Lima" hidden></iframe><iframe id="sectores" title="Mapa de los sectores de Lima" hidden></iframe></main>
+<script>{
+// Cada mapa se carga la primera vez que se muestra y conserva lo elegido al cambiar de vista.
+const $=i=>document.getElementById(i),INICIO={peru:'peru.html',lima:'lima.html',sectores:'lima_sectores.html'},F=Object.keys(INICIO),ancho=matchMedia('(min-width:1000px)');
+let pedida='',vista='';
+const abrir=(f,url)=>{$(f).src=url;$(f).dataset.ok=1};
+const ver=v=>{pedida=v;vista=v=='ambos'&&!ancho.matches?'peru':v;const con=vista=='ambos'?['peru','lima']:[vista];
+ F.forEach(f=>{const si=con.includes(f);if(si&&!$(f).dataset.ok)abrir(f,INICIO[f]);$(f).hidden=!si});
+ $('m').className=con.length>1?'dos':'';document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v==vista));
+ try{history.replaceState(null,'','#'+v)}catch{}};
+// Pulsar la vista que ya está abierta la devuelve a su mapa inicial
+document.querySelector('nav').onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.v;if(v==vista)(v=='ambos'?['peru','lima']:[v]).forEach(f=>abrir(f,INICIO[f]));else ver(v)};
+ancho.onchange=()=>ver(pedida);
+// Los mapas avisan de sus enlaces a otros mapas, para abrirlos en el panel que corresponde
+addEventListener('message',e=>{const de=F.find(f=>$(f).contentWindow==e.source),u=e.data&&e.data.mapa;if(!de||typeof u!='string'||!/^(sectores\/[a-z-]+|sjm|peru|index|lima|lima_sectores)\.html$/.test(u))return;
+ if(u=='peru.html'||u=='index.html')return ver('peru');
+ if(vista=='ambos')return abrir('lima',u);
+ const f=u=='lima.html'?'lima':u=='lima_sectores.html'?'sectores':de=='peru'?'lima':de;
+ if(f==de||u!=INICIO[f]||!$(f).dataset.ok)abrir(f,u);ver(f)});
+const h=location.hash.slice(1);ver(h=='ambos'||INICIO[h]?h:'peru');
+}</script></body></html>

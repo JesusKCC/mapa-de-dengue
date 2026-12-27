@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mapa de dengue en el Perú</title>
+<meta name="claude:search" content="Mapa interactivo de casos de dengue en todo el Perú, por departamento y distrito, con corte al {{corte}}. Permite cambiar entre casos acumulados, casos por 100 mil habitantes, última semana y ritmo, acercarse a un departamento, ver la curva semanal de cada distrito y ordenar una tabla.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#170f11);--ink:light-dark(#24110f,#f7ebe8);--mut:light-dark(#6b5450,#c0a8a3);--line:light-dark(#e6d9d6,#43302f);--band:light-dark(#fbeeea,#22171a);--acc:light-dark(#b32a2c,#ff9a85);--sea:light-dark(#f5f1ef,#211719);
+--c0:light-dark(#fbe6df,#452422);--c1:light-dark(#f6c3b4,#6b302c);--c2:light-dark(#ec917c,#8e3a34);--c3:light-dark(#d65a4a,#c0503f);--c4:light-dark(#ad2a2c,#ea8068);--c5:light-dark(#74101e,#ffc3b0);--na:light-dark(#e4e2e0,#48474c);--d0:light-dark(#2f6f9f,#6fb1de);--d1:light-dark(#9cc3de,#2f5a78);--d2:light-dark(#e9e4d8,#57524c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+section,header,footer{padding:clamp(24px,3.5vw,48px) max(4vw,16px)}
+section>*,header>*,footer>*{max-width:1240px;margin-inline:auto}
+h1{font-size:clamp(30px,4.4vw,48px);line-height:1.06;margin:0 auto 12px;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(23px,2.6vw,30px);line-height:1.15;margin:0 auto 16px;letter-spacing:-.01em}
+h3{font-size:18px;margin:0 0 4px}p{margin:0 0 12px;max-width:68ch}header p,section>p{margin-inline:auto;max-width:1240px}
+small,.m{color:var(--mut);font-size:14px}a{color:var(--acc)}
+.map{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:start;padding-top:0}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+button,select{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:6px 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+#fig{position:relative;background:var(--sea);border-radius:10px;overflow:hidden}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:14px;line-height:1.35;padding:8px 10px;border-radius:7px;max-width:220px;display:none;z-index:2}
+.key{display:flex;flex-wrap:wrap;gap:6px 14px;margin:10px 0;font-size:14px}.key i{display:inline-block;width:18px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px}
+dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 18px;margin:14px 0 20px}dt{font-size:14px;color:var(--mut);line-height:1.3}dd{margin:0;font-size:clamp(23px,2.8vw,32px);font-weight:600;line-height:1.15}
+#bars{display:flex;align-items:flex-end;gap:2px;height:220px;border-bottom:1px solid var(--mut);margin-top:8px}
+#bars div{flex:1;height:100%;display:flex;align-items:flex-end}#bars i{display:block;width:100%;background:var(--c3);border-radius:3px 3px 0 0;min-height:1px}#bars div:hover i{background:var(--acc)}#bars .par i{background:repeating-linear-gradient(135deg,var(--c3) 0 2px,transparent 2px 5px)}
+#bars div{position:relative}#bars .pr s{position:absolute;inset:auto 0 0;background:var(--c1);border-radius:3px 3px 0 0}#bars .pr i{position:relative;z-index:1}#bars .pr b{z-index:2;position:absolute;left:calc(50% - 1px);width:2px;background:var(--ink)}#bars .pr:hover s{background:var(--c2)}
+.ley{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0;font-size:14px}.ley i{display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px;border-radius:2px 2px 0 0}
+.ax{display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}
+#read{min-height:24px;font-size:14px;margin:6px 0 0}
+.band{background:var(--band)}
+.bar{height:10px;background:var(--line);border-radius:4px;margin:10px 0}.bar i{display:block;height:100%;background:var(--c4);border-radius:4px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px}
+.scroll{overflow:auto;max-height:620px;border-block:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}thead th{position:sticky;top:0;background:var(--bg);padding:0;z-index:1}th button{border:0;width:100%;text-align:inherit;font-weight:600;font-size:14px;padding:6px 10px}
+tbody tr{cursor:pointer}tbody tr:hover{background:var(--band)}
+ul{padding-left:20px;margin:0}li{margin-bottom:8px;max-width:75ch}
+@media(max-width:860px){.map{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:14px}th,td{padding:8px 6px}dl{gap:12px}}
+#svg{display:block;width:100%;aspect-ratio:.704;max-height:min(820px,92vh);touch-action:pan-y}#svg.z{cursor:grab;touch-action:none}
+#svg path{vector-effect:non-scaling-stroke}
+#svg .fo{fill:var(--na);fill-opacity:.35;stroke:var(--bg);stroke-width:1}#svg .su{fill:var(--na)}#svg .o{stroke:var(--bg);stroke-width:1;cursor:pointer}#svg .o:hover{stroke:var(--ink);stroke-width:2}
+#svg .few{fill:url(#ray);pointer-events:none}#svg .b{fill:none;stroke:var(--mut);stroke-width:1.2;pointer-events:none}#svg .q{fill:none;stroke:var(--ink);stroke-width:2.5;pointer-events:none}
+.key .ra{background:repeating-linear-gradient(135deg,var(--ink) 0 1px,transparent 1px 5px);border:1px solid var(--mut)}
+#paso{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;min-height:44px;margin-bottom:10px}#volver{font-weight:600;border-color:var(--ink)}#volver[hidden]{display:none}
+#migas{display:flex;flex-wrap:wrap;align-items:center;gap:2px 6px}#migas button{border:0;padding:4px 2px;min-height:32px;background:none;color:var(--acc);text-decoration:underline}#migas [aria-current]{font-weight:600}
+#svg text{font-weight:600;text-anchor:middle;pointer-events:none;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-linejoin:round}
+#zoom{position:absolute;right:10px;top:10px;display:grid;gap:6px}#zoom button{width:44px;padding:0;font-size:20px}
+.pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:18px}.pick select{width:100%;margin-top:4px}
+input{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:6px 14px;width:min(100%,280px)}
+td small{display:block}
+.en .jun{display:none}
+</style></head><body>
+<header><h1>{{titular}}</h1>
+<p>{{bajada}}</p>{{contexto}}<p class="jun"><a href="index.html">Ir al inicio</a> · <a href="lima.html">Ver los 43 distritos de Lima</a> · <a href="lima_sectores.html">Ver todos los sectores de Lima</a></p></header>
+<section class="map"><div>
+<div class="ctl" id="mets" role="group" aria-label="Indicador del mapa"></div>
+<div id="paso"><button id="volver" hidden></button><nav id="migas" aria-label="Nivel del mapa"></nav></div>
+<div id="fig"><svg id="svg" role="img" aria-label="Mapa del Perú. Los mismos datos están en los selectores y en la tabla."></svg>
+<div id="zoom"><button data-z=".6" aria-label="Acercar">+</button><button data-z="1.667" aria-label="Alejar">−</button></div><div id="tip"></div></div>
+<div class="key" id="key"></div><small id="note"></small></div>
+<div><div class="pick"><label class="m">Departamento<select id="se"></select></label><label class="m">Provincia<select id="sp"></select></label><label class="m">Distrito<select id="sd"></select></label><label class="m" id="ls">Sector<select id="ss"></select></label></div>
+<h2 id="nm" style="margin-bottom:0"></h2><span class="m" id="sub"></span><dl id="kp"></dl><p id="nsec" class="m"></p>
+<h3 id="ct">Casos por semana</h3><div id="bars"></div><div class="ax" id="eje">{{eje}}</div>
+<div class="ley"><span><i style="background:var(--c3)"></i>notificados</span><span><i style="background:repeating-linear-gradient(135deg,var(--c3) 0 2px,transparent 2px 5px)"></i>semana en curso, incompleta</span><span class="lp"><i style="background:var(--c1)"></i>proyección</span><span class="lp"><i style="width:2px;background:var(--ink);border-radius:0"></i>rango probable</span></div>
+<p id="read" class="m"></p><p id="proy"></p><p class="m">Las últimas semanas suelen subir por notificación tardía. La proyección ya descuenta ese retraso, por eso arranca más alta que la última barra.</p></div></section>
+<section class="band"><h2>Qué muestran los datos</h2><div class="two">
+{{hallazgos}}</div></section>
+<section><h2 id="tt"></h2><div class="ctl"><button data-t="e">Departamentos</button><button data-t="p">Provincias</button><button data-t="d">Distritos</button><input id="bus" type="search" placeholder="Buscar distrito o provincia" aria-label="Buscar distrito o provincia"></div>
+<div class="scroll"><table><thead><tr id="hd"></tr></thead><tbody id="tb"></tbody></table></div></section>
+<section class="band"><h2>Cómo leer estas cifras</h2><ul>
+<li>Son casos confirmados ({{confirmados}} %) y probables ({{probables}} %). El distrito es el lugar probable de contagio, no el domicilio ni el hospital.</li>
+<li>El mapa se despliega por niveles: departamentos, provincias y distritos. En la provincia de Lima llega hasta los sectores sanitarios; fuera de ella, el distrito es la división más pequeña con datos.</li>
+<li>Los colores usan una escala distinta en cada nivel, así que no se pueden comparar entre niveles.</li>
+<li>En los sectores, el color es un índice de casos por habitante frente al promedio de Lima. Es un cálculo propio, usa solo los casos que se pueden ubicar y tiene un corte anterior al del resto del mapa.</li>
+<li>El gris indica lugares sin casos notificados este año. No significa que el riesgo sea cero.</li>
+{{sin_contorno}}<li>El color cubre todo el distrito aunque los casos estén en una sola localidad. En la selva y la sierra hay distritos muy extensos y con poca población.</li>
+<li>Los casos por 100 mil son la incidencia que publica el CDC-Minsa. Las de Lima (departamento) y del país se calculan aquí a partir de ellas. En distritos con poca población la tasa es inestable.</li>
+<li>{{ritmo}} No se calcula con menos de 20 casos en la base.</li>
+<li>La proyección es un cálculo propio, no oficial. Prolonga el crecimiento de las últimas seis semanas completas, cada vez más amortiguado y con un tope de 22 % semanal, tras corregir el retraso de notificación, que se estima con pocos datos. No considera el clima, la vacunación ni el control del mosquito, y no puede anticipar cuándo llegará el pico. Probada en semanas pasadas de 2026, el error típico fue de 14 % a 42 % a una semana y de 43 % a 82 % a cuatro; es mayor donde hay menos casos.</li>
+<li>Por distrito, la sala da los fallecidos en una sola cifra, que incluye los que siguen en investigación.</li>
+<li>Un guion en los casos por 100 mil indica que el CDC-Minsa no publica esa tasa.</li>
+<li>Para más detalle de la capital, vea el <a href="lima.html">mapa de los 43 distritos de Lima</a>.</li></ul></section>
+<footer><h2>Fuentes</h2><p class="m"><a href="https://app7.dge.gob.pe/maps2/shiny_sala_diaria_web/?enf=dengue">Sala situacional diaria, CDC-Minsa</a> (casos, tasas, semanas, fallecidos y límites del mapa){{fuentes_contexto}}. Cinco límites que la sala no trae: © colaboradores de <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>. Límites de los distritos sin casos: <a href="https://github.com/juaneladio/peru-geojson">peru-geojson</a> (MPL 2.0). Los límites son referenciales.</p>
+<p class="m">Página independiente, no oficial. Ante fiebre con dolor abdominal intenso, vómitos persistentes o sangrado, acuda de inmediato a un establecimiento de salud.</p></footer>
+<script src="datos/sectores_mapa.js"></script>
+<script>{
+const X={{datos}};
+const $=i=>document.getElementById(i),f=n=>String(Math.round(n)).replace(/\B(?=(\d{3})+$)/g,'\u202f'),sum=a=>a.reduce((p,c)=>p+c,0);
+const D=X.d,E=X.e,k=X.k,N=D[0].w.length,x=v=>v==null?'–':'×'+v.toFixed(1).replace('.',',');
+const rit=w=>{const b=w[k-4]+w[k-3];return b>=20?(w[k-2]+w[k-1])/b:null},fin=o=>{o.s=o.w[k-1];o.r=rit(o.w)};
+const semanas=os=>Array.from({length:N},(_,i)=>sum(os.map(o=>o.w[i])));
+// Niveles: país > departamentos > provincias > distritos > sectores (solo en la provincia de Lima)
+const NODOS=[],TIPO={e:'departamento',p:'provincia',d:'distrito'},slug=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-');
+const nodo=(o,k,sup)=>{o.k=k;o.sup=sup;o.id=NODOS.push(o)-1};
+const P={n:'Perú',inc:X.inc,y:X.y,w:semanas(D)};['t','conf','f','i'].forEach(c=>P[c]=sum(E.map(e=>e[c])));P.m=P.f+P.i;fin(P);nodo(P,'pais',null);P.hijos=E;
+D.forEach(fin);X.g.forEach(o=>{Object.assign(o,{t:0,inc:0,g:0,a:0,m:0,w:Array(N).fill(0)});fin(o)});
+const SC=window.SECTORES,TD=[...D,...X.g],V0=X.v;
+E.forEach(e=>{const vs=V0.filter(v=>v.e==e.n),ds=D.filter(o=>o.e==e.n);e.ds=ds;e.w=semanas(ds);e.m=e.f+e.i;fin(e);nodo(e,'e',P);const una=vs.length==1;
+ vs.forEach(v=>{v.ds=ds.filter(o=>o.q==v.n);v.w=semanas(v.ds);v.m=v.f+v.i;fin(v);nodo(v,'p',e);v.hijos=TD.filter(o=>o.e==e.n&&o.q==v.n);v.hijos.forEach(o=>{nodo(o,'d',una?e:v);o.pv=v})});
+ e.hijos=una?vs[0].hijos:vs;e.ps=una?[]:vs});
+if(SC)D.filter(o=>o.e=='Lima'&&o.q=='Lima'&&SC.d[o.n]).forEach(o=>{const z=SC.d[o.n],[a,q,b,c]=SC.m;o.sec=z;o.hijos=z.s;z.s.forEach(s=>{s.c=[a*s.x+b,q*s.y+c];const r=a*s.r*1.6;s.b=[s.c[0]-r,s.c[1]-r,s.c[0]+r,s.c[1]+r];s.w=o.w;s.y=o.y;s.d=s.g;nodo(s,'s',o)})});
+const linea=o=>{const r=[];for(;o;o=o.sup)r.unshift(o);return r},ruta=o=>o==P?'peru':linea(o).slice(1).map(q=>slug(q.n)).join('/');
+const buscar=h=>{let o=P;for(const s of decodeURIComponent(h).replace(/^#/,'').split('/')){if(!s||s=='peru')continue;const q=(o.hijos||[]).find(c=>slug(c.n)==s);if(!q)break;o=q}return o};
+const sube=(o,k)=>linea(o).find(q=>q.k==k),et=o=>o==P?'todo el Perú':o.n=='Callao'?'el Callao':o.k=='s'?o.n:o.k=='d'?o.n:`${o.n} (${TIPO[o.k]})`;
+const M={t:['Casos {{anio}}',{e:[100,1000,5000,10000,30000],p:[10,100,500,2000,8000],d:[10,50,250,1000,3000]},'Casos acumulados en {{anio}}, confirmados y probables.'],
+inc:['Por 100 mil hab.',{e:[10,100,500,1000,2000],p:[10,50,250,1000,2500],d:[50,250,1000,2500,5000]},'Casos de {{anio}} por cada 100 mil habitantes: compara el riesgo entre lugares de distinto tamaño.'],
+s:['Última semana',{e:[1,50,250,1000,2000],p:[1,10,50,250,1000],d:[1,10,50,150,300]},'Casos del {{semana}} (SE {{se}}). Cifra provisional.'],
+r:['Ritmo',{e:[.5,.9,1.1,1.5,2],p:[.5,.9,1.1,1.5,2],d:[.5,.9,1.1,1.5,2]},'Casos de las dos últimas semanas completas frente a las dos anteriores. Azul, bajan; rojo, suben; gris, menos de 20 casos en la base.']};
+const MS={aj:['Índice corregido','Casos por habitante frente al promedio de Lima (1 = promedio). Compensa que el CDC ubica más direcciones en unos distritos que en otros.'],il:['Índice con casos ubicados','Casos por habitante frente al promedio de Lima (1 = promedio), solo con los casos ubicados por dirección.']},NV=['Bajo','Medio','Alto','Muy alto'],RG=['menos de 0,75','0,75 a 1,25','1,25 a 2','2 o más'],CS=['c1','c2','c4','c5'],lv=i=>i>=2?3:i>=1.25?2:i>=.75?1:0,d2=v=>v.toFixed(2).replace('.',',');
+let m='t',ms='aj',cur=null,vista=null,tb='e',so='t',dir=-1;
+const nv=()=>vista.hijos[0].k,cols=()=>m=='r'?['d0','d1','d2','c2','c3','c5']:['c0','c1','c2','c3','c4','c5'];
+const fmt=(c,v)=>c=='r'?x(v):v==null?'–':f(v),color=o=>o.k=='s'?`var(--${CS[lv(o[ms])]})`:o[m]==null||(m!='r'&&!o.t)?'var(--na)':`var(--${cols()[M[m][1][o.k].filter(b=>o[m]>=b).length]})`;
+const svg=$('svg');
+svg.innerHTML=`<defs><pattern id="ray" width="7" height="7" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="7" style="stroke:var(--ink)" stroke-width="1" opacity=".38"/></pattern></defs><path class="fo" id="fo" d="${E.map(e=>e.d).join('')}"/><path class="su" id="su" fill-rule="evenodd"/><g id="un"></g><path class="b" id="bo"/><path class="q" id="q"/><g id="tx"></g>`;
+const caja=os=>[Math.min(...os.map(o=>o.b[0])),Math.min(...os.map(o=>o.b[1])),Math.max(...os.map(o=>o.b[2])),Math.max(...os.map(o=>o.b[3]))];
+P.b=caja(E);let V,raf;
+const poner=v=>{V=v;svg.setAttribute('viewBox',v.join(' '))};
+const marco=b=>{const g=Math.max((b[2]-b[0])*.05,(b[3]-b[1])*.03,.5);return[b[0]-g,b[1]-g,b[2]-b[0]+2*g,b[3]-b[1]+2*g]};
+const esc=v=>Math.max(v[2]/svg.clientWidth,v[3]/svg.clientHeight),uni=()=>esc(V),cerca=()=>uni()<esc(marco(vista.b))*.97;
+const tr=o=>o.k=='s'?`matrix(${SC.m[0]} 0 0 ${SC.m[1]} ${SC.m[2]} ${SC.m[3]})`:'';
+const rotular=()=>{const u=uni(),px=innerWidth<600?12:13,puestos=[],xs=[...vista.hijos].sort((a,b)=>(b.pob||b.t)-(a.pob||a.t)),W=svg.clientWidth*u,H=svg.clientHeight*u,x0=V[0]+V[2]/2-W/2,y0=V[1]+V[3]/2-H/2;$('ray').setAttribute('patternTransform',`scale(${u}) rotate(45)`);
+ $('tx').innerHTML=xs.map(o=>{const w=o.n.length*px*.6*u,h=px*1.3*u,x=o.c[0],y=o.c[1];
+  if(x-w/2<x0||x+w/2>x0+W||y-h<y0||y+h>y0+H||puestos.length>=30||(o.k!='e'&&w>(o.b[2]-o.b[0])*1.7)||puestos.some(p=>Math.abs(p[0]-x)<(p[2]+w)/2&&Math.abs(p[1]-y)<h))return'';
+  puestos.push([x,y,w]);return`<text x="${x}" y="${y+px*.35*u}" font-size="${px*u}" stroke-width="${3*u}">${o.n}</text>`}).join('');svg.classList.toggle('z',cerca())};
+const ir=z=>{cancelAnimationFrame(raf);const a=V;if(!a||document.hidden||matchMedia('(prefers-reduced-motion:reduce)').matches){poner(z);rotular();return}
+ $('tx').innerHTML='';const t0=performance.now(),paso=t=>{const q=Math.min(1,Math.max(0,t-t0)/350),e=1-(1-q)**3;poner(a.map((v,i)=>v+(z[i]-v)*e));if(q<1)raf=requestAnimationFrame(paso);else rotular()};raf=requestAnimationFrame(paso)};
+const dibujar=()=>{const s=nv()=='s';$('fo').style.display=vista==P?'none':'';const b=vista==P||s?'':vista.d;$('su').setAttribute('d',b);$('bo').setAttribute('d',b);
+ $('un').innerHTML=(s?`<g transform="${tr(vista.hijos[0])}">`:'<g>')+vista.hijos.map(o=>`<path class="o" fill-rule="evenodd" data-n="${o.id}" d="${o.d}"/>`+(o.poco?`<path class="few" fill-rule="evenodd" d="${o.d}"/>`:'')).join('')+'</g>';
+ $('mets').innerHTML=Object.entries(s?MS:M).map(([c,q])=>`<button data-m="${c}">${q[0]}</button>`).join('')};
+const paint=()=>{const s=nv()=='s',a=s?ms:m;$('un').querySelectorAll('.o').forEach(p=>p.style.fill=color(NODOS[p.dataset.n]));
+ $('q').setAttribute('d',cur==vista?'':cur.d);$('q').setAttribute('transform',cur==vista?'':tr(cur));
+ [...$('mets').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.m==a));
+ if(s){$('key').innerHTML=CS.map((c,i)=>`<span><i style="background:var(--${c})"></i>${NV[i]}: ${RG[i]}</span>`).join('')+`<span><i class="ra"></i>Menos de ${SC.minimo} casos con dirección: poco fiable</span>`;$('note').textContent=`${MS[ms][1]} Sectores con corte al ${SC.corte}.`;return}
+ const b=M[m][1][nv()],g=v=>m=='r'?'×'+String(v).replace('.',','):f(v),c=cols();
+ $('key').innerHTML=(m=='r'?'':'<span><i style="background:var(--na)"></i>sin casos</span>')+c.map((q,i)=>i==0&&m!='r'&&b[0]==1?(m=='s'?`<span><i style="background:var(--${q})"></i>0 esta semana</span>`:''):`<span><i style="background:var(--${q})"></i>${i==0?'menos de '+g(b[0]):i==5?g(b[4])+' o más':g(b[i-1])+' a '+g(b[i])}</span>`).join('');$('note').textContent=M[m][2]};
+const red=n=>{const p=10**Math.max(0,Math.floor(Math.log10(n||1))-1);return f(Math.round(n/p)*p)};
+const wk=i=>{const[y,q,e]=X.s.split('-'),a=new Date(y,q-1,+e+i*7),b=new Date(y,q-1,+e+6+i*7),o={day:'numeric',month:'short'};return a.toLocaleDateString('es-PE',o)+' – '+b.toLocaleDateString('es-PE',o)};
+const lista=(id,os,t,v)=>{const s=$(id);s.disabled=!os.length;s.innerHTML=`<option value="">${t}</option>`+os.map(o=>[o.n+(o.k=='d'&&os.some(r=>r!=o&&r.n==o.n)?` (${o.q})`:''),o.id]).sort((a,b)=>a[0].localeCompare(b[0],'es')).map(a=>`<option value="${a[1]}">${a[0]}</option>`).join('');s.value=v?v.id:''};
+const puesto=(o,os)=>`puesto ${1+os.filter(q=>q.t>o.t).length} de ${os.length}`,pl=(n,a,b)=>`${n} ${n==1?a:b}`;
+const show=(o,ancla=true)=>{const antes=vista;cur=o;vista=o.hijos?o:o.sup;const cambia=vista!=antes,e=sube(o,'e'),v=sube(o,'p'),d=sube(o,'d');
+ if(ancla&&location.hash.slice(1)!=ruta(o)&&!(o==P&&!location.hash))location.hash=ruta(o);
+ $('volver').hidden=o==P;if(o!=P)$('volver').textContent=`← Volver a ${et(o.sup)}`;
+ $('migas').innerHTML=linea(o).map((q,i,a)=>i==a.length-1?`<span aria-current="page">${q.n}</span>`:`<button data-n="${q.id}">${q.n}</button><span aria-hidden="true">›</span>`).join('');
+ lista('se',E,'Todo el Perú',e);lista('sp',e?e.ps:[],e?(e.ps.length?'Todas':'No aplica'):'Elija un departamento',v);
+ lista('sd',v?v.hijos:e?(e.ps.length?e.ps.flatMap(q=>q.hijos):e.hijos):[],e?'Todos':'Elija un departamento',d);$('ls').hidden=!(d&&d.hijos);if(d&&d.hijos)lista('ss',d.hijos,'Todos',o.k=='s'?o:null);
+ $('nm').textContent=o.n;const n=o.hijos&&o.hijos.length;
+ $('sub').textContent=o==P?'24 departamentos y el Callao. Toque uno para ver sus provincias':o.k=='e'?`${o.n=='Callao'?'Provincia constitucional':'Departamento'}, ${e.ps.length?n+' provincias':n+' distritos'}. `+(o.t?`${puesto(o,E)[0].toUpperCase()+puesto(o,E).slice(1)} en casos`:'Sin casos notificados este año'):o.k=='p'?`Provincia de ${e.n}, ${pl(n,'distrito','distritos')}. `+(o.t?`${pl(o.ds.length,'tiene','tienen')} casos`:'Sin casos notificados este año'):o.k=='d'?`Distrito de ${o.q}, ${o.e}. `+(o.t?`${puesto(o,D)[0].toUpperCase()+puesto(o,D).slice(1)} con casos en el país`:'Sin casos notificados este año'):`Sector de ${d.n} · ${o.e}`;
+ const en=o.k=='p'&&o.n=='Lima'?['lima.html','ver el mapa de Lima Metropolitana']:o.k=='d'&&o.hijos?[o.sec.h,'ver su página detallada']:null;if(en)$('sub').insertAdjacentHTML('beforeend',` · <a href="${en[0]}">${en[1]}</a>`);
+ $('kp').innerHTML=(o.k=='s'?[['Índice corregido',d2(o.aj)],['Con casos ubicados',d2(o.il)],['Nivel',NV[lv(o[ms])]+(o.poco?'*':'')],['Población 2026',f(o.pob)],['Casos con dirección',f(o.u4)],['4 sem. previas → últimas 4',`${o.p} → ${o.u}`]]:[['Casos {{anio}}',f(o.t)],['Última semana','+'+f(o.s)],['Ritmo, 2 semanas',x(o.r)],['Por 100 mil hab.',fmt('inc',o.inc)],o.conf==null?['Graves',f(o.g)]:['Confirmados',o.t?Math.round(o.conf/o.t*100)+' %':'–'],['Fallecidos*',f(o.m)]]).map(a=>`<div><dt>${a[0]}</dt><dd>${a[1]}</dd></div>`).join('');
+ $('nsec').textContent=o.k=='s'?`${o.lo>1?'Con los casos ubicados está por encima del promedio de Lima, incluso con el margen de error':o.hi<1?'Con los casos ubicados está por debajo del promedio de Lima, incluso con el margen de error':'Con los casos ubicados no se distingue del promedio de Lima: el margen de error incluye el 1'} (${d2(o.lo)} a ${d2(o.hi)}).${o.poco?' *Con tan pocos casos con dirección, el nivel puede cambiar mucho.':''}`:o.k=='d'&&o.hijos?`${n==1?'Es un solo sector sanitario':n+' sectores sanitarios. Toque uno para ver sus cifras'}. Solo se ubica en ellos el ${Math.round(o.sec.d/o.sec.t*100)} % de los casos.`:'';
+ $('ct').textContent=o.k=='s'?`Casos por semana en todo ${d.n}`:'Casos por semana';
+ const h=Math.max(...o.w,1),y=o.y||[],tope=Math.max(h,...y.map(p=>p[2])),nb=Math.max(o.w.length,y.length?k+y.length:0);
+ $('bars').innerHTML=Array.from({length:nb},(_,i)=>{const v=o.w[i]||0,p=y[i-k];return `<div data-w="${i}" class="${i>=k?'par':''}${p?' pr':''}">${i<o.w.length?`<i style="height:${v/tope*100}%"></i>`:''}${p?`<s style="height:${p[0]/tope*100}%"></s><b style="bottom:${p[1]/tope*100}%;height:${(p[2]-p[1])/tope*100}%"></b>`:''}</div>`}).join('');
+ $('eje').style.paddingRight=(nb-o.w.length)/nb*100+'%';document.querySelectorAll('.lp').forEach(e=>e.hidden=!y.length);
+ const u=y.length&&y[y.length-1],c=o.k=='s'?d:o;$('proy').innerHTML=u?`<b>Proyección:</b> si se mantiene la tendencia, unos ${red(u[0])} casos en la semana del ${wk(k+y.length-1)} (rango probable: ${red(u[1])} a ${red(u[2])}).`:k<6?'Sin proyección: faltan semanas completas este año.':'Sin proyección: hay menos de 20 casos en las cuatro últimas semanas completas.';
+ $('read').textContent=(c.t?`Máximo semanal: ${f(h)} ${h==1?'caso':'casos'}. `:'')+(o.k=='s'?'':c.f==null?'*Incluye los que siguen en investigación.':`*${f(c.f)} por dengue y ${f(c.i)} en investigación.`);$('read').dataset.d=$('read').textContent;
+ if(cambia){dibujar();ir(marco(vista.b));tb=vista==P?'e':vista.k=='e'&&vista.ps.length?'p':'d';$('bus').value='';tab()}else rotular();paint()};
+$('bars').onpointermove=e=>{const c=e.target.closest('[data-w]');if(c){const i=+c.dataset.w,p=(cur.y||[])[i-k];$('read').textContent=`${wk(i)}: `+(i<cur.w.length?`${f(cur.w[i])} ${cur.w[i]==1?'caso notificado':'casos notificados'}`:'')+(p?`${i<cur.w.length?'; ':''}proyección ${red(p[0])}, entre ${red(p[1])} y ${red(p[2])}`:'')}};$('bars').onpointerleave=()=>$('read').textContent=$('read').dataset.d;
+$('mets').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(nv()=='s'){ms=b.dataset.m;if(cur.k=='s')show(cur)}else m=b.dataset.m;paint()};
+const que=e=>{const p=e.target.closest('[data-n]');return p&&NODOS[p.dataset.n]};
+$('volver').onclick=()=>show(cur.sup);$('migas').onclick=e=>{const o=que(e);if(o)show(o)};
+addEventListener('keydown',e=>{if(e.key=='Escape'&&cur!=P&&!/INPUT|SELECT/.test(document.activeElement.tagName))show(cur.sup)});
+addEventListener('hashchange',()=>{const o=buscar(location.hash);if(o!=cur)show(o,false)});
+[['se',()=>P],['sp',()=>sube(cur,'e')],['sd',()=>sube(cur,'p')||sube(cur,'e')],['ss',()=>sube(cur,'d')]].forEach(([i,s])=>$(i).onchange=e=>show(e.target.value===''?s():NODOS[e.target.value]));
+const acotar=v=>{const t=marco(vista.b);if(v[2]>=t[2]&&v[3]>=t[3])return t;return[Math.max(t[0]-v[2]/2,Math.min(v[0],t[0]+t[2]-v[2]/2)),Math.max(t[1]-v[3]/2,Math.min(v[1],t[1]+t[3]-v[3]/2)),v[2],v[3]]};
+$('zoom').onclick=e=>{const z=+e.target.dataset.z;if(z&&(z>1||V[2]*z>marco(vista.b)[2]/12))ir(acotar([V[0]+V[2]*(1-z)/2,V[1]+V[3]*(1-z)/2,V[2]*z,V[3]*z]))};
+let a0=null,movio=false;
+svg.onpointerdown=e=>{movio=false;if(cerca()&&e.isPrimary)a0=[e.clientX,e.clientY,V]};
+addEventListener('pointerup',()=>{if(a0&&movio)rotular();a0=null});addEventListener('pointercancel',()=>a0=null);
+svg.onclick=e=>{if(movio)return;const o=que(e);if(o)show(o==cur?o.sup:o)};
+svg.onpointermove=e=>{const t=$('tip');if(a0){const dx=e.clientX-a0[0],dy=e.clientY-a0[1];if(movio||Math.hypot(dx,dy)>5){movio=true;const u=uni();poner(acotar([a0[2][0]-dx*u,a0[2][1]-dy*u,V[2],V[3]]));t.style.display='none';return}}
+ const o=que(e),r=$('fig').getBoundingClientRect();if(!o){t.style.display='none';return}
+ t.innerHTML=`<b>${o.n}</b><br>`+(o.k=='s'?`Índice ${d2(o[ms])}, ${NV[lv(o[ms])].toLowerCase()}<br>${f(o.u4)} casos con dirección, ${f(o.pob)} hab.`:o.t?`${f(o.t)} casos, ${fmt('inc',o.inc)} por 100 mil<br>+${f(o.s)} en la última semana, ritmo ${x(o.r)}`:'Sin casos notificados este año');
+ t.style.display='block';t.style.left=Math.max(4,Math.min(e.clientX-r.left+14,r.width-t.offsetWidth-6))+'px';t.style.top=Math.max(4,e.clientY-r.top-t.offsetHeight-12)+'px'};
+svg.onpointerleave=()=>$('tip').style.display='none';
+const H=[['n','Lugar'],['t','Casos'],['inc','Por 100 mil'],['s','Última sem.'],['r','Ritmo'],['m','Fallecidos*']];
+const tab=()=>{const lim=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),q=lim($('bus').value).trim(),e=sube(cur,'e'),p=sube(cur,'p');
+ const v=q?'d':tb,base=v=='e'?E:v=='p'?(e&&e.ps.length?e.ps:V0).filter(o=>o.t):q?D:p?p.ds:e?e.ds:D,os=base.filter(o=>!q||lim(o.n+' '+o.q).includes(q));
+ $('tt').textContent=q?`Distritos que coinciden: ${os.length}`:v=='e'?'Departamentos y Callao':v=='p'?`${e&&e.ps.length?e.n+': p':'P'}rovincias con casos`:p&&p.n!=e.n?`Provincia de ${p.n}: distritos con casos`:p?`${p.n} (provincia): distritos con casos`:e?`${e.n}: distritos con casos`:`Los ${D.length} distritos con casos`;
+ document.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t==v));
+ $('hd').innerHTML=H.map(h=>`<th aria-sort="${so==h[0]?(dir<0?'descending':'ascending'):'none'}"><button data-k="${h[0]}">${h[1]}${so==h[0]?(dir<0?' ↓':' ↑'):''}</button></th>`).join('');
+ $('tb').innerHTML=[...os].sort((a,b)=>so=='n'?dir*a.n.localeCompare(b.n,'es'):dir*((a[so]??-1)-(b[so]??-1))).map(o=>`<tr data-n="${o.id}"><td>${o.n}${o.k=='e'?'':`<small>${o.k=='d'?o.q+', ':''}${o.e}</small>`}</td>${H.slice(1).map(h=>`<td>${fmt(h[0],o[h[0]])}</td>`).join('')}</tr>`).join('')||`<tr><td colspan="6">${q?'Sin resultados. Solo aparecen los distritos con casos.':'Sin casos notificados este año.'}</td></tr>`};
+$('hd').onclick=e=>{const b=e.target.closest('button');if(!b)return;const c=b.dataset.k;dir=so==c?-dir:c=='n'?1:-1;so=c;tab()};
+document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{tb=b.dataset.t;$('bus').value='';tab()});$('bus').oninput=tab;
+$('tb').onclick=e=>{const o=que(e);if(o){show(o);$('volver').scrollIntoView({block:'start'})}};
+let ancho=0;new ResizeObserver(()=>{if(ancho!=svg.clientWidth){ancho=svg.clientWidth;V&&ancho&&rotular()}}).observe(svg);
+show(buscar(location.hash),false);
+}</script><script>if(self!=top){document.documentElement.classList.add('en');addEventListener('click',e=>{const a=e.target.closest('a[href]'),u=a&&a.getAttribute('href').replace(/^\.\.\//,'');if(u&&/^[\w/-]+\.html$/.test(u)&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey){e.preventDefault();parent.postMessage({mapa:u.includes('/')||!location.pathname.includes('/sectores/')||/^(index|lima|peru|sjm|lima_sectores)\.html$/.test(u)?u:'sectores/'+u},'*')}})}</script>
+</body></html>
