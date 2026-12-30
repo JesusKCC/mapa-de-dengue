@@ -1,333 +1,333 @@
 ﻿distrito,sector,establecimiento,tipo_de_limite,poblacion_2026,casos_por_direccion,casos_por_referencia,indice_en_el_distrito,indice_min_95,indice_max_95,indice_todos_los_ubicados,indice_frente_a_lima,indice_con_poblacion_satelital,ultimas_4_semanas,4_semanas_previas,pocos_casos
-Ancón,Villas de Ancón,P.S. Villas de Ancón,cercanía al establecimiento,40581,622,99,1.68,1.55,1.82,1.52,14.03,,208,134,no
-Ancón,San José,C.S. San José,cercanía al establecimiento,22223,193,11,0.95,0.82,1.1,0.79,7.95,,83,93,no
-Ancón,Ancón,C.M.I. Ancón,cercanía al establecimiento,15065,46,111,0.34,0.25,0.45,0.89,2.79,,25,14,no
-Ancón,Villa Estela / Virgen de las Mercedes,C.S. Villa Estela,cercanía al establecimiento,20331,34,31,0.18,0.13,0.26,0.27,1.53,,13,11,no
-Ate,Túpac Amaru,Establecimiento Túpac Amaru,jurisdicción oficial,9867,44,2,9.98,7.25,13.4,9.62,4.08,12.82,2,0,no
-Ate,Manylsa,Establecimiento Manylsa,jurisdicción oficial,45138,62,1,3.07,2.36,3.94,2.88,1.26,2.8,2,1,no
-Ate,Santa Clara,Establecimiento Santa Clara,jurisdicción oficial,76804,64,2,1.86,1.44,2.38,1.77,0.76,1.52,9,6,no
-Ate,Amauta,Establecimiento Amauta,jurisdicción oficial,30838,25,5,1.81,1.17,2.68,2.01,0.74,2.49,5,1,no
-Ate,Fraternidad Niño Jesús Zona X,Establecimiento Fraternidad Niño Jesús Zona X,jurisdicción oficial,10251,6,0,1.31,0.48,2.85,1.21,0.54,2.71,0,0,sí
-Ate,El Bosque,Establecimiento El Bosque,jurisdicción oficial,8960,5,1,1.25,0.4,2.91,1.38,0.51,2.55,4,0,sí
-Ate,El Éxito,Establecimiento El Éxito,jurisdicción oficial,51685,18,1,0.78,0.46,1.23,0.76,0.32,0.77,7,4,no
-Ate,Alfa y Omega,Establecimiento Alfa y Omega,jurisdicción oficial,37704,13,0,0.77,0.41,1.32,0.71,0.32,0.8,6,0,no
-Ate,Micaela Bastidas,Establecimiento Micaela Bastidas,jurisdicción oficial,58461,20,5,0.77,0.47,1.18,0.88,0.31,0.78,3,4,no
-Ate,La Fraternidad,Establecimiento La Fraternidad,jurisdicción oficial,23121,7,1,0.68,0.27,1.4,0.71,0.28,0.86,3,0,sí
-Ate,Ate,Establecimiento Ate,jurisdicción oficial,32480,7,0,0.48,0.19,0.99,0.44,0.2,0.27,2,2,sí
-Ate,San Fernando,Establecimiento San Fernando,jurisdicción oficial,14558,3,3,0.46,0.09,1.35,0.85,0.19,0.66,1,1,sí
-Ate,San Antonio,Establecimiento San Antonio,jurisdicción oficial,24260,5,4,0.46,0.15,1.08,0.77,0.19,0.65,3,0,sí
-Ate,Fortaleza,Establecimiento Fortaleza,jurisdicción oficial,89983,18,0,0.45,0.27,0.71,0.41,0.18,0.48,7,5,no
-Ate,Salamanca,Establecimiento Salamanca,jurisdicción oficial,35578,7,0,0.44,0.18,0.91,0.41,0.18,0.42,2,2,sí
-Ate,Señor de los Milagros,Establecimiento Señor de los Milagros,jurisdicción oficial,42346,7,3,0.37,0.15,0.76,0.49,0.15,0.54,2,3,sí
-Ate,Hospital de Huaycan,Establecimiento Hospital de Huaycan,jurisdicción oficial,74275,11,0,0.33,0.17,0.59,0.31,0.14,0.34,7,2,no
-Ate,Horacio Zevallos,Establecimiento Horacio Zevallos,jurisdicción oficial,39937,5,0,0.28,0.09,0.65,0.26,0.11,0.27,2,0,sí
-Ate,Gustavo Lanatta,Establecimiento Gustavo Lanatta,jurisdicción oficial,30056,2,0,0.15,0.02,0.54,0.14,0.06,0.11,1,0,sí
-Barranco,Gaudencio Bernasconi,C.S. Gaudencio Bernasconi,jurisdicción oficial,22680,14,2,1.23,0.67,2.06,1.21,0.56,1.54,14,1,no
-Barranco,Alicia Lastres de la Torre,C.S. Alicia Lastres de la Torre,jurisdicción oficial,15120,5,1,0.66,0.21,1.54,0.68,0.3,0.51,4,1,sí
-Breña,Breña,C.S. Breña,cercanía al establecimiento,61014,29,0,1.05,0.7,1.5,1.03,0.44,,21,6,no
-Breña,Chacra Colorada,C.S. Chacra Colorada,cercanía al establecimiento,44786,19,1,0.94,0.56,1.46,0.96,0.39,,14,2,no
-Carabayllo,Su Majestad Hiroito,Establecimiento Su Majestad Hiroito,cercanía al establecimiento,9381,60,12,2.47,1.89,3.18,2.17,5.85,,8,6,no
-Carabayllo,San Pedro de Carabayllo,Establecimiento San Pedro de Carabayllo,cercanía al establecimiento,74237,429,37,2.23,2.03,2.46,1.77,5.29,,90,22,no
-Carabayllo,Jorge Lingan,Establecimiento Jorge Lingan,cercanía al establecimiento,16548,66,29,1.54,1.19,1.96,1.62,3.65,,29,11,no
-Carabayllo,Punchauca,Establecimiento Punchauca,cercanía al establecimiento,46934,120,15,0.99,0.82,1.18,0.81,2.34,,47,10,no
-Carabayllo,Luis Enrique,P.S. Luis Enrique,cercanía al establecimiento,23927,51,30,0.82,0.61,1.08,0.96,1.95,,16,4,no
-Carabayllo,La Flor,C.S. La Flor,cercanía al establecimiento,56211,107,6,0.74,0.6,0.89,0.57,1.74,,60,22,no
-Carabayllo,Raúl Porras Barrenechea,Establecimiento Raúl Porras Barrenechea,cercanía al establecimiento,15587,28,16,0.69,0.46,1.0,0.8,1.64,,16,4,no
-Carabayllo,El Progreso,C.M.I. El Progreso,cercanía al establecimiento,54317,85,146,0.6,0.48,0.75,1.2,1.43,,41,5,no
-Carabayllo,Juan Pablo II,C.S. Juan Pablo II,cercanía al establecimiento,55872,84,110,0.58,0.46,0.72,0.98,1.38,,36,23,no
-Carabayllo,Villa Esperanza,Establecimiento Villa Esperanza,cercanía al establecimiento,26409,39,0,0.57,0.41,0.78,0.42,1.35,,19,7,no
-Carabayllo,San Benito,Establecimiento San Benito,cercanía al establecimiento,44817,53,3,0.46,0.34,0.6,0.35,1.08,,16,9,no
-Carabayllo,Chocas,P.S. Chocas,cercanía al establecimiento,11359,5,10,0.17,0.05,0.4,0.37,0.4,,2,1,sí
-Chaclacayo,Huascata,Establecimiento Huascata,jurisdicción oficial,4552,30,7,5.71,3.85,8.15,5.25,6.03,20.29,1,0,no
-Chaclacayo,Villa Rica,Establecimiento Villa Rica,jurisdicción oficial,4003,5,0,1.08,0.35,2.52,0.81,1.14,2.63,2,0,sí
-Chaclacayo,3 de Octubre,Establecimiento 3 de Octubre,jurisdicción oficial,1107,1,0,0.78,0.01,4.35,0.58,0.83,0.45,0,0,sí
-Chaclacayo,Chaclacayo-lopez Silva,Establecimiento Chaclacayo-lopez Silva,jurisdicción oficial,9077,7,0,0.67,0.27,1.38,0.5,0.71,0.71,2,0,sí
-Chaclacayo,Progreso,Establecimiento Progreso,jurisdicción oficial,7507,4,0,0.46,0.12,1.18,0.34,0.49,0.24,0,1,sí
-Chaclacayo,Morón,Establecimiento Morón,jurisdicción oficial,9477,4,0,0.37,0.1,0.94,0.27,0.39,0.29,2,0,sí
-Chaclacayo,Miguel Grau,Establecimiento Miguel Grau,jurisdicción oficial,7678,2,11,0.23,0.03,0.81,1.09,0.24,0.78,0,0,sí
-Chaclacayo,Perla del Sol,Establecimiento Perla del Sol,jurisdicción oficial,2500,0,0,0.0,0.0,1.27,0.0,0.0,0.0,0,0,sí
-Chorrillos,Delicias de Villa,C.S. Delicias de Villa,jurisdicción oficial,25591,27,35,2.98,1.97,4.34,3.29,0.97,1.98,12,6,no
-Chorrillos,Villa Venturo,P.S. Villa Venturo,jurisdicción oficial,16404,11,0,1.9,0.95,3.39,0.91,0.61,0.87,9,0,no
-Chorrillos,Los Incas,P.S. Los Incas,jurisdicción oficial,14353,7,5,1.38,0.55,2.84,1.14,0.45,0.27,4,0,sí
-Chorrillos,Mateo Pumacahua,P.S. Mateo Pumacahua,jurisdicción oficial,6306,3,7,1.35,0.27,3.93,2.15,0.44,0.89,2,1,sí
-Chorrillos,Virgen del Carmen,C.M.I. Virgen del Carmen (Cho.II),jurisdicción oficial,82023,37,31,1.28,0.9,1.76,1.13,0.41,1.19,28,2,no
-Chorrillos,Santa Isabel de Villa,P.S. Santa Isabel de Villa,jurisdicción oficial,15994,7,0,1.24,0.5,2.55,0.59,0.4,0.91,6,1,sí
-Chorrillos,San Juan de la Libertad,P.S. San Juan de la Libertad,jurisdicción oficial,9597,4,0,1.18,0.32,3.02,0.57,0.38,2.29,0,2,sí
-Chorrillos,Gustavo Lanatta Luján,C.S. Gustavo Lanatta Luján (Cho.I),jurisdicción oficial,49213,14,0,0.8,0.44,1.35,0.39,0.26,1.51,11,2,no
-Chorrillos,Armatambo,P.S. Armatambo,jurisdicción oficial,16404,4,5,0.69,0.19,1.77,0.75,0.22,2.21,1,0,sí
-Chorrillos,Buenos Aires de Villa,C.M.I. Buenos Aires de Villa,jurisdicción oficial,34657,8,30,0.65,0.28,1.29,1.49,0.21,0.85,7,0,sí
-Chorrillos,Vista Alegre De Villa,P.S. Vista Alegre De Villa,jurisdicción oficial,18660,3,0,0.45,0.09,1.33,0.22,0.15,1.07,2,1,sí
-Chorrillos,Santa Teresa de Chorrillos,P.S. Santa Teresa de Chorrillos,jurisdicción oficial,14354,2,1,0.39,0.04,1.42,0.28,0.13,0.99,1,1,sí
-Chorrillos,San Genaro de Villa,C.S. San Genaro de Villa,jurisdicción oficial,42037,5,23,0.34,0.11,0.79,0.91,0.11,0.83,2,1,sí
-Chorrillos,Nueva Caledonia,P.S. Nueva Caledonia,jurisdicción oficial,15379,1,0,0.18,0.0,1.02,0.09,0.06,0.43,1,0,sí
-Chorrillos,Túpac Amaru de Villa,C.S. Túpac Amaru de Villa,jurisdicción oficial,18127,1,8,0.16,0.0,0.87,0.67,0.05,0.25,0,1,sí
-Cieneguilla,Tambo Viejo,Establecimiento Tambo Viejo,jurisdicción oficial,19752,7,2,1.59,0.64,3.27,1.7,0.32,1.57,6,1,sí
-Cieneguilla,Huaycan de Cieneguilla,Establecimiento Huaycan de Cieneguilla,jurisdicción oficial,5857,2,0,1.53,0.17,5.52,1.27,0.31,1.31,2,0,sí
-Cieneguilla,Parques de Manchay,Establecimiento Parques de Manchay,jurisdicción oficial,15683,1,0,0.29,0.0,1.59,0.24,0.06,0.39,1,0,sí
-Cieneguilla,Colca,Establecimiento Colca,jurisdicción oficial,3509,0,0,0.0,0.0,4.68,0.0,0.0,0.0,0,0,sí
-Comas,Luis Alberto Bazagoitia Cárdenas,Establecimiento Luis Alberto Bazagoitia Cárdenas,cercanía al establecimiento,4961,41,1,3.77,2.7,5.11,3.44,7.56,,9,6,no
-Comas,Santiago Apóstol,Establecimiento Santiago Apóstol,cercanía al establecimiento,33068,162,46,2.23,1.9,2.61,2.56,4.48,,92,42,no
-Comas,Collique III Zona,Establecimiento Collique III Zona,cercanía al establecimiento,28046,135,2,2.2,1.84,2.6,1.99,4.41,,86,26,no
-Comas,Milagro de Jesús,P.S. Milagro de Jesús,cercanía al establecimiento,13066,60,0,2.09,1.6,2.7,1.87,4.2,,36,13,no
-Comas,Clorinda Málaga,Establecimiento Clorinda Málaga,cercanía al establecimiento,25792,113,23,2.0,1.65,2.4,2.14,4.01,,29,15,no
-Comas,Año Nuevo,C.S. Año Nuevo,cercanía al establecimiento,28094,114,1,1.85,1.53,2.22,1.67,3.71,,36,14,no
-Comas,Comas,Establecimiento Comas,cercanía al establecimiento,27556,102,0,1.69,1.38,2.05,1.51,3.39,,69,25,no
-Comas,11 de Julio,P.S. 11 de Julio,cercanía al establecimiento,22429,51,0,1.04,0.77,1.36,0.92,2.08,,23,5,no
-Comas,Gustavo Lanatta,Establecimiento Gustavo Lanatta,cercanía al establecimiento,22364,50,0,1.02,0.76,1.34,0.91,2.05,,37,8,no
-Comas,Sangarará,C.S. Sangarará,cercanía al establecimiento,18829,40,0,0.97,0.69,1.32,0.86,1.94,,23,7,no
-Comas,Infantas,Establecimiento Infantas,cercanía al establecimiento,18422,33,2,0.82,0.56,1.15,0.77,1.64,,16,8,no
-Comas,Carlos Phillips,Establecimiento Carlos Phillips,cercanía al establecimiento,29835,51,0,0.78,0.58,1.03,0.7,1.56,,32,11,no
-Comas,Husares de Junín,Establecimiento Husares de Junín,cercanía al establecimiento,34311,59,0,0.78,0.6,1.01,0.7,1.57,,36,8,no
-Comas,Santa Luzmila II,C.M.I. Santa Luzmila II,cercanía al establecimiento,26637,40,84,0.68,0.49,0.93,1.89,1.37,,18,11,no
-Comas,Santa Luzmila I,Establecimiento Santa Luzmila I,cercanía al establecimiento,18733,27,1,0.66,0.43,0.96,0.61,1.32,,15,7,no
-Comas,Primavera,P.S. Primavera,cercanía al establecimiento,37492,49,0,0.6,0.44,0.79,0.53,1.2,,27,20,no
-Comas,San Carlos,P.S. San Carlos,cercanía al establecimiento,42103,55,3,0.6,0.45,0.78,0.56,1.2,,32,11,no
-Comas,Señor de los Milagros,Establecimiento Señor de los Milagros,cercanía al establecimiento,11509,15,0,0.59,0.33,0.98,0.53,1.19,,11,3,no
-Comas,Carlos A. Protzel,C.S. Carlos A. Protzel,cercanía al establecimiento,16982,21,0,0.56,0.35,0.86,0.5,1.13,,12,2,no
-Comas,Carmen Alto,Establecimiento Carmen Alto,cercanía al establecimiento,11055,13,0,0.54,0.29,0.92,0.48,1.08,,10,2,no
-Comas,Carmen Medio,Establecimiento Carmen Medio,cercanía al establecimiento,18078,21,0,0.53,0.33,0.81,0.47,1.06,,17,2,no
-Comas,Laura Rodríguez Dulanto Duksil,C.M.I. Laura Rodríguez Dulanto Duksil,cercanía al establecimiento,55072,45,1,0.37,0.27,0.5,0.34,0.75,,28,5,no
-Comas,El Álamo,C.S. El Álamo,cercanía al establecimiento,32923,26,0,0.36,0.24,0.53,0.32,0.72,,20,5,no
-Comas,Los Geranios,Establecimiento Los Geranios,cercanía al establecimiento,39741,30,0,0.34,0.23,0.49,0.31,0.69,,24,2,no
-El Agustino,Santa Rosa de Quives,Establecimiento Santa Rosa de Quives,jurisdicción oficial,1835,1,0,3.62,0.05,20.12,3.52,0.5,1.55,0,1,sí
-El Agustino,Chancas de Andahuaylas,Establecimiento Chancas de Andahuaylas,jurisdicción oficial,7813,3,0,2.55,0.51,7.45,2.48,0.35,2.08,2,0,sí
-El Agustino,Catalina Huanca,Establecimiento Catalina Huanca,jurisdicción oficial,15918,6,0,2.5,0.91,5.45,2.43,0.34,2.37,3,0,sí
-El Agustino,Huáscar,Establecimiento Huáscar,jurisdicción oficial,7560,2,0,1.76,0.2,6.34,1.71,0.24,0.67,1,0,sí
-El Agustino,Santa Magdalena Sofía,Establecimiento Santa Magdalena Sofía,jurisdicción oficial,12773,3,0,1.56,0.31,4.55,1.52,0.21,2.98,0,0,sí
-El Agustino,Nocheto,Establecimiento Nocheto,jurisdicción oficial,17266,4,0,1.54,0.41,3.94,1.49,0.21,1.57,4,0,sí
-El Agustino,El Agustino,Establecimiento El Agustino,jurisdicción oficial,11585,2,0,1.15,0.13,4.14,1.11,0.16,1.07,1,0,sí
-El Agustino,Cerro el Agustino,Establecimiento Cerro el Agustino,jurisdicción oficial,12870,2,0,1.03,0.12,3.72,1.0,0.14,4.17,0,0,sí
-El Agustino,Bethania,Establecimiento Bethania,jurisdicción oficial,13255,2,0,1.0,0.11,3.62,0.97,0.14,0.7,1,0,sí
-El Agustino,Madre Teresa Calcuta,Establecimiento Madre Teresa Calcuta,jurisdicción oficial,44510,5,0,0.75,0.24,1.74,0.72,0.1,0.78,4,0,sí
-El Agustino,Primavera,Establecimiento Primavera,jurisdicción oficial,57725,5,0,0.57,0.19,1.34,0.56,0.08,0.61,4,1,sí
-El Agustino,7 de Octubre,Establecimiento 7 de Octubre,jurisdicción oficial,14567,0,0,0.0,0.0,1.67,0.0,0.0,0.0,0,0,sí
-El Agustino,Ancieta Baja,Establecimiento Ancieta Baja,jurisdicción oficial,7366,0,1,0.0,0.0,3.31,0.88,0.0,0.0,0,0,sí
-El Agustino,Viña San Francisco,Establecimiento Viña San Francisco,jurisdicción oficial,7259,0,0,0.0,0.0,3.35,0.0,0.0,0.0,0,0,sí
-Independencia,Los Quechuas,P.S. Los Quechuas,cercanía al establecimiento,11798,42,0,2.43,1.75,3.28,1.99,3.26,,27,15,no
-Independencia,Ermitaño Alto,Establecimiento Ermitaño Alto,cercanía al establecimiento,20725,69,0,2.27,1.77,2.88,1.86,3.05,,51,8,no
-Independencia,José Olaya,P.S. José Olaya,cercanía al establecimiento,11051,25,1,1.54,1.0,2.28,1.32,2.07,,14,5,no
-Independencia,Ermitaño Bajo,Establecimiento Ermitaño Bajo,cercanía al establecimiento,27664,40,3,0.99,0.71,1.34,0.87,1.32,,34,4,no
-Independencia,Tahuantinsuyo Bajo,C.M.I. Tahuantinsuyo Bajo,cercanía al establecimiento,26088,37,67,0.97,0.68,1.33,2.23,1.3,,27,7,no
-Independencia,Víctor Raúl Haya de la Torre,Establecimiento Víctor Raúl Haya de la Torre,cercanía al establecimiento,13241,18,0,0.93,0.55,1.47,0.76,1.24,,16,2,no
-Independencia,Túpac Amaru,Establecimiento Túpac Amaru,cercanía al establecimiento,18819,24,1,0.87,0.56,1.3,0.74,1.17,,13,4,no
-Independencia,Las Américas,Establecimiento Las Américas,cercanía al establecimiento,21068,25,0,0.81,0.52,1.2,0.66,1.09,,17,6,no
-Independencia,Tahuantinsuyo Alto,Establecimiento Tahuantinsuyo Alto,cercanía al establecimiento,31159,31,0,0.68,0.46,0.96,0.56,0.91,,21,3,no
-Independencia,Virgen del Pilar de Naranjal,Establecimiento Virgen del Pilar de Naranjal,cercanía al establecimiento,21661,14,3,0.44,0.24,0.74,0.44,0.59,,9,3,no
-Independencia,Mesa Redonda,Establecimiento Mesa Redonda,cercanía al establecimiento,17497,11,0,0.43,0.21,0.77,0.35,0.58,,8,1,no
-Independencia,Milagro de la Fraternidad,Establecimiento Milagro de la Fraternidad,cercanía al establecimiento,10627,3,0,0.19,0.04,0.56,0.16,0.26,,3,0,sí
-Jesús María,Todo Jesús María,Establecimiento Jesús María,cercanía al establecimiento,100200,39,0,,,,,0.36,,28,4,no
-La Molina,Portada del Sol,Establecimiento Portada del Sol,jurisdicción oficial,49226,11,3,1.14,0.57,2.05,1.3,0.2,1.82,7,2,no
-La Molina,La Molina,Establecimiento La Molina,jurisdicción oficial,79115,17,1,1.1,0.64,1.76,1.04,0.2,1.11,12,3,no
-La Molina,Musa,Establecimiento Musa,jurisdicción oficial,29247,5,0,0.88,0.28,2.04,0.78,0.16,0.62,5,0,sí
-La Molina,Matazango,Establecimiento Matazango,jurisdicción oficial,16512,1,0,0.31,0.0,1.73,0.28,0.06,0.21,1,0,sí
-La Victoria,Max Arias Schreiber,C.S. Max Arias Schreiber,cercanía al establecimiento,18476,12,6,3.17,1.64,5.54,3.87,0.59,,8,1,no
-La Victoria,El Porvenir,Establecimiento El Porvenir,cercanía al establecimiento,128785,22,0,0.83,0.52,1.26,0.68,0.16,,14,4,no
-La Victoria,San Cosme,Establecimiento San Cosme,cercanía al establecimiento,24965,4,2,0.78,0.21,2.0,0.95,0.15,,3,0,sí
-La Victoria,Cerro el Pino / El Pino,Establecimiento Clas Cerro el Pino,cercanía al establecimiento,18274,1,1,0.27,0.0,1.49,0.43,0.05,,0,0,sí
-Lima,Villa María Perpetuo Socorro / Santa Rosa,C.S. Villa María Perpetuo Socorro,cercanía al establecimiento,7292,87,1,11.94,9.57,14.73,9.42,10.92,,38,14,no
-Lima,Palermo,P.S. Palermo,cercanía al establecimiento,9662,36,52,3.73,2.61,5.16,7.11,3.41,,15,17,no
-Lima,Rescate,P.S. Rescate,cercanía al establecimiento,10766,17,0,1.58,0.92,2.53,1.23,1.45,,11,2,no
-Lima,Conde de la Vega Baja,Establecimiento Conde de la Vega Baja,cercanía al establecimiento,19581,27,0,1.38,0.91,2.01,1.08,1.26,,23,3,no
-Lima,Mirones Bajo,C.S. Mirones Bajo,cercanía al establecimiento,14242,16,7,1.12,0.64,1.83,1.26,1.03,,8,3,no
-Lima,San Sebastián,C.S. San Sebastián,cercanía al establecimiento,32134,21,5,0.65,0.4,1.0,0.63,0.6,,18,2,no
-Lima,Mirones,C.S. Mirones,cercanía al establecimiento,65015,28,1,0.43,0.29,0.62,0.35,0.39,,21,2,no
-Lima,Juan Pérez Carranza,C.S. Juan Pérez Carranza,cercanía al establecimiento,81050,34,7,0.42,0.29,0.59,0.39,0.38,,25,6,no
-Lima,Unidad Vecinal Nº 3,C.S. Unidad Vecinal Nº 3,cercanía al establecimiento,32558,6,4,0.18,0.07,0.4,0.24,0.17,,5,0,sí
-Lince,Todo Lince,C.S. Lince,cercanía al establecimiento,65100,32,0,,,,,0.45,,25,0,no
-Los Olivos,San Martín de Porres Confraternidad,C.S. San Martín de Porres Confraternidad,cercanía al establecimiento,21616,89,26,3.28,2.63,4.03,3.13,3.77,,27,12,no
-Los Olivos,Laura Caller,C.S. Laura Caller,cercanía al establecimiento,30932,94,23,2.42,1.96,2.96,2.22,2.78,,59,22,no
-Los Olivos,Enrique Milla Ochoa,C.S. Enrique Milla Ochoa,cercanía al establecimiento,6097,18,45,2.35,1.39,3.72,6.07,2.7,,11,7,no
-Los Olivos,Juan Pablo II,C.M.I. Juan Pablo II,cercanía al establecimiento,24034,38,26,1.26,0.89,1.73,1.56,1.45,,19,14,no
-Los Olivos,Los Olivos de Pro,Establecimiento Los Olivos de Pro,cercanía al establecimiento,9318,13,29,1.11,0.59,1.9,2.65,1.28,,11,2,no
-Los Olivos,Sagrado Corazón de Jesús,C.S. Sagrado Corazón de Jesús,cercanía al establecimiento,34443,38,0,0.88,0.62,1.21,0.65,1.01,,13,6,no
-Los Olivos,Río Santa,C.S. Río Santa,cercanía al establecimiento,70102,63,2,0.72,0.55,0.92,0.54,0.82,,31,18,no
-Los Olivos,Carlos Cueto Fernandini,C.S. Carlos Cueto Fernandini,cercanía al establecimiento,26995,22,0,0.65,0.41,0.98,0.48,0.75,,14,3,no
-Los Olivos,México,Establecimiento México,cercanía al establecimiento,12926,9,3,0.55,0.25,1.05,0.55,0.64,,7,1,sí
-Los Olivos,Villa del Norte,C.S. Villa del Norte,cercanía al establecimiento,43634,30,2,0.55,0.37,0.78,0.43,0.63,,12,10,no
-Los Olivos,Los Olivos,C.S. Los Olivos,cercanía al establecimiento,37995,23,2,0.48,0.31,0.72,0.39,0.55,,12,8,no
-Los Olivos,Primavera,C.S. Primavera,cercanía al establecimiento,56110,33,9,0.47,0.32,0.66,0.44,0.54,,23,5,no
-Lurigancho,Virgen del Carmen - la Era,Establecimiento Virgen del Carmen - la Era,jurisdicción oficial,23813,52,1,4.22,3.15,5.53,3.69,2.0,4.79,2,1,no
-Lurigancho,Villa Mercedes,Establecimiento Villa Mercedes,jurisdicción oficial,10229,15,1,2.83,1.58,4.67,2.59,1.34,10.53,0,0,no
-Lurigancho,Jicamarca,Establecimiento Jicamarca,jurisdicción oficial,44703,50,17,2.16,1.6,2.85,2.48,1.02,2.66,3,3,no
-Lurigancho,Pablo Patrón,Establecimiento Pablo Patrón,jurisdicción oficial,6758,3,0,0.86,0.17,2.51,0.74,0.41,0.93,2,0,sí
-Lurigancho,Chosica,Establecimiento Chosica,jurisdicción oficial,21144,9,0,0.82,0.38,1.56,0.71,0.39,1.04,6,1,sí
-Lurigancho,Santa María de Huachipa,Establecimiento Santa María de Huachipa,jurisdicción oficial,20467,8,0,0.76,0.33,1.49,0.65,0.36,0.29,1,3,sí
-Lurigancho,Alto Perú,Establecimiento Alto Perú,jurisdicción oficial,7238,2,0,0.53,0.06,1.93,0.46,0.25,0.78,0,0,sí
-Lurigancho,Mariscal Castilla,Establecimiento Mariscal Castilla,jurisdicción oficial,3907,1,0,0.49,0.01,2.75,0.42,0.23,1.24,0,0,sí
-Lurigancho,Nicolas de Piérola,Establecimiento Nicolas de Piérola,jurisdicción oficial,15309,3,3,0.38,0.08,1.11,0.65,0.18,0.34,2,1,sí
-Lurigancho,Nievería del Paraíso,Establecimiento Nievería del Paraíso,jurisdicción oficial,21147,4,0,0.37,0.1,0.94,0.31,0.17,0.31,3,1,sí
-Lurigancho,Villa Leticia de Cajamarquilla,Establecimiento Villa Leticia de Cajamarquilla,jurisdicción oficial,26603,5,0,0.36,0.12,0.85,0.31,0.17,0.31,2,1,sí
-Lurigancho,Moyopampa,Establecimiento Moyopampa,jurisdicción oficial,12740,2,0,0.3,0.03,1.1,0.26,0.14,0.55,1,1,sí
-Lurigancho,Casa Huerta la Campiña,Establecimiento Casa Huerta la Campiña,jurisdicción oficial,12944,2,4,0.3,0.03,1.08,0.77,0.14,0.77,1,1,sí
-Lurigancho,San Antonio de Pedregal,Establecimiento San Antonio de Pedregal,jurisdicción oficial,13438,2,0,0.29,0.03,1.04,0.25,0.14,0.57,1,1,sí
-Lurigancho,Señor de los Milagros,Establecimiento Señor de los Milagros,jurisdicción oficial,7179,1,0,0.27,0.0,1.5,0.23,0.13,0.66,0,0,sí
-Lurigancho,Villa del Sol,Establecimiento Villa del Sol,jurisdicción oficial,10900,1,0,0.18,0.0,0.99,0.15,0.08,0.23,1,0,sí
-Lurigancho,Virgen del Rosario Carapongo,Establecimiento Virgen del Rosario Carapongo,jurisdicción oficial,42367,3,0,0.14,0.03,0.4,0.12,0.06,0.11,3,0,sí
-Lurigancho,Alto Huampaní,Establecimiento Alto Huampaní,jurisdicción oficial,3895,0,0,0.0,0.0,1.82,0.0,0.0,0.0,0,0,sí
-Lurigancho,Yanacoto,Establecimiento Yanacoto,jurisdicción oficial,5379,0,1,0.0,0.0,1.32,0.31,0.0,0.0,0,0,sí
-Lurigancho,Chacrasana,Establecimiento Chacrasana,jurisdicción oficial,4742,0,0,0.0,0.0,1.49,0.0,0.0,0.0,0,0,sí
-Lurín,Villa Libertad,P.S. Villa Libertad (CLAS),jurisdicción oficial,2849,68,1,16.93,13.15,21.46,15.37,21.85,3.3,47,18,no
-Lurín,Martha Milagros Baja,P.S. Martha Milagros Baja,jurisdicción oficial,7013,19,0,1.92,1.16,3.0,1.72,2.48,9.52,2,0,no
-Lurín,Nuevo Lurín Km. 40,C.S. Nuevo Lurín Km. 40 (CLAS),jurisdicción oficial,16642,17,5,0.72,0.42,1.16,0.84,0.93,0.33,12,1,no
-Lurín,Julio C. Tello,C.S. Julio C. Tello (CLAS),jurisdicción oficial,20990,19,2,0.64,0.39,1.0,0.63,0.83,0.87,11,4,no
-Lurín,Lurín,C.M.I. Lurín,jurisdicción oficial,43613,29,5,0.47,0.32,0.68,0.49,0.61,0.6,24,4,no
-Lurín,Villa Alejandro,C.S. Villa Alejandro,jurisdicción oficial,17821,7,3,0.28,0.11,0.57,0.36,0.36,0.8,3,0,sí
-Lurín,Buena Vista,P.S. Buena Vista,jurisdicción oficial,5271,2,3,0.27,0.03,0.97,0.6,0.35,0.26,2,0,sí
-Magdalena del Mar,Todo Magdalena del Mar,C.M.I. Magdalena,cercanía al establecimiento,78900,22,0,,,,,0.26,,19,2,no
-Miraflores,Todo Miraflores,C.S. Santa Cruz de Miraflores,cercanía al establecimiento,124600,28,3,,,,,0.21,,24,2,no
-Pachacámac,Quebrada Verde,P.S. Quebrada Verde,jurisdicción oficial,4157,122,2,8.76,7.27,10.46,7.12,26.86,9.9,73,13,no
-Pachacámac,Pachacamac,C.S. Pachacamac,jurisdicción oficial,25194,320,75,3.79,3.39,4.23,3.74,11.63,1.92,142,52,no
-Pachacámac,Pampa Grande,P.S. Pampa Grande,jurisdicción oficial,2718,16,0,1.76,1.0,2.85,1.41,5.39,3.22,11,5,no
-Pachacámac,Pica Piedra,P.S. Pica Piedra,jurisdicción oficial,3120,7,0,0.67,0.27,1.38,0.54,2.05,1.58,6,1,sí
-Pachacámac,Guayabo,P.S. Guayabo,jurisdicción oficial,2884,5,0,0.52,0.17,1.21,0.41,1.59,0.84,4,0,sí
-Pachacámac,Manchay Alto,P.S. Manchay Alto,jurisdicción oficial,4204,6,0,0.43,0.16,0.93,0.34,1.31,0.52,5,0,sí
-Pachacámac,Cardal,P.S. Cardal,jurisdicción oficial,1702,2,0,0.35,0.04,1.27,0.28,1.08,0.57,2,0,sí
-Pachacámac,Collanac,P.S. Collanac,jurisdicción oficial,21343,21,0,0.29,0.18,0.45,0.23,0.9,0.25,5,0,no
-Pachacámac,Juan Pablo II,C.S. Juan Pablo II (CLAS),jurisdicción oficial,19086,9,2,0.14,0.06,0.27,0.14,0.43,0.11,4,0,sí
-Pachacámac,Portada de Manchay,C.S. Portada de Manchay,jurisdicción oficial,37667,13,25,0.1,0.05,0.18,0.24,0.32,0.14,9,1,no
-Pachacámac,Tambo Inga,P.S. Tambo Inga,jurisdicción oficial,3510,1,0,0.09,0.0,0.47,0.07,0.26,0.22,1,0,sí
-Pachacámac,Parques de Manchay,P.S. Parques de Manchay,jurisdicción oficial,9235,1,1,0.03,0.0,0.18,0.05,0.1,0.07,1,0,sí
-Pachacámac,Huertos De Manchay,P.S. Huertos De Manchay,jurisdicción oficial,16304,1,26,0.02,0.0,0.1,0.4,0.06,0.03,0,0,sí
-Pachacámac,Bella Esmeralda,P.S. Bella Esmeralda,jurisdicción oficial,5275,0,0,0.0,0.0,0.21,0.0,0.0,0.0,0,0,sí
-Pucusana,Benjamín Doig,C.S. Benjamín Doig,jurisdicción oficial,9538,3,0,1.07,0.21,3.12,0.92,0.29,1.33,0,0,sí
-Pucusana,Pucusana,C.S. Pucusana,jurisdicción oficial,10862,3,1,0.94,0.19,2.74,1.07,0.25,0.8,3,0,sí
-Pueblo Libre,Todo Pueblo Libre,Sin centro de salud Minsa ubicado,cercanía al establecimiento,104600,51,0,,,,,0.45,,39,2,no
-Puente Piedra,Sagrado Corazón de Jesús,P.S. Sagrado Corazón de Jesús,cercanía al establecimiento,22600,150,3,1.81,1.53,2.12,1.5,6.07,,48,55,no
-Puente Piedra,Santa Rosa,C.M.I. Santa Rosa,cercanía al establecimiento,126819,823,7,1.77,1.65,1.89,1.45,5.94,,344,208,no
-Puente Piedra,Los Sureños,C.M.I. Los Sureños,cercanía al establecimiento,73987,274,119,1.01,0.89,1.14,1.18,3.39,,61,42,no
-Puente Piedra,La Ensenada,Establecimiento La Ensenada,cercanía al establecimiento,29367,73,81,0.68,0.53,0.85,1.17,2.28,,24,26,no
-Puente Piedra,Jesús Oropeza Chonta,Establecimiento Jesús Oropeza Chonta,cercanía al establecimiento,29509,52,1,0.48,0.36,0.63,0.4,1.61,,17,15,no
-Puente Piedra,Laderas de Chillón,C.S. Laderas de Chillón,cercanía al establecimiento,29634,48,7,0.44,0.33,0.58,0.41,1.48,,31,8,no
-Puente Piedra,Dr. Enrique Martín Altuna,C.M.I. Dr. Enrique Martín Altuna,cercanía al establecimiento,99997,126,133,0.34,0.29,0.41,0.58,1.15,,45,22,no
-Puente Piedra,Jerusalén,Establecimiento Jerusalén,cercanía al establecimiento,12187,11,0,0.25,0.12,0.44,0.2,0.83,,8,0,no
-Punta Hermosa,Punta Hermosa,P.S. Punta Hermosa,jurisdicción oficial,25300,5,0,,,,,0.18,,5,0,sí
-Punta Negra,Punta Negra,C.S. Punta Negra,jurisdicción oficial,10000,1,0,,,,,0.09,,1,0,sí
-Rímac,San Juan de Amancaes,C.S. San Juan de Amancaes,cercanía al establecimiento,17610,11,1,1.47,0.73,2.63,1.04,0.57,,5,3,no
-Rímac,Mariscal Castilla,Establecimiento Mariscal Castilla,cercanía al establecimiento,19402,12,0,1.45,0.75,2.54,0.95,0.57,,12,0,no
-Rímac,Ciudad y Campo,Establecimiento Ciudad y Campo,cercanía al establecimiento,17114,10,2,1.37,0.66,2.53,1.07,0.53,,6,2,no
-Rímac,Rímac,C.M.I. Rímac,cercanía al establecimiento,32822,14,33,1.0,0.55,1.68,2.19,0.39,,8,5,no
-Rímac,El Carmen,Establecimiento El Carmen,cercanía al establecimiento,12716,5,0,0.92,0.3,2.16,0.6,0.36,,2,2,sí
-Rímac,Leoncio Prado,C.S. Leoncio Prado,cercanía al establecimiento,44770,16,6,0.84,0.48,1.36,0.75,0.33,,11,1,no
-Rímac,Caquetá,Establecimiento Caquetá,cercanía al establecimiento,23362,7,0,0.7,0.28,1.45,0.46,0.27,,6,0,sí
-Rímac,Villa los Ángeles,C.S. Villa los Ángeles,cercanía al establecimiento,7066,2,0,0.67,0.07,2.4,0.43,0.26,,2,0,sí
-Rímac,Flor de Amancaes,Establecimiento Flor de Amancaes,cercanía al establecimiento,13138,3,1,0.54,0.11,1.57,0.47,0.21,,0,1,sí
-San Bartolo,San Bartolo,C.S. San Bartolo,jurisdicción oficial,11000,4,1,,,,,0.33,,2,2,sí
-San Borja,Todos los Santos San Borja,C.S. Todos los Santos San Borja,cercanía al establecimiento,94728,16,2,1.13,0.64,1.83,1.16,0.15,,9,4,no
-San Borja,San Juan Masías,Establecimiento San Juan Masías,cercanía al establecimiento,45172,5,0,0.74,0.24,1.72,0.67,0.1,,4,0,sí
-San Isidro,Todo San Isidro,C.S. San Isidro,cercanía al establecimiento,81900,13,1,,,,,0.15,,11,1,no
-San Juan de Lurigancho,Huáscar II,Establecimiento Huáscar II,cercanía al establecimiento,45012,529,3,8.54,7.83,9.3,7.47,10.76,,45,11,no
-San Juan de Lurigancho,San Hilarión,Establecimiento San Hilarión,cercanía al establecimiento,25112,170,41,4.92,4.21,5.72,5.31,6.2,,19,11,no
-San Juan de Lurigancho,Santa Rosa de Lima,Establecimiento Santa Rosa de Lima,cercanía al establecimiento,19230,97,4,3.67,2.97,4.47,3.32,4.62,,70,10,no
-San Juan de Lurigancho,15 de Enero,Establecimiento 15 de Enero,cercanía al establecimiento,14619,41,9,2.04,1.46,2.77,2.16,2.57,,16,13,no
-San Juan de Lurigancho,Huáscar XV,Establecimiento Huáscar XV,cercanía al establecimiento,45240,107,13,1.72,1.41,2.08,1.68,2.16,,35,9,no
-San Juan de Lurigancho,Ayacucho,Establecimiento Ayacucho,cercanía al establecimiento,35645,79,0,1.61,1.28,2.01,1.4,2.03,,24,3,no
-San Juan de Lurigancho,Mariscal Cáceres,Establecimiento Mariscal Cáceres,cercanía al establecimiento,36171,66,0,1.33,1.03,1.69,1.15,1.67,,38,9,no
-San Juan de Lurigancho,Cruz de Motupe,C.S. Cruz de Motupe,cercanía al establecimiento,32610,55,22,1.23,0.92,1.6,1.49,1.54,,14,1,no
-San Juan de Lurigancho,10 de Octubre,Establecimiento 10 de Octubre,cercanía al establecimiento,9341,14,27,1.09,0.6,1.83,2.77,1.37,,7,1,no
-San Juan de Lurigancho,Túpac Amaru II,Establecimiento Túpac Amaru II,cercanía al establecimiento,36442,53,17,1.06,0.79,1.38,1.21,1.33,,31,5,no
-San Juan de Lurigancho,José Carlos Mariátegui V Etapa,Establecimiento José Carlos Mariátegui V Etapa,cercanía al establecimiento,42770,62,4,1.05,0.81,1.35,0.98,1.33,,4,0,no
-San Juan de Lurigancho,Bayóvar,C.S. Bayóvar,cercanía al establecimiento,28859,39,11,0.98,0.7,1.34,1.09,1.24,,27,1,no
-San Juan de Lurigancho,Medalla Milagrosa,C.S. Medalla Milagrosa,cercanía al establecimiento,32494,43,29,0.96,0.7,1.3,1.4,1.21,,14,3,no
-San Juan de Lurigancho,San Fernando,Establecimiento San Fernando,cercanía al establecimiento,22897,25,0,0.79,0.51,1.17,0.69,1.0,,18,1,no
-San Juan de Lurigancho,José Carlos Mariátegui,Establecimiento José Carlos Mariátegui,cercanía al establecimiento,15582,17,11,0.79,0.46,1.27,1.14,1.0,,6,1,no
-San Juan de Lurigancho,Su Santidad Juan Pablo II,C.S. Su Santidad Juan Pablo II,cercanía al establecimiento,26475,25,13,0.69,0.44,1.01,0.91,0.86,,16,2,no
-San Juan de Lurigancho,Ganimedes,C.S. Ganimedes,cercanía al establecimiento,35314,33,4,0.68,0.47,0.95,0.66,0.86,,21,2,no
-San Juan de Lurigancho,Jaime Zubieta,Establecimiento Jaime Zubieta,cercanía al establecimiento,52753,47,1,0.65,0.48,0.86,0.58,0.82,,22,5,no
-San Juan de Lurigancho,Sagrada Familia,P.S. Sagrada Familia,cercanía al establecimiento,80086,66,3,0.6,0.46,0.76,0.54,0.75,,31,6,no
-San Juan de Lurigancho,Azcarrunz Alto,Establecimiento Azcarrunz Alto,cercanía al establecimiento,36108,25,0,0.5,0.33,0.74,0.44,0.63,,14,2,no
-San Juan de Lurigancho,La Huayrona,C.S. La Huayrona,cercanía al establecimiento,55147,35,1,0.46,0.32,0.64,0.41,0.58,,21,0,no
-San Juan de Lurigancho,Santa María,Establecimiento Santa María,cercanía al establecimiento,50960,32,0,0.46,0.31,0.64,0.4,0.57,,15,3,no
-San Juan de Lurigancho,Enrique Montenegro,Establecimiento Enrique Montenegro,cercanía al establecimiento,57122,36,1,0.46,0.32,0.63,0.41,0.58,,6,6,no
-San Juan de Lurigancho,Chacarilla de Otero,Establecimiento Chacarilla de Otero,cercanía al establecimiento,53862,30,14,0.4,0.27,0.58,0.52,0.51,,19,5,no
-San Juan de Lurigancho,Caja de Agua,Establecimiento Caja de Agua,cercanía al establecimiento,23551,12,1,0.37,0.19,0.65,0.35,0.47,,4,2,no
-San Juan de Lurigancho,César Vallejo,Establecimiento César Vallejo,cercanía al establecimiento,30481,14,16,0.33,0.18,0.56,0.62,0.42,,4,3,no
-San Juan de Lurigancho,La Libertad,Establecimiento La Libertad,cercanía al establecimiento,41914,15,6,0.26,0.15,0.43,0.32,0.33,,9,1,no
-San Juan de Lurigancho,Zárate,C.S. Zárate,cercanía al establecimiento,45670,16,0,0.25,0.15,0.41,0.22,0.32,,10,2,no
-San Juan de Lurigancho,El Paraíso,Establecimiento El Paraíso,cercanía al establecimiento,11707,3,0,0.19,0.04,0.54,0.16,0.23,,2,1,sí
-San Juan de Lurigancho,Piedra Liza,Establecimiento Piedra Liza,cercanía al establecimiento,11859,3,20,0.18,0.04,0.54,1.23,0.23,,2,0,sí
-San Juan de Lurigancho,Campoy,Establecimiento Campoy,cercanía al establecimiento,44717,4,0,0.07,0.02,0.17,0.06,0.08,,2,0,sí
-San Juan de Lurigancho,Daniel Alcides Carrión,Establecimiento Daniel Alcides Carrión,cercanía al establecimiento,26202,2,0,0.06,0.01,0.2,0.05,0.07,,1,0,sí
-San Juan de Lurigancho,Mangomarca,C.S. Mangomarca,cercanía al establecimiento,22980,2,0,0.06,0.01,0.23,0.06,0.08,,2,0,sí
-San Juan de Lurigancho,José Luis Romero Aguilar,Establecimiento José Luis Romero Aguilar,cercanía al establecimiento,16152,1,0,0.05,0.0,0.25,0.04,0.06,,1,0,sí
-San Juan de Lurigancho,Pedro Abraham López Guillén,Establecimiento Pedro Abraham López Guillén,cercanía al establecimiento,116948,6,0,0.04,0.01,0.08,0.03,0.05,,5,0,sí
-San Juan de Lurigancho,El Valle,Establecimiento El Valle,cercanía al establecimiento,29269,0,0,0.0,0.0,0.09,0.0,0.0,,0,0,sí
-San Luis,Todo San Luis,C.S. San Luis,cercanía al establecimiento,64700,8,0,,,,,0.11,,4,0,sí
-San Martín de Porres,Cerro Candela,P.S. Cerro Candela,cercanía al establecimiento,80700,75,0,1.62,1.27,2.02,1.39,0.85,,43,15,no
-San Martín de Porres,Condevilla,C.S. Condevilla,cercanía al establecimiento,35512,33,6,1.61,1.11,2.27,1.65,0.85,,18,3,no
-San Martín de Porres,San Martín de Porres,Establecimiento San Martín de Porres,cercanía al establecimiento,58042,53,0,1.59,1.19,2.08,1.37,0.84,,39,8,no
-San Martín de Porres,Amakella,C.S. Amakella,cercanía al establecimiento,39981,30,7,1.3,0.88,1.86,1.39,0.69,,16,10,no
-San Martín de Porres,Valdiviezo,C.S. Valdiviezo,cercanía al establecimiento,87240,61,0,1.22,0.93,1.56,1.05,0.64,,45,10,no
-San Martín de Porres,Ex Fundo Naranjal,Establecimiento Ex Fundo Naranjal,cercanía al establecimiento,105457,61,50,1.01,0.77,1.29,1.58,0.53,,32,13,no
-San Martín de Porres,Nueva Jerusalén,Establecimiento Nueva Jerusalén,cercanía al establecimiento,5552,3,6,0.94,0.19,2.74,2.43,0.49,,2,1,sí
-San Martín de Porres,Perú III Zona,C.S. Perú III Zona,cercanía al establecimiento,34190,18,0,0.91,0.54,1.45,0.79,0.48,,15,2,no
-San Martín de Porres,Perú IV Zona,C.S. Perú IV Zona,cercanía al establecimiento,62264,32,0,0.89,0.61,1.26,0.77,0.47,,21,8,no
-San Martín de Porres,San Juan de Salinas,C.S. San Juan de Salinas,cercanía al establecimiento,47204,24,0,0.88,0.57,1.31,0.76,0.47,,13,5,no
-San Martín de Porres,Gustavo Lanatta Luján,C.S. Gustavo Lanatta Luján,cercanía al establecimiento,14498,7,0,0.84,0.34,1.73,0.72,0.44,,6,0,sí
-San Martín de Porres,Santa Fe de Totorita,C.S. Santa Fe de Totorita,cercanía al establecimiento,59234,23,2,0.67,0.43,1.01,0.63,0.36,,13,7,no
-San Martín de Porres,Los Libertadores,Establecimiento Los Libertadores,cercanía al establecimiento,77006,26,0,0.59,0.38,0.86,0.51,0.31,,19,6,no
-San Martín de Porres,David Tejada de Rivero,P.S. David Tejada de Rivero,cercanía al establecimiento,113420,26,4,0.4,0.26,0.58,0.4,0.21,,17,6,no
-San Miguel,San Miguel,C.S. San Miguel,cercanía al establecimiento,142505,48,1,1.1,0.81,1.45,1.1,0.31,,41,4,no
-San Miguel,Huaca Pando,P.S. Huaca Pando,cercanía al establecimiento,49595,11,0,0.72,0.36,1.29,0.71,0.2,,11,0,no
-Santa Anita,Santa Rosa de Quives,Establecimiento Santa Rosa de Quives,jurisdicción oficial,15200,3,0,1.42,0.29,4.16,1.24,0.18,1.63,2,0,sí
-Santa Anita,San Carlos,Establecimiento San Carlos,jurisdicción oficial,46042,9,1,1.41,0.64,2.68,1.37,0.18,1.47,6,3,sí
-Santa Anita,Huáscar,Establecimiento Huáscar,jurisdicción oficial,15530,3,0,1.39,0.28,4.07,1.21,0.18,1.67,2,1,sí
-Santa Anita,Cooperativa Universal,Establecimiento Cooperativa Universal,jurisdicción oficial,39423,6,0,1.1,0.4,2.39,0.96,0.14,0.97,4,0,sí
-Santa Anita,Viña San Francisco,Establecimiento Viña San Francisco,jurisdicción oficial,34468,5,0,1.05,0.34,2.44,0.91,0.13,0.79,1,2,sí
-Santa Anita,Santa Anita,Establecimiento Santa Anita,jurisdicción oficial,31857,4,2,0.91,0.24,2.32,1.18,0.11,1.11,4,0,sí
-Santa Anita,Metropolitana,Establecimiento Metropolitana,jurisdicción oficial,22137,2,0,0.65,0.07,2.35,0.57,0.08,0.47,1,0,sí
-Santa Anita,Chancas de Andahuaylas,Establecimiento Chancas de Andahuaylas,jurisdicción oficial,30798,2,2,0.47,0.05,1.69,0.82,0.06,0.68,0,0,sí
-Santa Anita,Nocheto,Establecimiento Nocheto,jurisdicción oficial,9744,0,0,0.0,0.0,2.71,0.0,0.0,0.0,0,0,sí
+Ancón,Villas de Ancón,P.S. Villas de Ancón,cercanía al establecimiento,40581,708,117,1.67,1.55,1.79,1.68,13.54,,246,156,no
+Ancón,San José,C.S. San José,cercanía al establecimiento,22223,231,3,0.99,0.87,1.13,0.87,8.07,,95,110,no
+Ancón,Ancón,C.M.I. Ancón,cercanía al establecimiento,15065,52,11,0.33,0.25,0.43,0.35,2.68,,25,18,no
+Ancón,Villa Estela / Virgen de las Mercedes,C.S. Villa Estela,cercanía al establecimiento,20331,37,30,0.17,0.12,0.24,0.27,1.41,,14,12,no
+Ate,Túpac Amaru,Establecimiento Túpac Amaru,jurisdicción oficial,9867,45,2,8.91,6.5,11.92,8.6,3.54,11.44,3,0,no
+Ate,Manylsa,Establecimiento Manylsa,jurisdicción oficial,45138,61,0,2.64,2.02,3.39,2.44,1.05,2.41,1,1,no
+Ate,El Bosque,Establecimiento El Bosque,jurisdicción oficial,8960,10,0,2.18,1.04,4.01,2.01,0.87,4.45,9,0,no
+Ate,Santa Clara,Establecimiento Santa Clara,jurisdicción oficial,76804,69,6,1.75,1.37,2.22,1.76,0.7,1.43,10,8,no
+Ate,Amauta,Establecimiento Amauta,jurisdicción oficial,30838,26,2,1.65,1.08,2.41,1.64,0.65,2.26,6,1,no
+Ate,Fraternidad Niño Jesús Zona X,Establecimiento Fraternidad Niño Jesús Zona X,jurisdicción oficial,10251,6,0,1.14,0.42,2.49,1.06,0.45,2.36,0,0,sí
+Ate,Alfa y Omega,Establecimiento Alfa y Omega,jurisdicción oficial,37704,17,0,0.88,0.51,1.41,0.81,0.35,0.91,10,0,no
+Ate,El Éxito,Establecimiento El Éxito,jurisdicción oficial,51685,22,0,0.83,0.52,1.26,0.77,0.33,0.82,11,4,no
+Ate,Micaela Bastidas,Establecimiento Micaela Bastidas,jurisdicción oficial,58461,24,4,0.8,0.51,1.19,0.86,0.32,0.82,7,4,no
+Ate,La Fraternidad,Establecimiento La Fraternidad,jurisdicción oficial,23121,8,0,0.68,0.29,1.33,0.62,0.27,0.86,4,0,sí
+Ate,San Fernando,Establecimiento San Fernando,jurisdicción oficial,14558,5,3,0.67,0.22,1.57,0.99,0.27,0.96,3,1,sí
+Ate,Salamanca,Establecimiento Salamanca,jurisdicción oficial,35578,11,1,0.6,0.3,1.08,0.61,0.24,0.58,6,0,no
+Ate,San Antonio,Establecimiento San Antonio,jurisdicción oficial,24260,7,4,0.56,0.23,1.16,0.82,0.22,0.8,5,0,sí
+Ate,Hospital de Huaycan,Establecimiento Hospital de Huaycan,jurisdicción oficial,74275,20,0,0.53,0.32,0.81,0.49,0.21,0.53,15,3,no
+Ate,Fortaleza,Establecimiento Fortaleza,jurisdicción oficial,89983,23,6,0.5,0.32,0.75,0.58,0.2,0.54,12,5,no
+Ate,Ate,Establecimiento Ate,jurisdicción oficial,32480,8,1,0.48,0.21,0.95,0.5,0.19,0.27,4,2,sí
+Ate,Horacio Zevallos,Establecimiento Horacio Zevallos,jurisdicción oficial,39937,7,0,0.34,0.14,0.71,0.32,0.14,0.33,4,0,sí
+Ate,Señor de los Milagros,Establecimiento Señor de los Milagros,jurisdicción oficial,42346,5,2,0.23,0.07,0.54,0.3,0.09,0.34,1,2,sí
+Ate,Gustavo Lanatta,Establecimiento Gustavo Lanatta,jurisdicción oficial,30056,3,0,0.19,0.04,0.57,0.18,0.08,0.15,2,0,sí
+Barranco,Gaudencio Bernasconi,C.S. Gaudencio Bernasconi,jurisdicción oficial,22680,12,0,1.11,0.57,1.94,1.11,0.41,1.39,10,2,no
+Barranco,Alicia Lastres de la Torre,C.S. Alicia Lastres de la Torre,jurisdicción oficial,15120,6,0,0.83,0.3,1.81,0.83,0.31,0.64,5,1,sí
+Breña,Breña,C.S. Breña,cercanía al establecimiento,61014,45,1,1.11,0.81,1.49,1.12,0.57,,35,6,no
+Breña,Chacra Colorada,C.S. Chacra Colorada,cercanía al establecimiento,44786,25,0,0.84,0.55,1.25,0.83,0.43,,19,3,no
+Carabayllo,San Pedro de Carabayllo,Establecimiento San Pedro de Carabayllo,cercanía al establecimiento,74237,467,43,2.2,2.0,2.41,2.05,4.88,,107,44,no
+Carabayllo,Su Majestad Hiroito,Establecimiento Su Majestad Hiroito,cercanía al establecimiento,9381,59,22,2.2,1.67,2.83,2.58,4.88,,10,5,no
+Carabayllo,Jorge Lingan,Establecimiento Jorge Lingan,cercanía al establecimiento,16548,74,6,1.56,1.23,1.96,1.45,3.47,,33,15,no
+Carabayllo,Punchauca,Establecimiento Punchauca,cercanía al establecimiento,46934,134,23,1.0,0.84,1.18,1.0,2.22,,55,16,no
+Carabayllo,Luis Enrique,P.S. Luis Enrique,cercanía al establecimiento,23927,56,13,0.82,0.62,1.06,0.86,1.82,,24,4,no
+Carabayllo,La Flor,C.S. La Flor,cercanía al establecimiento,56211,125,8,0.78,0.65,0.93,0.71,1.73,,74,24,no
+Carabayllo,Raúl Porras Barrenechea,Establecimiento Raúl Porras Barrenechea,cercanía al establecimiento,15587,34,16,0.76,0.53,1.06,0.96,1.69,,23,3,no
+Carabayllo,Juan Pablo II,C.S. Juan Pablo II,cercanía al establecimiento,55872,94,2,0.59,0.47,0.72,0.51,1.31,,35,30,no
+Carabayllo,El Progreso,C.M.I. El Progreso,cercanía al establecimiento,54317,92,66,0.59,0.48,0.73,0.87,1.31,,55,6,no
+Carabayllo,Villa Esperanza,Establecimiento Villa Esperanza,cercanía al establecimiento,26409,44,0,0.58,0.42,0.78,0.5,1.29,,21,9,no
+Carabayllo,San Benito,Establecimiento San Benito,cercanía al establecimiento,44817,60,0,0.47,0.36,0.6,0.4,1.04,,18,13,no
+Carabayllo,Chocas,P.S. Chocas,cercanía al establecimiento,11359,8,11,0.25,0.11,0.48,0.5,0.55,,5,2,sí
+Chaclacayo,Huascata,Establecimiento Huascata,jurisdicción oficial,4552,34,2,5.62,3.89,7.85,5.19,5.8,19.98,5,0,no
+Chaclacayo,3 de Octubre,Establecimiento 3 de Octubre,jurisdicción oficial,1107,2,0,1.36,0.15,4.91,1.18,1.4,0.79,1,0,sí
+Chaclacayo,Villa Rica,Establecimiento Villa Rica,jurisdicción oficial,4003,4,0,0.75,0.2,1.93,0.66,0.78,1.83,0,1,sí
+Chaclacayo,Chaclacayo-lopez Silva,Establecimiento Chaclacayo-lopez Silva,jurisdicción oficial,9077,7,0,0.58,0.23,1.2,0.51,0.6,0.62,2,0,sí
+Chaclacayo,Progreso,Establecimiento Progreso,jurisdicción oficial,7507,5,0,0.5,0.16,1.17,0.44,0.52,0.26,2,0,sí
+Chaclacayo,Miguel Grau,Establecimiento Miguel Grau,jurisdicción oficial,7678,4,7,0.39,0.11,1.0,0.94,0.4,1.35,2,0,sí
+Chaclacayo,Morón,Establecimiento Morón,jurisdicción oficial,9477,4,0,0.32,0.09,0.81,0.28,0.33,0.25,1,1,sí
+Chaclacayo,Perla del Sol,Establecimiento Perla del Sol,jurisdicción oficial,2500,1,0,0.3,0.0,1.67,0.26,0.31,0.21,1,0,sí
+Chorrillos,Delicias de Villa,C.S. Delicias de Villa,jurisdicción oficial,25591,36,6,3.42,2.39,4.73,3.35,1.09,2.27,21,4,no
+Chorrillos,Villa Venturo,P.S. Villa Venturo,jurisdicción oficial,16404,12,0,1.78,0.92,3.11,1.49,0.57,0.82,7,3,no
+Chorrillos,Los Incas,P.S. Los Incas,jurisdicción oficial,14353,10,0,1.69,0.81,3.11,1.42,0.54,0.33,7,0,no
+Chorrillos,Virgen del Carmen,C.M.I. Virgen del Carmen (Cho.II),jurisdicción oficial,82023,40,1,1.19,0.85,1.61,1.02,0.38,1.11,30,4,no
+Chorrillos,Mateo Pumacahua,P.S. Mateo Pumacahua,jurisdicción oficial,6306,3,0,1.16,0.23,3.38,0.97,0.37,0.76,2,0,sí
+Chorrillos,Armatambo,P.S. Armatambo,jurisdicción oficial,16404,7,0,1.04,0.42,2.14,0.87,0.33,3.33,4,0,sí
+Chorrillos,San Juan de la Libertad,P.S. San Juan de la Libertad,jurisdicción oficial,9597,4,0,1.01,0.27,2.59,0.85,0.32,1.96,0,1,sí
+Chorrillos,Santa Isabel de Villa,P.S. Santa Isabel de Villa,jurisdicción oficial,15994,6,0,0.91,0.33,1.98,0.76,0.29,0.67,5,1,sí
+Chorrillos,Túpac Amaru de Villa,C.S. Túpac Amaru de Villa,jurisdicción oficial,18127,6,1,0.8,0.29,1.75,0.79,0.26,1.27,5,1,sí
+Chorrillos,Buenos Aires de Villa,C.M.I. Buenos Aires de Villa,jurisdicción oficial,34657,9,22,0.63,0.29,1.2,1.82,0.2,0.82,7,1,sí
+Chorrillos,Gustavo Lanatta Luján,C.S. Gustavo Lanatta Luján (Cho.I),jurisdicción oficial,49213,12,0,0.59,0.31,1.04,0.5,0.19,1.11,8,2,no
+Chorrillos,Vista Alegre De Villa,P.S. Vista Alegre De Villa,jurisdicción oficial,18660,4,0,0.52,0.14,1.33,0.44,0.17,1.22,3,1,sí
+Chorrillos,San Genaro de Villa,C.S. San Genaro de Villa,jurisdicción oficial,42037,5,0,0.29,0.09,0.67,0.24,0.09,0.71,2,1,sí
+Chorrillos,Santa Teresa de Chorrillos,P.S. Santa Teresa de Chorrillos,jurisdicción oficial,14354,1,0,0.17,0.0,0.94,0.14,0.05,0.43,0,1,sí
+Chorrillos,Nueva Caledonia,P.S. Nueva Caledonia,jurisdicción oficial,15379,1,0,0.16,0.0,0.88,0.13,0.05,0.37,1,0,sí
+Cieneguilla,Tambo Viejo,Establecimiento Tambo Viejo,jurisdicción oficial,19752,9,1,1.7,0.78,3.23,1.74,0.35,1.68,7,2,sí
+Cieneguilla,Huaycan de Cieneguilla,Establecimiento Huaycan de Cieneguilla,jurisdicción oficial,5857,1,0,0.64,0.01,3.55,0.59,0.13,0.54,1,0,sí
+Cieneguilla,Parques de Manchay,Establecimiento Parques de Manchay,jurisdicción oficial,15683,2,0,0.48,0.05,1.72,0.44,0.1,0.65,2,0,sí
+Cieneguilla,Colca,Establecimiento Colca,jurisdicción oficial,3509,0,0,0.0,0.0,3.9,0.0,0.0,0.0,0,0,sí
+Comas,Luis Alberto Bazagoitia Cárdenas,Establecimiento Luis Alberto Bazagoitia Cárdenas,cercanía al establecimiento,4961,46,2,3.34,2.44,4.45,3.06,7.2,,13,9,no
+Comas,Collique III Zona,Establecimiento Collique III Zona,cercanía al establecimiento,28046,187,2,2.4,2.07,2.77,2.13,5.17,,134,32,no
+Comas,Santiago Apóstol,Establecimiento Santiago Apóstol,cercanía al establecimiento,33068,201,61,2.19,1.9,2.51,2.51,4.72,,114,61,no
+Comas,Milagro de Jesús,P.S. Milagro de Jesús,cercanía al establecimiento,13066,78,0,2.15,1.7,2.68,1.89,4.63,,52,14,no
+Comas,Comas,Establecimiento Comas,cercanía al establecimiento,27556,148,0,1.93,1.63,2.27,1.7,4.17,,104,35,no
+Comas,Año Nuevo,C.S. Año Nuevo,cercanía al establecimiento,28094,143,2,1.83,1.54,2.16,1.63,3.95,,57,18,no
+Comas,Clorinda Málaga,Establecimiento Clorinda Málaga,cercanía al establecimiento,25792,122,26,1.7,1.41,2.03,1.81,3.67,,35,17,no
+Comas,Gustavo Lanatta,Establecimiento Gustavo Lanatta,cercanía al establecimiento,22364,63,0,1.01,0.78,1.3,0.89,2.19,,43,15,no
+Comas,11 de Julio,P.S. 11 de Julio,cercanía al establecimiento,22429,61,0,0.98,0.75,1.26,0.86,2.11,,33,6,no
+Comas,Sangarará,C.S. Sangarará,cercanía al establecimiento,18829,42,0,0.8,0.58,1.09,0.71,1.73,,22,9,no
+Comas,Santa Luzmila II,C.M.I. Santa Luzmila II,cercanía al establecimiento,26637,58,136,0.78,0.6,1.01,2.3,1.69,,35,14,no
+Comas,Carlos Phillips,Establecimiento Carlos Phillips,cercanía al establecimiento,29835,65,0,0.78,0.61,1.0,0.69,1.69,,45,14,no
+Comas,Husares de Junín,Establecimiento Husares de Junín,cercanía al establecimiento,34311,72,1,0.76,0.59,0.95,0.67,1.63,,45,10,no
+Comas,Infantas,Establecimiento Infantas,cercanía al establecimiento,18422,36,2,0.7,0.49,0.97,0.65,1.52,,19,7,no
+Comas,San Carlos,P.S. San Carlos,cercanía al establecimiento,42103,81,2,0.69,0.55,0.86,0.62,1.49,,55,12,no
+Comas,Santa Luzmila I,Establecimiento Santa Luzmila I,cercanía al establecimiento,18733,35,1,0.67,0.47,0.94,0.61,1.45,,20,9,no
+Comas,Señor de los Milagros,Establecimiento Señor de los Milagros,cercanía al establecimiento,11509,20,0,0.63,0.38,0.97,0.55,1.35,,15,4,no
+Comas,Carmen Alto,Establecimiento Carmen Alto,cercanía al establecimiento,11055,19,0,0.62,0.37,0.97,0.54,1.33,,16,2,no
+Comas,Carmen Medio,Establecimiento Carmen Medio,cercanía al establecimiento,18078,28,0,0.56,0.37,0.81,0.49,1.2,,21,6,no
+Comas,Primavera,P.S. Primavera,cercanía al establecimiento,37492,55,0,0.53,0.4,0.69,0.46,1.14,,31,20,no
+Comas,Carlos A. Protzel,C.S. Carlos A. Protzel,cercanía al establecimiento,16982,22,0,0.47,0.29,0.71,0.41,1.01,,11,3,no
+Comas,Los Geranios,Establecimiento Los Geranios,cercanía al establecimiento,39741,50,0,0.45,0.34,0.6,0.4,0.98,,40,6,no
+Comas,El Álamo,C.S. El Álamo,cercanía al establecimiento,32923,32,0,0.35,0.24,0.49,0.31,0.75,,23,7,no
+Comas,Laura Rodríguez Dulanto Duksil,C.M.I. Laura Rodríguez Dulanto Duksil,cercanía al establecimiento,55072,50,2,0.33,0.24,0.43,0.3,0.7,,26,14,no
+El Agustino,Catalina Huanca,Establecimiento Catalina Huanca,jurisdicción oficial,15918,10,0,3.32,1.59,6.1,2.98,0.49,3.14,7,0,no
+El Agustino,Santa Rosa de Quives,Establecimiento Santa Rosa de Quives,jurisdicción oficial,1835,1,0,2.88,0.04,16.01,2.58,0.42,1.23,0,1,sí
+El Agustino,Santa Magdalena Sofía,Establecimiento Santa Magdalena Sofía,jurisdicción oficial,12773,4,1,1.65,0.44,4.23,1.86,0.24,3.17,1,0,sí
+El Agustino,Nocheto,Establecimiento Nocheto,jurisdicción oficial,17266,5,0,1.53,0.49,3.57,1.37,0.22,1.56,5,1,sí
+El Agustino,Huáscar,Establecimiento Huáscar,jurisdicción oficial,7560,2,0,1.4,0.16,5.04,1.25,0.21,0.53,0,1,sí
+El Agustino,Chancas de Andahuaylas,Establecimiento Chancas de Andahuaylas,jurisdicción oficial,7813,2,0,1.35,0.15,4.88,1.21,0.2,1.1,1,0,sí
+El Agustino,Madre Teresa Calcuta,Establecimiento Madre Teresa Calcuta,jurisdicción oficial,44510,11,0,1.3,0.65,2.33,1.17,0.19,1.37,10,0,no
+El Agustino,Cerro el Agustino,Establecimiento Cerro el Agustino,jurisdicción oficial,12870,2,0,0.82,0.09,2.96,0.74,0.12,3.32,0,0,sí
+El Agustino,Bethania,Establecimiento Bethania,jurisdicción oficial,13255,2,0,0.8,0.09,2.88,0.72,0.12,0.56,0,1,sí
+El Agustino,Ancieta Baja,Establecimiento Ancieta Baja,jurisdicción oficial,7366,1,1,0.72,0.01,3.99,1.29,0.11,0.54,1,0,sí
+El Agustino,El Agustino,Establecimiento El Agustino,jurisdicción oficial,11585,1,3,0.46,0.01,2.54,1.64,0.07,0.43,0,0,sí
+El Agustino,Primavera,Establecimiento Primavera,jurisdicción oficial,57725,3,0,0.27,0.06,0.8,0.25,0.04,0.29,1,2,sí
+El Agustino,7 de Octubre,Establecimiento 7 de Octubre,jurisdicción oficial,14567,0,0,0.0,0.0,1.33,0.0,0.0,0.0,0,0,sí
+El Agustino,Viña San Francisco,Establecimiento Viña San Francisco,jurisdicción oficial,7259,0,0,0.0,0.0,2.67,0.0,0.0,0.0,0,0,sí
+Independencia,Ermitaño Alto,Establecimiento Ermitaño Alto,cercanía al establecimiento,20725,124,5,3.04,2.53,3.62,2.56,4.64,,99,16,no
+Independencia,Los Quechuas,P.S. Los Quechuas,cercanía al establecimiento,11798,54,0,2.32,1.74,3.03,1.88,3.55,,35,19,no
+Independencia,José Olaya,P.S. José Olaya,cercanía al establecimiento,11051,28,4,1.29,0.85,1.86,1.19,1.97,,14,8,no
+Independencia,Ermitaño Bajo,Establecimiento Ermitaño Bajo,cercanía al establecimiento,27664,55,2,1.01,0.76,1.31,0.85,1.54,,44,8,no
+Independencia,Tahuantinsuyo Bajo,C.M.I. Tahuantinsuyo Bajo,cercanía al establecimiento,26088,49,88,0.95,0.71,1.26,2.16,1.46,,36,10,no
+Independencia,Víctor Raúl Haya de la Torre,Establecimiento Víctor Raúl Haya de la Torre,cercanía al establecimiento,13241,21,0,0.8,0.5,1.23,0.65,1.23,,17,4,no
+Independencia,Las Américas,Establecimiento Las Américas,cercanía al establecimiento,21068,32,0,0.77,0.53,1.09,0.63,1.18,,23,9,no
+Independencia,Túpac Amaru,Establecimiento Túpac Amaru,cercanía al establecimiento,18819,27,1,0.73,0.48,1.06,0.61,1.11,,16,3,no
+Independencia,Tahuantinsuyo Alto,Establecimiento Tahuantinsuyo Alto,cercanía al establecimiento,31159,34,0,0.55,0.38,0.77,0.45,0.85,,23,5,no
+Independencia,Virgen del Pilar de Naranjal,Establecimiento Virgen del Pilar de Naranjal,cercanía al establecimiento,21661,15,6,0.35,0.2,0.58,0.4,0.54,,8,5,no
+Independencia,Mesa Redonda,Establecimiento Mesa Redonda,cercanía al establecimiento,17497,11,0,0.32,0.16,0.57,0.26,0.49,,6,3,no
+Independencia,Milagro de la Fraternidad,Establecimiento Milagro de la Fraternidad,cercanía al establecimiento,10627,6,0,0.29,0.1,0.62,0.23,0.44,,6,0,sí
+Jesús María,Todo Jesús María,Establecimiento Jesús María,cercanía al establecimiento,100200,55,0,,,,,0.43,,46,5,no
+La Molina,Portada del Sol,Establecimiento Portada del Sol,jurisdicción oficial,49226,14,4,1.15,0.63,1.93,1.35,0.22,1.83,8,4,no
+La Molina,Musa,Establecimiento Musa,jurisdicción oficial,29247,8,0,1.11,0.48,2.18,1.01,0.21,0.79,7,1,sí
+La Molina,La Molina,Establecimiento La Molina,jurisdicción oficial,79115,18,0,0.92,0.55,1.46,0.84,0.18,0.93,13,3,no
+La Molina,Matazango,Establecimiento Matazango,jurisdicción oficial,16512,3,0,0.74,0.15,2.15,0.67,0.14,0.51,3,0,sí
+La Victoria,Max Arias Schreiber,C.S. Max Arias Schreiber,cercanía al establecimiento,18476,11,4,2.84,1.41,5.07,3.52,0.46,,7,1,no
+La Victoria,San Cosme,Establecimiento San Cosme,cercanía al establecimiento,24965,5,0,0.95,0.31,2.23,0.87,0.16,,4,0,sí
+La Victoria,El Porvenir,Establecimiento El Porvenir,cercanía al establecimiento,128785,23,0,0.85,0.54,1.28,0.77,0.14,,15,4,no
+La Victoria,Cerro el Pino / El Pino,Establecimiento Clas Cerro el Pino,cercanía al establecimiento,18274,1,0,0.26,0.0,1.45,0.24,0.04,,0,0,sí
+Lima,Villa María Perpetuo Socorro / Santa Rosa,C.S. Villa María Perpetuo Socorro,cercanía al establecimiento,7292,84,0,9.71,7.75,12.02,8.15,8.94,,24,25,no
+Lima,Palermo,P.S. Palermo,cercanía al establecimiento,9662,41,45,3.58,2.57,4.85,6.3,3.29,,20,15,no
+Lima,Rescate,P.S. Rescate,cercanía al establecimiento,10766,21,0,1.64,1.02,2.51,1.38,1.51,,14,3,no
+Lima,Conde de la Vega Baja,Establecimiento Conde de la Vega Baja,cercanía al establecimiento,19581,36,0,1.55,1.09,2.15,1.3,1.43,,31,5,no
+Lima,Mirones Bajo,C.S. Mirones Bajo,cercanía al establecimiento,14242,24,10,1.42,0.91,2.11,1.69,1.31,,16,4,no
+Lima,San Sebastián,C.S. San Sebastián,cercanía al establecimiento,32134,29,3,0.76,0.51,1.09,0.7,0.7,,24,4,no
+Lima,Juan Pérez Carranza,C.S. Juan Pérez Carranza,cercanía al establecimiento,81050,46,0,0.48,0.35,0.64,0.4,0.44,,31,11,no
+Lima,Mirones,C.S. Mirones,cercanía al establecimiento,65015,31,0,0.4,0.27,0.57,0.34,0.37,,26,1,no
+Lima,Unidad Vecinal Nº 3,C.S. Unidad Vecinal Nº 3,cercanía al establecimiento,32558,11,4,0.28,0.14,0.51,0.33,0.26,,9,1,no
+Lince,Todo Lince,C.S. Lince,cercanía al establecimiento,65100,38,0,,,,,0.45,,31,1,no
+Los Olivos,San Martín de Porres Confraternidad,C.S. San Martín de Porres Confraternidad,cercanía al establecimiento,21616,105,14,2.86,2.34,3.46,2.73,3.77,,36,17,no
+Los Olivos,Enrique Milla Ochoa,C.S. Enrique Milla Ochoa,cercanía al establecimiento,6097,29,49,2.8,1.87,4.02,6.34,3.69,,17,10,no
+Los Olivos,Laura Caller,C.S. Laura Caller,cercanía al establecimiento,30932,127,32,2.42,2.01,2.87,2.55,3.19,,83,28,no
+Los Olivos,Juan Pablo II,C.M.I. Juan Pablo II,cercanía al establecimiento,24034,71,9,1.74,1.36,2.19,1.65,2.29,,44,22,no
+Los Olivos,Los Olivos de Pro,Establecimiento Los Olivos de Pro,cercanía al establecimiento,9318,18,3,1.14,0.67,1.8,1.12,1.5,,12,4,no
+Los Olivos,Sagrado Corazón de Jesús,C.S. Sagrado Corazón de Jesús,cercanía al establecimiento,34443,45,0,0.77,0.56,1.03,0.65,1.01,,20,6,no
+Los Olivos,Río Santa,C.S. Río Santa,cercanía al establecimiento,70102,91,2,0.76,0.61,0.94,0.66,1.01,,55,21,no
+Los Olivos,México,Establecimiento México,cercanía al establecimiento,12926,14,6,0.64,0.35,1.07,0.77,0.84,,11,2,no
+Los Olivos,Carlos Cueto Fernandini,C.S. Carlos Cueto Fernandini,cercanía al establecimiento,26995,26,0,0.57,0.37,0.83,0.48,0.75,,17,3,no
+Los Olivos,Villa del Norte,C.S. Villa del Norte,cercanía al establecimiento,43634,38,2,0.51,0.36,0.7,0.45,0.68,,18,12,no
+Los Olivos,Los Olivos,C.S. Los Olivos,cercanía al establecimiento,37995,32,2,0.5,0.34,0.7,0.44,0.65,,21,8,no
+Los Olivos,Primavera,C.S. Primavera,cercanía al establecimiento,56110,40,0,0.42,0.3,0.57,0.35,0.55,,24,11,no
+Lurigancho,Virgen del Carmen - la Era,Establecimiento Virgen del Carmen - la Era,jurisdicción oficial,23813,52,1,3.91,2.92,5.12,3.35,1.69,4.44,2,1,no
+Lurigancho,Villa Mercedes,Establecimiento Villa Mercedes,jurisdicción oficial,10229,15,1,2.62,1.47,4.33,2.36,1.14,9.75,0,0,no
+Lurigancho,Jicamarca,Establecimiento Jicamarca,jurisdicción oficial,44703,54,25,2.16,1.62,2.82,2.66,0.94,2.66,6,4,no
+Lurigancho,Chosica,Establecimiento Chosica,jurisdicción oficial,21144,11,0,0.93,0.46,1.67,0.78,0.4,1.17,6,3,no
+Lurigancho,Mariscal Castilla,Establecimiento Mariscal Castilla,jurisdicción oficial,3907,2,0,0.92,0.1,3.31,0.77,0.4,2.3,1,0,sí
+Lurigancho,Pablo Patrón,Establecimiento Pablo Patrón,jurisdicción oficial,6758,3,0,0.79,0.16,2.32,0.67,0.34,0.86,2,0,sí
+Lurigancho,Santa María de Huachipa,Establecimiento Santa María de Huachipa,jurisdicción oficial,20467,8,0,0.7,0.3,1.38,0.59,0.3,0.27,1,3,sí
+Lurigancho,Señor de los Milagros,Establecimiento Señor de los Milagros,jurisdicción oficial,7179,2,0,0.5,0.06,1.8,0.42,0.22,1.22,1,0,sí
+Lurigancho,Villa del Sol,Establecimiento Villa del Sol,jurisdicción oficial,10900,3,0,0.49,0.1,1.44,0.41,0.21,0.63,3,0,sí
+Lurigancho,Alto Perú,Establecimiento Alto Perú,jurisdicción oficial,7238,2,0,0.49,0.06,1.79,0.42,0.21,0.72,0,0,sí
+Lurigancho,Nicolas de Piérola,Establecimiento Nicolas de Piérola,jurisdicción oficial,15309,4,2,0.47,0.13,1.2,0.59,0.2,0.42,3,1,sí
+Lurigancho,San Antonio de Pedregal,Establecimiento San Antonio de Pedregal,jurisdicción oficial,13438,3,0,0.4,0.08,1.17,0.34,0.17,0.79,2,1,sí
+Lurigancho,Nievería del Paraíso,Establecimiento Nievería del Paraíso,jurisdicción oficial,21147,4,0,0.34,0.09,0.87,0.28,0.15,0.29,3,1,sí
+Lurigancho,Moyopampa,Establecimiento Moyopampa,jurisdicción oficial,12740,2,0,0.28,0.03,1.01,0.24,0.12,0.51,1,1,sí
+Lurigancho,Casa Huerta la Campiña,Establecimiento Casa Huerta la Campiña,jurisdicción oficial,12944,2,2,0.28,0.03,1.0,0.47,0.12,0.72,0,2,sí
+Lurigancho,Villa Leticia de Cajamarquilla,Establecimiento Villa Leticia de Cajamarquilla,jurisdicción oficial,26603,4,0,0.27,0.07,0.69,0.23,0.12,0.23,1,1,sí
+Lurigancho,Virgen del Rosario Carapongo,Establecimiento Virgen del Rosario Carapongo,jurisdicción oficial,42367,5,0,0.21,0.07,0.49,0.18,0.09,0.17,5,0,sí
+Lurigancho,Alto Huampaní,Establecimiento Alto Huampaní,jurisdicción oficial,3895,0,0,0.0,0.0,1.68,0.0,0.0,0.0,0,0,sí
+Lurigancho,Yanacoto,Establecimiento Yanacoto,jurisdicción oficial,5379,0,2,0.0,0.0,1.22,0.56,0.0,0.0,0,0,sí
+Lurigancho,Chacrasana,Establecimiento Chacrasana,jurisdicción oficial,4742,0,0,0.0,0.0,1.38,0.0,0.0,0.0,0,0,sí
+Lurín,Villa Libertad,P.S. Villa Libertad (CLAS),jurisdicción oficial,2849,100,0,18.82,15.31,22.89,17.89,27.24,3.67,71,24,no
+Lurín,Martha Milagros Baja,P.S. Martha Milagros Baja,jurisdicción oficial,7013,19,0,1.45,0.87,2.27,1.38,2.1,7.2,2,0,no
+Lurín,Julio C. Tello,C.S. Julio C. Tello (CLAS),jurisdicción oficial,20990,28,2,0.72,0.48,1.03,0.73,1.04,0.97,20,3,no
+Lurín,Nuevo Lurín Km. 40,C.S. Nuevo Lurín Km. 40 (CLAS),jurisdicción oficial,16642,17,0,0.55,0.32,0.88,0.52,0.79,0.25,10,3,no
+Lurín,Villa Alejandro,C.S. Villa Alejandro,jurisdicción oficial,17821,14,0,0.42,0.23,0.71,0.4,0.61,1.2,9,1,no
+Lurín,Lurín,C.M.I. Lurín,jurisdicción oficial,43613,33,5,0.41,0.28,0.57,0.44,0.59,0.51,22,11,no
+Lurín,Buena Vista,P.S. Buena Vista,jurisdicción oficial,5271,2,4,0.2,0.02,0.73,0.58,0.29,0.2,2,0,sí
+Magdalena del Mar,Todo Magdalena del Mar,C.M.I. Magdalena,cercanía al establecimiento,78900,41,0,,,,,0.4,,38,2,no
+Miraflores,Todo Miraflores,C.S. Santa Cruz de Miraflores,cercanía al establecimiento,124600,41,0,,,,,0.26,,34,7,no
+Pachacámac,Quebrada Verde,P.S. Quebrada Verde,jurisdicción oficial,4157,130,0,8.67,7.25,10.3,6.92,24.27,9.8,73,19,no
+Pachacámac,Pachacamac,C.S. Pachacamac,jurisdicción oficial,25194,346,71,3.81,3.42,4.23,3.66,10.66,1.93,146,75,no
+Pachacámac,Pampa Grande,P.S. Pampa Grande,jurisdicción oficial,2718,18,0,1.84,1.09,2.9,1.46,5.14,3.37,12,4,no
+Pachacámac,Guayabo,P.S. Guayabo,jurisdicción oficial,2884,7,0,0.67,0.27,1.39,0.54,1.88,1.1,6,0,sí
+Pachacámac,Pica Piedra,P.S. Pica Piedra,jurisdicción oficial,3120,7,0,0.62,0.25,1.28,0.5,1.74,1.47,3,4,sí
+Pachacámac,Manchay Alto,P.S. Manchay Alto,jurisdicción oficial,4204,6,0,0.4,0.14,0.86,0.32,1.11,0.48,2,3,sí
+Pachacámac,Cardal,P.S. Cardal,jurisdicción oficial,1702,2,0,0.33,0.04,1.18,0.26,0.91,0.53,1,1,sí
+Pachacámac,Collanac,P.S. Collanac,jurisdicción oficial,21343,22,0,0.29,0.18,0.43,0.23,0.8,0.25,5,1,no
+Pachacámac,Juan Pablo II,C.S. Juan Pablo II (CLAS),jurisdicción oficial,19086,10,2,0.15,0.07,0.27,0.14,0.41,0.11,5,0,no
+Pachacámac,Portada de Manchay,C.S. Portada de Manchay,jurisdicción oficial,37667,13,39,0.1,0.05,0.16,0.31,0.27,0.13,6,4,no
+Pachacámac,Tambo Inga,P.S. Tambo Inga,jurisdicción oficial,3510,1,0,0.08,0.0,0.44,0.06,0.22,0.2,1,0,sí
+Pachacámac,Parques de Manchay,P.S. Parques de Manchay,jurisdicción oficial,9235,1,2,0.03,0.0,0.17,0.07,0.08,0.07,0,1,sí
+Pachacámac,Huertos De Manchay,P.S. Huertos De Manchay,jurisdicción oficial,16304,1,29,0.02,0.0,0.09,0.41,0.05,0.03,0,0,sí
+Pachacámac,Bella Esmeralda,P.S. Bella Esmeralda,jurisdicción oficial,5275,0,0,0.0,0.0,0.19,0.0,0.0,0.0,0,0,sí
+Pucusana,Benjamín Doig,C.S. Benjamín Doig,jurisdicción oficial,9538,4,0,1.07,0.29,2.74,0.95,0.33,1.33,1,0,sí
+Pucusana,Pucusana,C.S. Pucusana,jurisdicción oficial,10862,4,1,0.94,0.25,2.4,1.04,0.29,0.8,4,0,sí
+Pueblo Libre,Todo Pueblo Libre,Sin centro de salud Minsa ubicado,cercanía al establecimiento,104600,65,0,,,,,0.48,,50,3,no
+Puente Piedra,Santa Rosa,C.M.I. Santa Rosa,cercanía al establecimiento,126819,973,4,1.81,1.7,1.93,1.72,5.95,,366,324,no
+Puente Piedra,Sagrado Corazón de Jesús,P.S. Sagrado Corazón de Jesús,cercanía al establecimiento,22600,155,1,1.62,1.38,1.9,1.54,5.32,,33,60,no
+Puente Piedra,Los Sureños,C.M.I. Los Sureños,cercanía al establecimiento,73987,304,22,0.97,0.87,1.09,0.98,3.19,,62,63,no
+Puente Piedra,La Ensenada,Establecimiento La Ensenada,cercanía al establecimiento,29367,82,31,0.66,0.52,0.82,0.86,2.17,,29,25,no
+Puente Piedra,Laderas de Chillón,C.S. Laderas de Chillón,cercanía al establecimiento,29634,61,5,0.49,0.37,0.63,0.5,1.6,,41,11,no
+Puente Piedra,Jesús Oropeza Chonta,Establecimiento Jesús Oropeza Chonta,cercanía al establecimiento,29509,59,0,0.47,0.36,0.61,0.45,1.55,,20,16,no
+Puente Piedra,Dr. Enrique Martín Altuna,C.M.I. Dr. Enrique Martín Altuna,cercanía al establecimiento,99997,146,41,0.35,0.29,0.41,0.42,1.13,,50,36,no
+Puente Piedra,Jerusalén,Establecimiento Jerusalén,cercanía al establecimiento,12187,14,0,0.27,0.15,0.46,0.26,0.89,,9,2,no
+Punta Hermosa,Punta Hermosa,P.S. Punta Hermosa,jurisdicción oficial,25300,6,0,,,,,0.18,,5,1,sí
+Punta Negra,Punta Negra,C.S. Punta Negra,jurisdicción oficial,10000,1,0,,,,,0.08,,1,0,sí
+Rímac,San Juan de Amancaes,C.S. San Juan de Amancaes,cercanía al establecimiento,17610,15,0,1.98,1.11,3.26,1.22,0.66,,10,1,no
+Rímac,Ciudad y Campo,Establecimiento Ciudad y Campo,cercanía al establecimiento,17114,10,0,1.36,0.65,2.49,0.84,0.45,,6,4,no
+Rímac,Rímac,C.M.I. Rímac,cercanía al establecimiento,32822,14,49,0.99,0.54,1.66,2.75,0.33,,10,2,no
+Rímac,Villa los Ángeles,C.S. Villa los Ángeles,cercanía al establecimiento,7066,3,0,0.99,0.2,2.88,0.61,0.33,,3,0,sí
+Rímac,Mariscal Castilla,Establecimiento Mariscal Castilla,cercanía al establecimiento,19402,8,0,0.96,0.41,1.89,0.59,0.32,,8,0,sí
+Rímac,El Carmen,Establecimiento El Carmen,cercanía al establecimiento,12716,5,0,0.91,0.29,2.13,0.56,0.31,,2,2,sí
+Rímac,Leoncio Prado,C.S. Leoncio Prado,cercanía al establecimiento,44770,16,0,0.83,0.47,1.35,0.51,0.28,,8,4,no
+Rímac,Caquetá,Establecimiento Caquetá,cercanía al establecimiento,23362,7,0,0.7,0.28,1.43,0.43,0.23,,6,1,sí
+Rímac,Flor de Amancaes,Establecimiento Flor de Amancaes,cercanía al establecimiento,13138,3,1,0.53,0.11,1.55,0.44,0.18,,1,0,sí
+San Bartolo,San Bartolo,C.S. San Bartolo,jurisdicción oficial,11000,4,1,,,,,0.28,,2,2,sí
+San Borja,Todos los Santos San Borja,C.S. Todos los Santos San Borja,cercanía al establecimiento,94728,27,1,1.25,0.82,1.81,1.25,0.22,,20,5,no
+San Borja,San Juan Masías,Establecimiento San Juan Masías,cercanía al establecimiento,45172,5,0,0.48,0.16,1.13,0.47,0.09,,4,1,sí
+San Isidro,Todo San Isidro,C.S. San Isidro,cercanía al establecimiento,81900,16,0,,,,,0.15,,14,1,no
+San Juan de Lurigancho,Huáscar II,Establecimiento Huáscar II,cercanía al establecimiento,45012,540,6,7.85,7.21,8.55,6.67,9.31,,50,14,no
+San Juan de Lurigancho,San Hilarión,Establecimiento San Hilarión,cercanía al establecimiento,25112,182,55,4.74,4.08,5.49,5.19,5.62,,31,11,no
+San Juan de Lurigancho,Santa Rosa de Lima,Establecimiento Santa Rosa de Lima,cercanía al establecimiento,19230,83,3,2.83,2.25,3.5,2.46,3.35,,54,11,no
+San Juan de Lurigancho,15 de Enero,Establecimiento 15 de Enero,cercanía al establecimiento,14619,51,16,2.28,1.7,3.0,2.52,2.71,,25,10,no
+San Juan de Lurigancho,Huáscar XV,Establecimiento Huáscar XV,cercanía al establecimiento,45240,128,3,1.85,1.55,2.2,1.59,2.2,,55,7,no
+San Juan de Lurigancho,Ayacucho,Establecimiento Ayacucho,cercanía al establecimiento,35645,88,0,1.62,1.3,1.99,1.36,1.92,,30,6,no
+San Juan de Lurigancho,Mariscal Cáceres,Establecimiento Mariscal Cáceres,cercanía al establecimiento,36171,76,0,1.38,1.08,1.72,1.15,1.63,,48,8,no
+San Juan de Lurigancho,Bayóvar,C.S. Bayóvar,cercanía al establecimiento,28859,56,34,1.27,0.96,1.65,1.71,1.51,,42,2,no
+San Juan de Lurigancho,10 de Octubre,Establecimiento 10 de Octubre,cercanía al establecimiento,9341,18,54,1.26,0.75,1.99,4.24,1.5,,11,1,no
+San Juan de Lurigancho,Cruz de Motupe,C.S. Cruz de Motupe,cercanía al establecimiento,32610,59,22,1.18,0.9,1.53,1.37,1.4,,17,1,no
+San Juan de Lurigancho,San Fernando,Establecimiento San Fernando,cercanía al establecimiento,22897,36,0,1.03,0.72,1.43,0.86,1.22,,29,1,no
+San Juan de Lurigancho,José Carlos Mariátegui V Etapa,Establecimiento José Carlos Mariátegui V Etapa,cercanía al establecimiento,42770,67,6,1.03,0.79,1.3,0.94,1.22,,9,1,no
+San Juan de Lurigancho,Túpac Amaru II,Establecimiento Túpac Amaru II,cercanía al establecimiento,36442,47,22,0.84,0.62,1.12,1.04,1.0,,25,4,no
+San Juan de Lurigancho,Medalla Milagrosa,C.S. Medalla Milagrosa,cercanía al establecimiento,32494,39,43,0.79,0.56,1.07,1.39,0.93,,10,3,no
+San Juan de Lurigancho,Su Santidad Juan Pablo II,C.S. Su Santidad Juan Pablo II,cercanía al establecimiento,26475,30,1,0.74,0.5,1.06,0.64,0.88,,19,3,no
+San Juan de Lurigancho,Ganimedes,C.S. Ganimedes,cercanía al establecimiento,35314,39,12,0.72,0.51,0.99,0.79,0.86,,26,3,no
+San Juan de Lurigancho,Jaime Zubieta,Establecimiento Jaime Zubieta,cercanía al establecimiento,52753,58,1,0.72,0.55,0.93,0.61,0.85,,31,6,no
+San Juan de Lurigancho,José Carlos Mariátegui,Establecimiento José Carlos Mariátegui,cercanía al establecimiento,15582,17,25,0.71,0.42,1.14,1.48,0.85,,6,1,no
+San Juan de Lurigancho,Sagrada Familia,P.S. Sagrada Familia,cercanía al establecimiento,80086,77,1,0.63,0.5,0.79,0.54,0.75,,41,7,no
+San Juan de Lurigancho,Azcarrunz Alto,Establecimiento Azcarrunz Alto,cercanía al establecimiento,36108,31,0,0.56,0.38,0.8,0.47,0.67,,21,2,no
+San Juan de Lurigancho,Santa María,Establecimiento Santa María,cercanía al establecimiento,50960,43,0,0.55,0.4,0.74,0.46,0.65,,26,3,no
+San Juan de Lurigancho,Chacarilla de Otero,Establecimiento Chacarilla de Otero,cercanía al establecimiento,53862,43,37,0.52,0.38,0.7,0.82,0.62,,31,6,no
+San Juan de Lurigancho,La Huayrona,C.S. La Huayrona,cercanía al establecimiento,55147,40,2,0.47,0.34,0.65,0.42,0.56,,25,1,no
+San Juan de Lurigancho,Caja de Agua,Establecimiento Caja de Agua,cercanía al establecimiento,23551,17,1,0.47,0.28,0.76,0.42,0.56,,9,2,no
+San Juan de Lurigancho,Enrique Montenegro,Establecimiento Enrique Montenegro,cercanía al establecimiento,57122,41,2,0.47,0.34,0.64,0.41,0.56,,11,3,no
+San Juan de Lurigancho,César Vallejo,Establecimiento César Vallejo,cercanía al establecimiento,30481,18,10,0.39,0.23,0.61,0.5,0.46,,8,3,no
+San Juan de Lurigancho,La Libertad,Establecimiento La Libertad,cercanía al establecimiento,41914,23,20,0.36,0.23,0.54,0.56,0.43,,16,1,no
+San Juan de Lurigancho,Piedra Liza,Establecimiento Piedra Liza,cercanía al establecimiento,11859,5,5,0.28,0.09,0.64,0.46,0.33,,2,2,sí
+San Juan de Lurigancho,Zárate,C.S. Zárate,cercanía al establecimiento,45670,19,0,0.27,0.16,0.43,0.23,0.32,,13,2,no
+San Juan de Lurigancho,Campoy,Establecimiento Campoy,cercanía al establecimiento,44717,13,0,0.19,0.1,0.33,0.16,0.23,,11,0,no
+San Juan de Lurigancho,El Paraíso,Establecimiento El Paraíso,cercanía al establecimiento,11707,3,0,0.17,0.03,0.49,0.14,0.2,,2,1,sí
+San Juan de Lurigancho,Daniel Alcides Carrión,Establecimiento Daniel Alcides Carrión,cercanía al establecimiento,26202,5,0,0.12,0.04,0.29,0.1,0.15,,4,0,sí
+San Juan de Lurigancho,Mangomarca,C.S. Mangomarca,cercanía al establecimiento,22980,4,0,0.11,0.03,0.29,0.1,0.14,,4,0,sí
+San Juan de Lurigancho,José Luis Romero Aguilar,Establecimiento José Luis Romero Aguilar,cercanía al establecimiento,16152,1,0,0.04,0.0,0.23,0.03,0.05,,1,0,sí
+San Juan de Lurigancho,Pedro Abraham López Guillén,Establecimiento Pedro Abraham López Guillén,cercanía al establecimiento,116948,6,2,0.03,0.01,0.07,0.04,0.04,,5,0,sí
+San Juan de Lurigancho,El Valle,Establecimiento El Valle,cercanía al establecimiento,29269,0,0,0.0,0.0,0.08,0.0,0.0,,0,0,sí
+San Luis,Todo San Luis,C.S. San Luis,cercanía al establecimiento,64700,9,0,,,,,0.11,,4,1,sí
+San Martín de Porres,Cerro Candela,P.S. Cerro Candela,cercanía al establecimiento,80700,96,0,1.69,1.37,2.06,1.48,0.92,,54,21,no
+San Martín de Porres,Condevilla,C.S. Condevilla,cercanía al establecimiento,35512,34,1,1.36,0.94,1.9,1.23,0.74,,18,5,no
+San Martín de Porres,Amakella,C.S. Amakella,cercanía al establecimiento,39981,36,7,1.28,0.89,1.77,1.34,0.7,,21,12,no
+San Martín de Porres,San Martín de Porres,Establecimiento San Martín de Porres,cercanía al establecimiento,58042,50,0,1.22,0.91,1.61,1.07,0.67,,31,13,no
+San Martín de Porres,Ex Fundo Naranjal,Establecimiento Ex Fundo Naranjal,cercanía al establecimiento,105457,85,62,1.14,0.91,1.41,1.74,0.63,,48,20,no
+San Martín de Porres,Valdiviezo,C.S. Valdiviezo,cercanía al establecimiento,87240,67,0,1.09,0.84,1.38,0.96,0.6,,46,16,no
+San Martín de Porres,Perú IV Zona,C.S. Perú IV Zona,cercanía al establecimiento,62264,47,0,1.07,0.79,1.42,0.94,0.59,,33,12,no
+San Martín de Porres,Gustavo Lanatta Luján,C.S. Gustavo Lanatta Luján,cercanía al establecimiento,14498,11,0,1.07,0.54,1.92,0.95,0.59,,8,2,no
+San Martín de Porres,Perú III Zona,C.S. Perú III Zona,cercanía al establecimiento,34190,25,0,1.04,0.67,1.53,0.91,0.57,,19,5,no
+San Martín de Porres,Santa Fe de Totorita,C.S. Santa Fe de Totorita,cercanía al establecimiento,59234,35,4,0.84,0.58,1.16,0.82,0.46,,19,12,no
+San Martín de Porres,San Juan de Salinas,C.S. San Juan de Salinas,cercanía al establecimiento,47204,28,0,0.84,0.56,1.21,0.74,0.46,,16,6,no
+San Martín de Porres,Nueva Jerusalén,Establecimiento Nueva Jerusalén,cercanía al establecimiento,5552,3,0,0.77,0.15,2.24,0.67,0.42,,2,1,sí
+San Martín de Porres,Los Libertadores,Establecimiento Los Libertadores,cercanía al establecimiento,77006,28,0,0.52,0.34,0.74,0.45,0.28,,19,7,no
+San Martín de Porres,David Tejada de Rivero,P.S. David Tejada de Rivero,cercanía al establecimiento,113420,34,5,0.42,0.29,0.59,0.43,0.23,,23,8,no
+San Miguel,San Miguel,C.S. San Miguel,cercanía al establecimiento,142505,55,2,1.02,0.77,1.32,1.02,0.3,,46,5,no
+San Miguel,Huaca Pando,P.S. Huaca Pando,cercanía al establecimiento,49595,18,0,0.96,0.57,1.51,0.93,0.28,,17,0,no
+Santa Anita,San Carlos,Establecimiento San Carlos,jurisdicción oficial,46042,12,3,1.52,0.79,2.66,1.6,0.2,1.58,7,4,no
+Santa Anita,Cooperativa Universal,Establecimiento Cooperativa Universal,jurisdicción oficial,39423,8,0,1.18,0.51,2.33,1.0,0.16,1.04,6,0,sí
+Santa Anita,Santa Rosa de Quives,Establecimiento Santa Rosa de Quives,jurisdicción oficial,15200,3,0,1.15,0.23,3.37,0.97,0.15,1.32,2,0,sí
+Santa Anita,Huáscar,Establecimiento Huáscar,jurisdicción oficial,15530,3,0,1.13,0.23,3.3,0.95,0.15,1.35,2,1,sí
+Santa Anita,Santa Anita,Establecimiento Santa Anita,jurisdicción oficial,31857,6,2,1.1,0.4,2.39,1.23,0.15,1.35,5,1,sí
+Santa Anita,Viña San Francisco,Establecimiento Viña San Francisco,jurisdicción oficial,34468,6,0,1.02,0.37,2.21,0.85,0.14,0.77,2,2,sí
+Santa Anita,Chancas de Andahuaylas,Establecimiento Chancas de Andahuaylas,jurisdicción oficial,30798,3,3,0.57,0.11,1.66,0.96,0.08,0.82,1,0,sí
+Santa Anita,Metropolitana,Establecimiento Metropolitana,jurisdicción oficial,22137,1,0,0.26,0.0,1.47,0.22,0.04,0.19,0,0,sí
+Santa Anita,Nocheto,Establecimiento Nocheto,jurisdicción oficial,9744,0,0,0.0,0.0,2.2,0.0,0.0,0.0,0,0,sí
 Santa María del Mar,Villa Mercedes,P.S. Villa Mercedes,jurisdicción oficial,1900,0,0,,,,,0.0,,0,0,sí
-Santa Rosa,La Arboleda,P.S. La Arboleda,cercanía al establecimiento,33066,33,9,1.18,0.81,1.66,1.22,0.91,,13,6,no
-Santa Rosa,Profam,Establecimiento Profam,cercanía al establecimiento,11934,5,0,0.5,0.16,1.16,0.4,0.38,,0,3,sí
-Santiago de Surco,Las Flores,P.S. Las Flores,jurisdicción oficial,28858,16,0,3.11,1.78,5.05,2.64,0.51,0.51,11,3,no
-Santiago de Surco,San Roque,P.S. San Roque,jurisdicción oficial,48094,25,4,2.92,1.89,4.31,2.87,0.48,1.39,19,4,no
-Santiago de Surco,Los Viñedos de Surco,P.S. Los Viñedos de Surco,jurisdicción oficial,52905,7,0,0.74,0.3,1.53,0.63,0.12,1.12,6,0,sí
-Santiago de Surco,Santiago de Surco,C.S. Santiago de Surco,jurisdicción oficial,274142,29,10,0.59,0.4,0.85,0.68,0.1,1.37,20,7,no
-Santiago de Surco,Las Dunas,P.S. Las Dunas,jurisdicción oficial,10543,1,0,0.53,0.01,2.96,0.45,0.09,2.28,0,0,sí
-Santiago de Surco,San Carlos,P.S. San Carlos,jurisdicción oficial,28858,1,0,0.19,0.0,1.08,0.17,0.03,0.53,1,0,sí
-Surquillo,Villa Victoria Porvenir,Establecimiento Villa Victoria Porvenir,cercanía al establecimiento,39270,15,1,1.41,0.79,2.33,1.46,0.35,,10,1,no
-Surquillo,Surquillo,C.M.I. Surquillo,cercanía al establecimiento,33767,12,0,1.31,0.68,2.3,1.27,0.33,,4,4,no
-Surquillo,San Atanacio de Pedregal,C.S. San Atanacio de Pedregal,cercanía al establecimiento,34263,2,0,0.22,0.02,0.78,0.21,0.05,,2,0,sí
-Villa El Salvador,Llanavilla,P.S. Llanavilla,jurisdicción oficial,16343,38,13,4.03,2.85,5.54,2.13,2.13,2.45,34,0,no
-Villa El Salvador,San José,C.M.I. San José,jurisdicción oficial,55378,64,90,2.0,1.54,2.56,1.9,1.06,2.08,51,11,no
-Villa El Salvador,César López Silva,C.M.I. César López Silva,jurisdicción oficial,59107,55,161,1.61,1.22,2.1,2.5,0.85,2.83,38,5,no
-Villa El Salvador,Sagrada Familia,P.S. Sagrada Familia,jurisdicción oficial,13143,9,0,1.19,0.54,2.25,0.47,0.63,2.13,5,2,sí
-Villa El Salvador,Sarita Colonia,P.S. Sarita Colonia,jurisdicción oficial,14509,8,0,0.96,0.41,1.88,0.38,0.5,1.12,5,3,sí
-Villa El Salvador,Príncipe de Asturias,P.S. Príncipe de Asturias,jurisdicción oficial,14597,6,2,0.71,0.26,1.55,0.37,0.38,0.85,2,1,sí
-Villa El Salvador,Señor de los Milagros,P.S. Señor de los Milagros,jurisdicción oficial,29524,12,0,0.7,0.36,1.23,0.28,0.37,0.39,6,4,no
-Villa El Salvador,Brisas de Pachacamac,P.S. Brisas de Pachacamac,jurisdicción oficial,31390,12,0,0.66,0.34,1.16,0.26,0.35,1.53,6,3,no
-Villa El Salvador,San Martín de Porres,C.S. San Martín de Porres,jurisdicción oficial,46837,17,13,0.63,0.37,1.01,0.44,0.33,0.57,13,3,no
-Villa El Salvador,Juan Pablo II,C.M.I. Juan Pablo II,jurisdicción oficial,57745,20,115,0.6,0.37,0.93,1.6,0.32,0.44,15,5,no
-Villa El Salvador,SASBI,P.S. SASBI,jurisdicción oficial,12235,4,0,0.57,0.15,1.45,0.22,0.3,0.47,1,3,sí
-Villa El Salvador,Oasis de Villa,P.S. Oasis de Villa,jurisdicción oficial,13597,4,0,0.51,0.14,1.31,0.2,0.27,0.65,2,0,sí
-Villa El Salvador,Pachacamac,P.S. Pachacamac,jurisdicción oficial,18205,5,3,0.48,0.15,1.11,0.3,0.25,0.37,1,4,sí
-Villa El Salvador,Cristo Salvador,P.S. Cristo Salvador,jurisdicción oficial,17687,3,0,0.29,0.06,0.86,0.12,0.16,0.43,1,1,sí
-Villa El Salvador,Héroes del Cenepa,C.S. Héroes del Cenepa,jurisdicción oficial,5963,1,1,0.29,0.0,1.62,0.23,0.15,0.18,1,0,sí
-Villa El Salvador,Edilberto Ramos,P.S. Edilberto Ramos,jurisdicción oficial,20938,2,0,0.17,0.02,0.6,0.07,0.09,0.41,2,0,sí
-Villa El Salvador,Virgen de la Asunción,P.S. Virgen de la Asunción,jurisdicción oficial,11325,1,5,0.15,0.0,0.85,0.36,0.08,0.09,0,1,sí
-Villa El Salvador,Fernando Luyo Sierra,P.S. Fernando Luyo Sierra,jurisdicción oficial,15877,1,0,0.11,0.0,0.61,0.04,0.06,0.14,1,0,sí
-Villa María del Triunfo,Módulo Virgen de Lourdes,P.S. Módulo Virgen de Lourdes,jurisdicción oficial,15980,57,27,5.97,4.53,7.74,3.2,3.26,3.15,4,3,no
-Villa María del Triunfo,Buenos Aires,P.S. Buenos Aires,jurisdicción oficial,19901,29,11,2.44,1.63,3.51,1.22,1.33,2.25,13,11,no
-Villa María del Triunfo,Santa Rosa de las Conchitas,P.S. Santa Rosa de las Conchitas,jurisdicción oficial,6994,10,9,2.4,1.15,4.4,1.65,1.31,1.35,5,2,no
-Villa María del Triunfo,Villa Limatambo,P.S. Villa Limatambo,jurisdicción oficial,7151,9,1,2.11,0.96,4.0,0.85,1.15,1.81,1,1,sí
-Villa María del Triunfo,Juan Carlos Soberón,P.S. Juan Carlos Soberón,jurisdicción oficial,2741,3,0,1.83,0.37,5.36,0.67,1.0,0.79,0,1,sí
-Villa María del Triunfo,Nueva Esperanza,C.S. Nueva Esperanza,jurisdicción oficial,23672,24,10,1.7,1.09,2.53,0.87,0.93,0.99,4,6,no
-Villa María del Triunfo,José Gálvez,C.M.I. José Gálvez,jurisdicción oficial,49712,45,91,1.52,1.11,2.03,1.67,0.83,1.19,7,11,no
-Villa María del Triunfo,Torres de Melgar,P.S. Torres de Melgar,jurisdicción oficial,3880,3,0,1.3,0.26,3.78,0.47,0.71,1.68,0,0,sí
-Villa María del Triunfo,Valle Bajo,P.S. Valle Bajo,jurisdicción oficial,14300,11,180,1.29,0.64,2.31,8.13,0.7,1.01,6,2,no
-Villa María del Triunfo,Módulo I,P.S. Módulo I,jurisdicción oficial,6552,5,0,1.28,0.41,2.98,0.46,0.7,0.42,0,0,sí
-Villa María del Triunfo,Nuevo Progreso,P.S. Nuevo Progreso,jurisdicción oficial,12652,9,0,1.19,0.54,2.26,0.43,0.65,0.86,4,5,sí
-Villa María del Triunfo,José Carlos Mariátegui,C.M.I. José Carlos Mariátegui,jurisdicción oficial,50043,28,11,0.94,0.62,1.35,0.47,0.51,1.81,8,9,no
-Villa María del Triunfo,Micaela Bastidas,P.S. Micaela Bastidas,jurisdicción oficial,11623,6,2,0.86,0.32,1.88,0.42,0.47,0.87,3,2,sí
-Villa María del Triunfo,Nueva Esperanza Alta,P.S. Nueva Esperanza Alta,jurisdicción oficial,5917,2,0,0.57,0.06,2.04,0.21,0.31,0.82,1,0,sí
-Villa María del Triunfo,Villa María del Triunfo,C.M.I. Villa María del Triunfo,jurisdicción oficial,96772,33,11,0.57,0.39,0.8,0.28,0.31,1.05,15,10,no
-Villa María del Triunfo,Valle Alto,P.S. Valle Alto,jurisdicción oficial,16677,5,0,0.5,0.16,1.17,0.18,0.27,0.52,1,3,sí
-Villa María del Triunfo,César Vallejo,P.S. César Vallejo,jurisdicción oficial,13608,4,1,0.49,0.13,1.26,0.22,0.27,0.64,2,1,sí
-Villa María del Triunfo,David Guerrero Duarte,P.S. David Guerrero Duarte,jurisdicción oficial,13287,2,0,0.25,0.03,0.91,0.09,0.14,0.17,1,0,sí
-Villa María del Triunfo,Daniel Alcides Carrión,C.M.I. Daniel Alcides Carrión,jurisdicción oficial,48418,6,55,0.21,0.08,0.45,0.77,0.11,0.34,2,2,sí
-Villa María del Triunfo,Paraíso Alto,P.S. Paraíso Alto,jurisdicción oficial,8344,1,1,0.2,0.0,1.12,0.15,0.11,0.19,0,0,sí
-Villa María del Triunfo,Santa Rosa de Belén,P.S. Santa Rosa de Belén,jurisdicción oficial,11000,1,5,0.15,0.0,0.85,0.33,0.08,0.19,1,0,sí
-Villa María del Triunfo,Tablada de Lurín,C.M.I. Tablada de Lurín,jurisdicción oficial,49659,4,105,0.13,0.04,0.35,1.34,0.07,0.12,1,2,sí
-Villa María del Triunfo,12 de Junio,P.S. 12 de Junio,jurisdicción oficial,2214,0,0,0.0,0.0,2.78,0.0,0.0,0.0,0,0,sí
-Villa María del Triunfo,Ciudad de Gosen,P.S. Ciudad de Gosen,jurisdicción oficial,6403,0,0,0.0,0.0,0.96,0.0,0.0,0.0,0,0,sí
+Santa Rosa,La Arboleda,P.S. La Arboleda,cercanía al establecimiento,33066,43,9,1.17,0.85,1.58,1.2,1.01,,15,11,no
+Santa Rosa,Profam,Establecimiento Profam,cercanía al establecimiento,11934,7,0,0.53,0.21,1.09,0.45,0.46,,2,3,sí
+Santiago de Surco,Las Flores,P.S. Las Flores,jurisdicción oficial,28858,20,0,2.9,1.77,4.48,2.9,0.54,0.48,14,2,no
+Santiago de Surco,San Roque,P.S. San Roque,jurisdicción oficial,48094,29,0,2.52,1.69,3.62,2.52,0.47,1.2,20,7,no
+Santiago de Surco,Los Viñedos de Surco,P.S. Los Viñedos de Surco,jurisdicción oficial,52905,9,0,0.71,0.32,1.35,0.71,0.13,1.07,8,0,sí
+Santiago de Surco,Santiago de Surco,C.S. Santiago de Surco,jurisdicción oficial,274142,46,0,0.7,0.51,0.94,0.7,0.13,1.62,37,6,no
+Santiago de Surco,Las Dunas,P.S. Las Dunas,jurisdicción oficial,10543,1,0,0.4,0.01,2.21,0.4,0.07,1.7,0,0,sí
+Santiago de Surco,San Carlos,P.S. San Carlos,jurisdicción oficial,28858,1,0,0.14,0.0,0.81,0.14,0.03,0.39,1,0,sí
+Surquillo,Villa Victoria Porvenir,Establecimiento Villa Victoria Porvenir,cercanía al establecimiento,39270,13,0,1.42,0.76,2.43,1.42,0.26,,8,2,no
+Surquillo,Surquillo,C.M.I. Surquillo,cercanía al establecimiento,33767,11,0,1.4,0.7,2.5,1.4,0.25,,4,4,no
+Surquillo,San Atanacio de Pedregal,C.S. San Atanacio de Pedregal,cercanía al establecimiento,34263,1,0,0.13,0.0,0.7,0.13,0.02,,1,0,sí
+Villa El Salvador,Llanavilla,P.S. Llanavilla,jurisdicción oficial,16343,47,0,3.94,2.89,5.23,1.43,2.23,2.39,34,9,no
+Villa El Salvador,San José,C.M.I. San José,jurisdicción oficial,55378,108,106,2.67,2.19,3.22,1.91,1.51,2.78,91,15,no
+Villa El Salvador,César López Silva,C.M.I. César López Silva,jurisdicción oficial,59107,58,287,1.34,1.02,1.74,2.89,0.76,2.36,39,6,no
+Villa El Salvador,Sagrada Familia,P.S. Sagrada Familia,jurisdicción oficial,13143,11,0,1.15,0.57,2.05,0.41,0.65,2.05,5,3,no
+Villa El Salvador,Sarita Colonia,P.S. Sarita Colonia,jurisdicción oficial,14509,9,0,0.85,0.39,1.61,0.31,0.48,1.0,3,6,sí
+Villa El Salvador,Señor de los Milagros,P.S. Señor de los Milagros,jurisdicción oficial,29524,17,0,0.79,0.46,1.26,0.29,0.45,0.44,10,5,no
+Villa El Salvador,Príncipe de Asturias,P.S. Príncipe de Asturias,jurisdicción oficial,14597,6,0,0.56,0.21,1.22,0.2,0.32,0.67,1,2,sí
+Villa El Salvador,San Martín de Porres,C.S. San Martín de Porres,jurisdicción oficial,46837,18,29,0.53,0.31,0.83,0.5,0.3,0.47,12,5,no
+Villa El Salvador,Juan Pablo II,C.M.I. Juan Pablo II,jurisdicción oficial,57745,22,140,0.52,0.33,0.79,1.39,0.3,0.38,15,7,no
+Villa El Salvador,Brisas de Pachacamac,P.S. Brisas de Pachacamac,jurisdicción oficial,31390,11,0,0.48,0.24,0.86,0.17,0.27,1.11,1,7,no
+Villa El Salvador,SASBI,P.S. SASBI,jurisdicción oficial,12235,4,0,0.45,0.12,1.15,0.16,0.25,0.37,0,4,sí
+Villa El Salvador,Pachacamac,P.S. Pachacamac,jurisdicción oficial,18205,6,0,0.45,0.16,0.98,0.16,0.26,0.35,2,3,sí
+Villa El Salvador,Oasis de Villa,P.S. Oasis de Villa,jurisdicción oficial,13597,4,0,0.4,0.11,1.03,0.15,0.23,0.51,2,0,sí
+Villa El Salvador,Virgen de la Asunción,P.S. Virgen de la Asunción,jurisdicción oficial,11325,3,11,0.36,0.07,1.06,0.61,0.21,0.21,2,0,sí
+Villa El Salvador,Cristo Salvador,P.S. Cristo Salvador,jurisdicción oficial,17687,3,0,0.23,0.05,0.68,0.08,0.13,0.34,1,1,sí
+Villa El Salvador,Héroes del Cenepa,C.S. Héroes del Cenepa,jurisdicción oficial,5963,1,12,0.23,0.0,1.28,1.08,0.13,0.14,0,1,sí
+Villa El Salvador,Fernando Luyo Sierra,P.S. Fernando Luyo Sierra,jurisdicción oficial,15877,2,0,0.17,0.02,0.62,0.06,0.1,0.23,2,0,sí
+Villa El Salvador,Edilberto Ramos,P.S. Edilberto Ramos,jurisdicción oficial,20938,2,0,0.13,0.01,0.47,0.05,0.07,0.32,2,0,sí
+Villa María del Triunfo,Módulo Virgen de Lourdes,P.S. Módulo Virgen de Lourdes,jurisdicción oficial,15980,57,24,5.44,4.12,7.05,2.12,2.77,2.87,2,4,no
+Villa María del Triunfo,Buenos Aires,P.S. Buenos Aires,jurisdicción oficial,19901,42,11,3.22,2.32,4.35,1.12,1.64,2.96,24,10,no
+Villa María del Triunfo,Santa Rosa de las Conchitas,P.S. Santa Rosa de las Conchitas,jurisdicción oficial,6994,10,16,2.18,1.04,4.01,1.56,1.11,1.23,2,5,no
+Villa María del Triunfo,Villa Limatambo,P.S. Villa Limatambo,jurisdicción oficial,7151,9,0,1.92,0.88,3.65,0.53,0.98,1.65,0,2,sí
+Villa María del Triunfo,Juan Carlos Soberón,P.S. Juan Carlos Soberón,jurisdicción oficial,2741,3,0,1.67,0.34,4.88,0.46,0.85,0.72,0,1,sí
+Villa María del Triunfo,Nueva Esperanza,C.S. Nueva Esperanza,jurisdicción oficial,23672,24,14,1.55,0.99,2.3,0.67,0.79,0.9,2,7,no
+Villa María del Triunfo,Valle Bajo,P.S. Valle Bajo,jurisdicción oficial,14300,13,333,1.39,0.74,2.37,10.14,0.71,1.09,6,4,no
+Villa María del Triunfo,José Gálvez,C.M.I. José Gálvez,jurisdicción oficial,49712,44,118,1.35,0.98,1.81,1.37,0.69,1.06,7,10,no
+Villa María del Triunfo,Nuevo Progreso,P.S. Nuevo Progreso,jurisdicción oficial,12652,10,0,1.21,0.58,2.22,0.33,0.61,0.87,4,6,no
+Villa María del Triunfo,Torres de Melgar,P.S. Torres de Melgar,jurisdicción oficial,3880,3,0,1.18,0.24,3.45,0.32,0.6,1.53,0,0,sí
+Villa María del Triunfo,Módulo I,P.S. Módulo I,jurisdicción oficial,6552,5,0,1.16,0.38,2.72,0.32,0.59,0.38,0,0,sí
+Villa María del Triunfo,José Carlos Mariátegui,C.M.I. José Carlos Mariátegui,jurisdicción oficial,50043,31,9,0.95,0.64,1.34,0.34,0.48,1.82,9,10,no
+Villa María del Triunfo,Micaela Bastidas,P.S. Micaela Bastidas,jurisdicción oficial,11623,7,0,0.92,0.37,1.89,0.25,0.47,0.92,4,2,sí
+Villa María del Triunfo,Villa María del Triunfo,C.M.I. Villa María del Triunfo,jurisdicción oficial,96772,42,8,0.66,0.48,0.9,0.22,0.34,1.22,23,11,no
+Villa María del Triunfo,Nueva Esperanza Alta,P.S. Nueva Esperanza Alta,jurisdicción oficial,5917,2,0,0.52,0.06,1.86,0.14,0.26,0.75,0,1,sí
+Villa María del Triunfo,Valle Alto,P.S. Valle Alto,jurisdicción oficial,16677,5,0,0.46,0.15,1.07,0.13,0.23,0.47,1,1,sí
+Villa María del Triunfo,César Vallejo,P.S. César Vallejo,jurisdicción oficial,13608,4,0,0.45,0.12,1.15,0.12,0.23,0.58,1,2,sí
+Villa María del Triunfo,David Guerrero Duarte,P.S. David Guerrero Duarte,jurisdicción oficial,13287,2,0,0.23,0.03,0.83,0.06,0.12,0.15,1,0,sí
+Villa María del Triunfo,Daniel Alcides Carrión,C.M.I. Daniel Alcides Carrión,jurisdicción oficial,48418,6,162,0.19,0.07,0.41,1.45,0.1,0.31,1,3,sí
+Villa María del Triunfo,Paraíso Alto,P.S. Paraíso Alto,jurisdicción oficial,8344,1,0,0.18,0.0,1.02,0.05,0.09,0.17,0,0,sí
+Villa María del Triunfo,Tablada de Lurín,C.M.I. Tablada de Lurín,jurisdicción oficial,49659,5,160,0.15,0.05,0.36,1.39,0.08,0.14,1,2,sí
+Villa María del Triunfo,Santa Rosa de Belén,P.S. Santa Rosa de Belén,jurisdicción oficial,11000,1,6,0.14,0.0,0.77,0.27,0.07,0.17,1,0,sí
+Villa María del Triunfo,12 de Junio,P.S. 12 de Junio,jurisdicción oficial,2214,0,0,0.0,0.0,2.53,0.0,0.0,0.0,0,0,sí
+Villa María del Triunfo,Ciudad de Gosen,P.S. Ciudad de Gosen,jurisdicción oficial,6403,0,0,0.0,0.0,0.87,0.0,0.0,0.0,0,0,sí
